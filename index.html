@@ -1,0 +1,594 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Hallef Schinayder — Cantor, Compositor, Produtor e Escritor de Uberlândia</title>
+    <meta name="description" content="Hallef Schinayder (Schinayder) é cantor, compositor, produtor musical e escritor de Uberlândia (MG). Mais de 60 músicas autorais nas plataformas digitais — Mesa de vidro, Cê Vira Meu Sono, Vai e Vem — e autor do livro Hieróglifos: A Escrita Sagrada do Egito Antigo, à venda na Amazon. Também edita vídeos curtos verticais." />
+    <meta name="author" content="Hallef Schinayder" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Hallef Schinayder — Cantor, Compositor, Produtor e Escritor" />
+    <meta property="og:description" content="Músicas autorais, livros na Amazon e edição de vídeo — tudo de Hallef Schinayder (Schinayder), de Uberlândia, em um só lugar." />
+    <meta property="og:image" content="img-1-9d39d29d.webp" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Hallef Schinayder",
+      "alternateName": ["Schinayder", "Hallef Schinayder Silva Mota"],
+      "jobTitle": ["Cantor", "Compositor", "Produtor musical", "Escritor", "Editor de vídeo"],
+      "homeLocation": { "@type": "Place", "name": "Uberlândia, Minas Gerais, Brasil" },
+      "knowsAbout": ["Composição musical", "Produção musical", "Hip-Hop/Rap", "Escrita e literatura", "Hieróglifos egípcios", "Edição de vídeos curtos verticais", "Lyric videos"],
+      "sameAs": [
+        "https://play.anghami.com/artist/26855130",
+        "https://www.boomplay.com/artists/EQJGzxToDymftH_Xpt2PgaUn"
+      ]
+    }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400;1,6..72,600&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]), a.btn, .chip, .tab { min-height: 2.25rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+    </style>
+    <style>
+      :root{
+        --bg:#f2f4f8; --surface:#ffffff; --surface2:#e8ecf3;
+        --ink:#101623; --ink2:#3d4659; --line:#ccd3e0;
+        --lapis:#173a6b; --lapis-deep:#0d2140; --gold:#a97e12; --gold-bright:#c9a227;
+        --gold-ink:#7a5c08; --hero-ink:#f4f1e6;
+        --radius:18px;
+      }
+      @media (prefers-color-scheme: dark){
+        :root{
+          --bg:#0a0f1a; --surface:#121a2b; --surface2:#182238;
+          --ink:#eef1f8; --ink2:#a9b4c9; --line:#26334d;
+          --lapis:#7ea6dd; --lapis-deep:#0d2140; --gold:#d4af37; --gold-bright:#e8c85a;
+          --gold-ink:#e8c85a;
+        }
+      }
+      *{box-sizing:border-box}
+      html{scroll-behavior:smooth}
+      @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important; animation:none!important} }
+      body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo",system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+      img{max-width:100%;display:block}
+      a{color:var(--lapis)}
+      .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+      h1,h2,h3{line-height:1.08;margin:0}
+      .serif{font-family:"Newsreader",Georgia,serif}
+
+      /* ---------- HERO ---------- */
+      .hero{position:relative;color:var(--hero-ink);overflow:hidden;background:var(--lapis-deep)}
+      .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.92}
+      .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,18,36,.62) 0%,rgba(9,18,36,.38) 42%,rgba(9,18,36,.88) 100%)}
+      .hero .inner{position:relative;padding-top:64px;padding-bottom:56px}
+      .hero .local{font-size:.82rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-bright)}
+      .hero h1{font-size:clamp(2.9rem,9vw,5.6rem);font-weight:900;letter-spacing:-.02em;margin:14px 0 6px;text-wrap:balance}
+      .hero .artist{font-family:"Newsreader",serif;font-style:italic;font-size:clamp(1.25rem,3.4vw,1.7rem);color:#e9dfc2}
+      .hero p.lead{max-width:620px;font-size:clamp(1.02rem,2.4vw,1.2rem);color:#dfe6f2;margin:18px 0 0}
+      .hero p.lead strong{color:#fff}
+      .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+      .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:999px;font-weight:700;font-size:.98rem;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit}
+      .btn-gold{background:var(--gold-bright);color:#221a04}
+      .btn-gold:hover{background:#dcbc4e}
+      .btn-ghost{background:rgba(10,20,40,.35);color:#fff;border-color:rgba(255,255,255,.55);backdrop-filter:blur(4px)}
+      .btn-ghost:hover{border-color:#fff}
+      .stats{display:flex;flex-wrap:wrap;gap:0;margin-top:42px;border-top:1px solid rgba(255,255,255,.25)}
+      .stat{padding:16px 26px 4px 0;margin-right:26px}
+      .stat b{display:block;font-size:1.7rem;font-weight:900;color:#fff;line-height:1}
+      .stat span{font-size:.85rem;color:#c8d2e4}
+
+      /* ---------- NAV ---------- */
+      nav.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 88%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+      nav.bar .wrap{display:flex;flex-wrap:wrap;gap:8px;padding-top:10px;padding-bottom:10px}
+      .chip{flex:0 0 auto;display:inline-flex;align-items:center;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-weight:600;font-size:.92rem;text-decoration:none}
+      .chip:hover{border-color:var(--gold)}
+
+      section{padding:64px 0 8px}
+      .sec-head{max-width:720px}
+      .sec-head h2{font-size:clamp(1.8rem,4.6vw,2.6rem);font-weight:800;letter-spacing:-.015em;text-wrap:balance}
+      .sec-head p{color:var(--ink2);font-size:1.05rem;margin:12px 0 0}
+
+      /* ---------- SKILLS TABS ---------- */
+      .tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+      .tab{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:14px;padding:10px 18px;font:inherit;font-weight:700;cursor:pointer}
+      .tab[aria-selected="true"]{background:var(--lapis-deep);color:#fff;border-color:var(--lapis-deep)}
+      @media (prefers-color-scheme: dark){ .tab[aria-selected="true"]{background:var(--gold-bright);color:#221a04;border-color:var(--gold-bright)} }
+      .panel{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+      .panel h3{font-size:1.45rem;font-weight:800}
+      .panel p{color:var(--ink2);margin:10px 0 0}
+      .panel ul{margin:14px 0 0;padding:0;list-style:none}
+      .panel li{padding:7px 0 7px 26px;position:relative;color:var(--ink)}
+      .panel li::before{content:"";position:absolute;left:2px;top:15px;width:9px;height:9px;border-radius:2px;background:var(--gold-bright);transform:rotate(45deg)}
+      .panel figure{margin:0}
+      .panel figure img{border-radius:14px;width:100%;height:260px;object-fit:cover}
+      @media (max-width:760px){ .panel{grid-template-columns:1fr} }
+
+      /* ---------- MUSIC ---------- */
+      .albums{display:grid;grid-template-columns:300px 1fr;gap:18px;margin-top:28px}
+      .album-list{display:flex;flex-direction:column;gap:10px}
+      .album-btn{text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:16px 18px;cursor:pointer;font:inherit;color:var(--ink)}
+      .album-btn b{display:block;font-size:1.08rem}
+      .album-btn span{font-size:.86rem;color:var(--ink2)}
+      .album-btn[aria-pressed="true"]{border-color:var(--gold);box-shadow:inset 4px 0 0 var(--gold-bright);background:var(--surface2)}
+      .album-detail{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+      .album-detail h3{font-size:1.5rem;font-weight:800}
+      .album-detail .meta{color:var(--gold-ink);font-weight:700;font-size:.9rem;margin-top:4px}
+      .album-detail p{color:var(--ink2)}
+      .tracks{list-style:none;margin:16px 0 0;padding:0;counter-reset:tr}
+      .tracks li{display:flex;gap:14px;align-items:baseline;padding:9px 0;border-top:1px dashed var(--line);font-weight:600}
+      .tracks li::before{counter-increment:tr;content:counter(tr,decimal-leading-zero);font-size:.8rem;color:var(--gold-ink);font-weight:800;min-width:26px}
+      .platforms{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+      .plat{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;min-height:2.75rem;border-radius:999px;background:var(--lapis-deep);color:#fff;text-decoration:none;font-weight:700;font-size:.94rem}
+      .plat:hover{background:var(--lapis)}
+      @media (prefers-color-scheme: dark){ .plat{background:var(--surface2);color:var(--ink);border:1px solid var(--line)} }
+      @media (max-width:760px){ .albums{grid-template-columns:1fr} .album-list{flex-direction:row;flex-wrap:wrap} .album-btn{flex:1 1 140px} }
+
+      .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+      .quote{background:var(--lapis-deep);color:#eef1f8;border-radius:var(--radius);padding:24px}
+      .quote blockquote{margin:0;font-family:"Newsreader",serif;font-style:italic;font-size:1.28rem;line-height:1.35}
+      .quote figcaption{margin-top:14px;font-size:.86rem;color:var(--gold-bright);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+      @media (max-width:760px){ .quotes{grid-template-columns:1fr} }
+
+      /* ---------- BOOKS ---------- */
+      .books{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px;align-items:stretch}
+      .book{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+      .book img{width:100%;height:300px;object-fit:cover;object-position:center 30%}
+      .book .body{padding:24px 26px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+      .book h3{font-size:1.35rem;font-weight:800}
+      .book .sub{font-family:"Newsreader",serif;font-style:italic;color:var(--ink2);font-size:1.05rem}
+      .book p{color:var(--ink2);margin:0}
+      .book .foot{margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+      .tag{display:inline-block;padding:5px 12px;border-radius:999px;background:var(--surface2);border:1px solid var(--line);font-size:.82rem;font-weight:700;color:var(--ink)}
+      .amazon-note{font-weight:700;color:var(--gold-ink)}
+      @media (max-width:760px){ .books{grid-template-columns:1fr} }
+
+      .translator{margin-top:18px;background:var(--lapis-deep);color:#eef1f8;border-radius:var(--radius);padding:28px}
+      .translator h3{font-size:1.3rem;color:#fff}
+      .translator p{color:#c8d2e4;max-width:640px}
+      .translator .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+      .translator input{flex:1 1 240px;padding:12px 16px;border-radius:12px;border:1px solid #35507c;background:#0a1730;color:#fff;font:inherit;font-size:1.05rem;min-height:3rem}
+      .translator input::placeholder{color:#8fa3c4}
+      .glyphs{margin-top:20px;background:#0a1730;border:1px solid #35507c;border-radius:14px;padding:20px;min-height:96px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+      .glyph{display:flex;flex-direction:column;align-items:center;min-width:40px}
+      .glyph .g{font-size:2rem;line-height:1.15}
+      .glyph .l{font-size:.68rem;color:var(--gold-bright);font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+      .glyphs .empty{color:#8fa3c4;font-family:"Newsreader",serif;font-style:italic;font-size:1.1rem}
+
+      /* ---------- LYRICS ---------- */
+      .lyric-item{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);margin-top:14px;overflow:hidden}
+      .lyric-item summary{cursor:pointer;padding:20px 24px;font-weight:800;font-size:1.12rem;display:flex;justify-content:space-between;align-items:center;gap:12px;list-style:none}
+      .lyric-item summary::-webkit-details-marker{display:none}
+      .lyric-item summary .hint{font-size:.82rem;color:var(--gold-ink);font-weight:700;white-space:nowrap}
+      .lyric-body{padding:0 24px 26px;border-top:1px dashed var(--line)}
+      .lyric-body h4{margin:20px 0 4px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink)}
+      .lyric-body p{margin:0;font-family:"Newsreader",serif;font-size:1.12rem;line-height:1.5;white-space:pre-line}
+
+      /* ---------- SERVICES / ABOUT / CONTACT ---------- */
+      .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+      .service{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+      .service h3{font-size:1.12rem;font-weight:800}
+      .service p{color:var(--ink2);margin:8px 0 0;font-size:.97rem}
+      @media (max-width:760px){ .services{grid-template-columns:1fr} }
+      .about{display:grid;grid-template-columns:.85fr 1.15fr;gap:18px;margin-top:28px;align-items:stretch}
+      .about figure{margin:0}
+      .about figure img{width:100%;height:100%;min-height:280px;object-fit:cover;border-radius:var(--radius)}
+      .about .txt{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+      .about .txt p{color:var(--ink2);margin:0 0 14px}
+      .about .txt p strong{color:var(--ink)}
+      @media (max-width:760px){ .about{grid-template-columns:1fr} }
+      .bio-box{margin-top:18px;background:var(--surface2);border:1px dashed var(--gold);border-radius:var(--radius);padding:24px 26px}
+      .bio-box h3{font-size:1.05rem}
+      .bio-box p.bio{font-family:"Newsreader",serif;font-size:1.12rem;margin:10px 0 16px}
+      .btn-lapis{background:var(--lapis-deep);color:#fff}
+      .btn-lapis:hover{background:var(--lapis)}
+      .copied{font-weight:700;color:var(--gold-ink);margin-left:10px}
+      .contact{background:var(--lapis-deep);color:#e8edf7;border-radius:var(--radius);padding:32px;margin-top:28px}
+      .contact h3{color:#fff;font-size:1.5rem}
+      .contact p{color:#c8d2e4;max-width:620px}
+      .handles{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+      .handle{display:inline-flex;align-items:center;padding:9px 16px;min-height:2.75rem;border-radius:999px;border:1px solid #35507c;color:#fff;text-decoration:none;font-weight:600;font-size:.94rem;background:rgba(255,255,255,.04)}
+      a.handle:hover{border-color:var(--gold-bright)}
+      footer{padding:44px 0 30px;color:var(--ink2);font-size:.9rem}
+      footer .cols{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;border-top:1px solid var(--line);padding-top:22px}
+      footer a{color:var(--ink2)}
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <img class="bg" src="img-1-9d39d29d.webp" alt="Ilustração de uma rua de paralelepípedos à noite, com um boteco de madeira iluminado por uma lâmpada e trilhas de luz de carros na avenida — cenário no estilo dos vídeos de música de Schinayder" />
+      <div class="shade"></div>
+      <div class="inner wrap">
+        <div class="local">Uberlândia · Minas Gerais · Brasil</div>
+        <h1>Hallef Schinayder</h1>
+        <div class="artist">nome artístico: Schinayder</div>
+        <p class="lead">Cantor, compositor, produtor musical e escritor. <strong>Mais de 60 músicas 100% autorais</strong> nas plataformas digitais, livros publicados na <strong>Amazon</strong> e vídeos curtos que ele mesmo edita — tudo com o mesmo nome, nesta página.</p>
+        <div class="cta-row">
+          <a class="btn btn-gold" href="#musica">Ouvir as músicas</a>
+          <a class="btn btn-ghost" href="#livros">Conhecer os livros</a>
+          <a class="btn btn-ghost" href="#video">Contratar edição de vídeo</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>60+</b><span>músicas autorais lançadas</span></div>
+          <div class="stat"><b>5</b><span>álbuns e projetos musicais</span></div>
+          <div class="stat"><b>100%</b><span>letra, melodia e produção dele</span></div>
+          <div class="stat"><b>2</b><span>frentes literárias — livro e história</span></div>
+        </div>
+      </div>
+    </header>
+
+    <nav class="bar" aria-label="Seções da página">
+      <div class="wrap">
+        <a class="chip" href="#habilidades">Habilidades</a>
+        <a class="chip" href="#musica">Música</a>
+        <a class="chip" href="#livros">Livros</a>
+        <a class="chip" href="#letras">Letras</a>
+        <a class="chip" href="#video">Vídeo &amp; serviços</a>
+        <a class="chip" href="#sobre">Sobre</a>
+        <a class="chip" href="#contato">Contato</a>
+      </div>
+    </nav>
+
+    <main>
+      <!-- HABILIDADES -->
+      <section id="habilidades">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Um nome, quatro ofícios</h2>
+            <p>Quem pesquisa “Hallef Schinayder” encontra hoje só pedaços: um álbum aqui, um livro ali. Aqui está o conjunto inteiro — toque em cada ofício para ver o que ele faz.</p>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Ofícios de Hallef Schinayder">
+            <button class="tab" role="tab" aria-selected="true" data-tab="cantor">Cantor &amp; compositor</button>
+            <button class="tab" role="tab" aria-selected="false" data-tab="produtor">Produtor musical</button>
+            <button class="tab" role="tab" aria-selected="false" data-tab="escritor">Escritor</button>
+            <button class="tab" role="tab" aria-selected="false" data-tab="editor">Editor de vídeo</button>
+          </div>
+          <div class="panel" id="tabPanel" role="tabpanel"></div>
+        </div>
+      </section>
+
+      <!-- MÚSICA -->
+      <section id="musica">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Música — Schinayder</h2>
+            <p>Catálogo distribuído pelo DistroKid para Spotify, Amazon Music, Qobuz, Anghami, Boomplay e outras plataformas. Nos créditos, Hallef Schinayder aparece como letrista, compositor e produtor. Escolha um álbum para ver as faixas.</p>
+          </div>
+          <div class="albums">
+            <div class="album-list" id="albumList" role="group" aria-label="Álbuns"></div>
+            <div class="album-detail" id="albumDetail"></div>
+          </div>
+          <div class="platforms">
+            <a class="plat" href="https://www.qobuz.com/br-pt/album/mandelao-schinayder/gj8bgu6voogdx" target="_blank" rel="noopener">Ouvir Mandelão no Qobuz</a>
+            <a class="plat" href="https://play.anghami.com/artist/26855130" target="_blank" rel="noopener">Perfil no Anghami</a>
+            <a class="plat" href="https://www.boomplay.com/artists/EQJGzxToDymftH_Xpt2PgaUn" target="_blank" rel="noopener">Perfil no Boomplay</a>
+            <a class="plat" href="https://www.instagram.com/reel/DguDpaou6rZ/" target="_blank" rel="noopener">Vídeo de “Mesa de vidro”</a>
+            <a class="plat" href="https://www.instagram.com/reel/Dgw5S0wsP5D/" target="_blank" rel="noopener">Vídeo de “Vai e Vem”</a>
+          </div>
+          <div class="quotes">
+            <figure class="quote">
+              <blockquote>“Prefiro mesa de buteco do que mesa de vidro sem afeto.”</blockquote>
+              <figcaption>Mesa de vidro</figcaption>
+            </figure>
+            <figure class="quote">
+              <blockquote>“Vem, vem, fica mais um pouco. Cê vira meu sono.”</blockquote>
+              <figcaption>Cê Vira Meu Sono</figcaption>
+            </figure>
+            <figure class="quote">
+              <blockquote>“É você, é você, no meio do vai e vem.”</blockquote>
+              <figcaption>Vai e Vem</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- LIVROS -->
+      <section id="livros">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Livros — Hallef Schinayder, escritor</h2>
+            <p>Além das letras que canta, Hallef escreve livros. As obras estão na Amazon — e a mais conhecida mergulha na escrita sagrada do Egito Antigo.</p>
+          </div>
+          <div class="books">
+            <article class="book">
+              <img src="img-2-7adc4937.webp" alt="Ilustração de parede de pedra de templo egípcio com hieróglifos entalhados, Olho de Hórus, ankh, escaravelho e falcão em dourado e azul-lápis" />
+              <div class="body">
+                <h3>Hieróglifos: A Escrita Sagrada do Egito Antigo</h3>
+                <div class="sub">Desvende os mistérios da escrita egípcia</div>
+                <p>Um livro para quem sempre olhou aqueles símbolos — o olho, o escaravelho, o falcão, o ankh — e quis saber o que eles realmente dizem. Hallef apresenta a escrita sagrada dos faraós e o que cada sinal carrega de significado.</p>
+                <div class="foot">
+                  <span class="amazon-note">À venda na Amazon</span>
+                  <a class="btn btn-lapis" href="https://www.topleituras.com/listas/historia-antiga?p=2" target="_blank" rel="noopener">Ver o livro listado</a>
+                </div>
+              </div>
+            </article>
+            <article class="book">
+              <div class="body" style="padding-top:28px">
+                <h3>A história de Sadrac</h3>
+                <div class="sub">A outra frente literária de Hallef</div>
+                <p>Sadrac é o nome que Hallef guarda para a sua narrativa: uma história que ele vem escrevendo em paralelo às músicas e que faz parte do mesmo universo criativo — o de quem conta histórias, seja em três minutos de canção, seja em páginas de livro.</p>
+                <p>Quem chega por “Mesa de vidro” ou “Vai e Vem” e procura o autor encontra aqui o escritor inteiro: o mesmo Hallef Schinayder dos palcos digitais é o dos livros na Amazon.</p>
+                <div class="foot">
+                  <span class="tag">Literatura</span>
+                  <span class="tag">Autor: Hallef Schinayder</span>
+                  <span class="amazon-note">Livros do autor na Amazon</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="translator" aria-label="Tradutor de nomes para hieróglifos">
+            <h3>Escreva seu nome em hieróglifos</h3>
+            <p>Uma brincadeira saída direto do livro <em>Hieróglifos</em>: cada letra do seu nome vira um sinal da escrita egípcia antiga. Digite e veja acontecer.</p>
+            <div class="row">
+              <input id="glyphInput" type="text" maxlength="24" placeholder="Digite seu nome — ex.: Hallef" aria-label="Seu nome" autocomplete="off" />
+              <button class="btn btn-gold" id="glyphBtn" type="button">Traduzir</button>
+              <button class="btn btn-ghost" id="glyphEx" type="button">Ver “Hallef Schinayder”</button>
+            </div>
+            <div class="glyphs" id="glyphOut"><span class="empty">Seu nome em sinais egípcios aparece aqui…</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LETRAS -->
+      <section id="letras">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Letras</h2>
+            <p>Todas as letras são do próprio Hallef — sem beat comprado, sem sample, sem coautoria. Abra para ler.</p>
+          </div>
+
+          <details class="lyric-item">
+            <summary>Vai e Vem <span class="hint">letra completa</span></summary>
+            <div class="lyric-body" id="vaiEvem"></div>
+          </details>
+
+          <details class="lyric-item">
+            <summary>Mesa de vidro <span class="hint">trecho</span></summary>
+            <div class="lyric-body">
+              <h4>Refrão</h4>
+              <p>Prefiro mesa de buteco
+do que mesa de vidro sem afeto.</p>
+              <p style="margin-top:14px;font-size:1rem;color:var(--ink2)">A música compara a mesa de vidro — bonita, mas sem afeto — com a mesa do buteco, onde não há luxo, mas há vida. É o single que dá nome ao álbum <em>Mesa de vidro</em>, com “Copos de vidro” e “Mesa cheia”.</p>
+            </div>
+          </details>
+
+          <details class="lyric-item">
+            <summary>Cê Vira Meu Sono <span class="hint">trecho</span></summary>
+            <div class="lyric-body">
+              <h4>Refrão</h4>
+              <p>Vem, vem, fica mais um pouco.
+Cê vira meu sono.</p>
+              <p style="margin-top:14px;font-size:1rem;color:var(--ink2)">Canção romântica e noturna, faixa do álbum <em>Mandelão</em> — de ir devagar para não assustar, e de pedir para a pessoa ficar mais um pouco.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- VÍDEO -->
+      <section id="video">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Vídeo &amp; serviços</h2>
+            <p>Os vídeos diários das músicas de Schinayder — cenários cinematográficos, letra sincronizada, formato vertical — são editados pelo próprio Hallef. É esse mesmo trabalho que ele oferece como freelancer.</p>
+          </div>
+          <div class="services">
+            <div class="service">
+              <h3>Vídeos curtos verticais</h3>
+              <p>Edição para Instagram, TikTok, Facebook e YouTube Shorts: corte no ritmo, legenda sincronizada com a letra e capa pronta para o feed.</p>
+            </div>
+            <div class="service">
+              <h3>Lyric videos com cenário</h3>
+              <p>Vídeos de música só com ambientes e atmosfera — sem precisar aparecer na câmera — no padrão que ele usa nas próprias músicas, como “Mesa de vidro” e “Vai e Vem”.</p>
+            </div>
+            <div class="service">
+              <h3>Licenciamento de músicas</h3>
+              <p>As músicas de Schinayder são 100% autorais e estão disponíveis para trilha de vídeos, projetos e campanhas — catálogo com mais de 60 faixas, incluindo o álbum <em>Mesa de vidro</em>, já publicado no Jamendo.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOBRE -->
+      <section id="sobre">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Sobre Hallef</h2>
+          </div>
+          <div class="about">
+            <figure><img src="img-3-6b039d97.webp" alt="Ilustração de um estúdio caseiro à noite, com microfone, fones, teclado MIDI, notebook com ondas de áudio e discos de vinil na parede" /></figure>
+            <div class="txt">
+              <p><strong>Hallef Schinayder Silva Mota</strong> é cantor, compositor, produtor musical e escritor de <strong>Uberlândia (MG)</strong>. Com o nome artístico <strong>Schinayder</strong>, lança músicas que são inteiramente dele: letra, melodia e produção, sem beat de terceiros, sem sample e sem coautoria.</p>
+              <p>O catálogo passa de <strong>60 músicas</strong> distribuídas pelo DistroKid, com álbuns como <em>Mandelão</em>, <em>O Kapa</em>, <em>Felicidades</em>, <em>Light up high</em> — este, com nove faixas em inglês — e singles como “Mesa de vidro”, “Cê Vira Meu Sono” e “Vai e Vem”.</p>
+              <p>Como escritor, é autor de <strong><em>Hieróglifos: A Escrita Sagrada do Egito Antigo</em></strong>, à venda na Amazon, e escreve a história de Sadrac. Como editor, produz os vídeos das próprias músicas e edita vídeos curtos verticais para outros criadores e negócios, com perfis ativos no 99Freelas e na Workana.</p>
+            </div>
+          </div>
+
+          <div class="bio-box">
+            <h3>Bio oficial — para colar nas redes</h3>
+            <p class="bio" id="bioText">Hallef Schinayder (Schinayder) — cantor, compositor, produtor e escritor de Uberlândia (MG). Mais de 60 músicas 100% autorais nas plataformas digitais e autor do livro “Hieróglifos: A Escrita Sagrada do Egito Antigo” (Amazon). Também edita vídeos curtos verticais e lyric videos.</p>
+            <button class="btn btn-lapis" id="copyBio" type="button">Copiar bio</button>
+            <span class="copied" id="copyMsg" role="status"></span>
+          </div>
+
+          <div class="contact" id="contato">
+            <h3>Onde encontrar Hallef Schinayder</h3>
+            <p>Para ouvir, ler ou contratar: estes são os perfis e páginas oficiais ligados a este nome.</p>
+            <div class="handles">
+              <a class="handle" href="https://play.anghami.com/artist/26855130" target="_blank" rel="noopener">Anghami — Hallef Schinayder</a>
+              <a class="handle" href="https://www.boomplay.com/artists/EQJGzxToDymftH_Xpt2PgaUn" target="_blank" rel="noopener">Boomplay — Hallef Schinayder</a>
+              <a class="handle" href="https://www.qobuz.com/br-pt/album/mandelao-schinayder/gj8bgu6voogdx" target="_blank" rel="noopener">Qobuz — Mandelão</a>
+              <a class="handle" href="https://www.facebook.com/reel/2383003292510228/" target="_blank" rel="noopener">Facebook — “Cê Vira Meu Sono”</a>
+              <span class="handle">Instagram — @hallef.schinayder</span>
+              <span class="handle">TikTok — @dj_schinayder</span>
+              <span class="handle">YouTube — canal Schinayder</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap cols">
+        <div><strong>Hallef Schinayder · Schinayder</strong> — cantor, compositor, produtor, escritor e editor de vídeo · Uberlândia, MG</div>
+        <div>Página atualizada em dezembro de 2026 · Ilustrações de cenário geradas para esta página</div>
+      </div>
+    </footer>
+
+    <script>
+      /* ---------- Abas de ofícios ---------- */
+      var TABS = {
+        cantor: {
+          title: "Cantor & compositor",
+          text: "Schinayder canta o que escreve. As músicas nascem de madrugadas, mesas de boteco e idas e vindas — e cada letra é dele, do primeiro ao último verso.",
+          items: ["Mais de 60 músicas lançadas nas plataformas", "Singles: “Mesa de vidro”, “Cê Vira Meu Sono”, “Vai e Vem”, “Calor do Sol”", "Álbuns: Mandelão, O Kapa, Felicidades, Light up high, Fim de tarde"],
+          img: "img-1-9d39d29d.webp",
+          alt: "Ilustração de rua à noite com boteco iluminado e trilhas de luz de carros"
+        },
+        produtor: {
+          title: "Produtor musical",
+          text: "Nos créditos das plataformas, Hallef Schinayder assina como letrista, compositor e produtor. Ele monta a faixa inteira — da ideia à versão final que sobe pelo DistroKid.",
+          items: ["Créditos de composição e produção no Qobuz e nas plataformas", "Catálogo 100% autoral: sem beat comprado, sem sample, sem coautoria", "Músicas disponíveis para licenciamento como trilha"],
+          img: "img-3-6b039d97.webp",
+          alt: "Ilustração de estúdio caseiro com microfone, teclado MIDI e notebook"
+        },
+        escritor: {
+          title: "Escritor",
+          text: "Autor de “Hieróglifos: A Escrita Sagrada do Egito Antigo”, à venda na Amazon, e escritor da história de Sadrac, que vem desenvolvendo. A mesma mão que escreve refrões escreve livros.",
+          items: ["“Hieróglifos: A Escrita Sagrada do Egito Antigo” — Amazon", "“A história de Sadrac” — frente literária do autor", "Temas: símbolos, história antiga e narrativa"],
+          img: "img-2-7adc4937.webp",
+          alt: "Ilustração de parede egípcia com hieróglifos, Olho de Hórus e ankh"
+        },
+        editor: {
+          title: "Editor de vídeo",
+          text: "Edita os vídeos diários das próprias músicas — cenários, letra sincronizada e formato vertical — e oferece o mesmo serviço para outros criadores e negócios.",
+          items: ["Vídeos curtos verticais para Instagram, TikTok e YouTube Shorts", "Lyric videos só com cenários, sem precisar aparecer", "Perfis freelancer ativos no 99Freelas e na Workana"],
+          img: "img-1-9d39d29d.webp",
+          alt: "Ilustração de cenário noturno usado nos vídeos de música de Schinayder"
+        }
+      };
+      var panel = document.getElementById("tabPanel");
+      function renderTab(key){
+        var t = TABS[key];
+        panel.innerHTML = "";
+        var left = document.createElement("div");
+        var h = document.createElement("h3"); h.textContent = t.title;
+        var p = document.createElement("p"); p.textContent = t.text;
+        var ul = document.createElement("ul");
+        t.items.forEach(function(it){ var li = document.createElement("li"); li.textContent = it; ul.appendChild(li); });
+        left.appendChild(h); left.appendChild(p); left.appendChild(ul);
+        var fig = document.createElement("figure");
+        var img = document.createElement("img"); img.src = t.img; img.alt = t.alt; img.loading = "lazy";
+        fig.appendChild(img);
+        panel.appendChild(left); panel.appendChild(fig);
+      }
+      document.querySelectorAll(".tab").forEach(function(btn){
+        btn.addEventListener("click", function(){
+          document.querySelectorAll(".tab").forEach(function(b){ b.setAttribute("aria-selected","false"); });
+          btn.setAttribute("aria-selected","true");
+          renderTab(btn.getAttribute("data-tab"));
+        });
+      });
+      renderTab("cantor");
+
+      /* ---------- Discografia interativa ---------- */
+      var ALBUMS = [
+        { id:"mandelao", name:"Mandelão", meta:"2026 · Hip-Hop/Rap · 11266658 Records DK",
+          desc:"O álbum que reúne a fase atual de Schinayder, com “Cê Vira Meu Sono” entre as faixas.",
+          tracks:["Cê Vira Meu Sono"] },
+        { id:"mesa", name:"Mesa de vidro", meta:"2026 · Álbum publicado no Jamendo",
+          desc:"Três faixas em volta da mesma imagem: a mesa — de vidro, de boteco, cheia de gente e de história.",
+          tracks:["Mesa de vidro","Copos de vidro","Mesa cheia"] },
+        { id:"okapa", name:"O Kapa", meta:"2026 · Álbum",
+          desc:"Álbum de faixas como “Delírio” e “Noite lenta”, no catálogo de Schinayder no Anghami.",
+          tracks:["Delírio","Infinito","Noite lenta","Noite lenta parte 2","Modo calmo","Perfume","Máfia","Rei do gelo","Família"] },
+        { id:"light", name:"Light up high", meta:"2026 · Álbum · 9 faixas em inglês",
+          desc:"O lado internacional do catálogo: nove músicas em inglês, do título “Light up high” a “Shadow”.",
+          tracks:["Light up high","Can't see it","My skin","I lose control","They tried","My own mind","Late nigth","Beach sand","Shadow"] },
+        { id:"felicidades", name:"Felicidades · Fim de tarde", meta:"2026 · Álbuns",
+          desc:"Dois outros álbuns do catálogo de Schinayder nas plataformas, ao lado de singles como “Calor do Sol”.",
+          tracks:["Felicidades (álbum)","Fim de tarde (álbum)","Calor do Sol (single)"] }
+      ];
+      var listEl = document.getElementById("albumList");
+      var detailEl = document.getElementById("albumDetail");
+      function renderAlbum(a){
+        detailEl.innerHTML = "";
+        var h = document.createElement("h3"); h.textContent = a.name;
+        var m = document.createElement("div"); m.className = "meta"; m.textContent = a.meta;
+        var p = document.createElement("p"); p.textContent = a.desc;
+        var ul = document.createElement("ul"); ul.className = "tracks";
+        a.tracks.forEach(function(t){ var li = document.createElement("li"); li.textContent = t; ul.appendChild(li); });
+        detailEl.appendChild(h); detailEl.appendChild(m); detailEl.appendChild(p); detailEl.appendChild(ul);
+      }
+      ALBUMS.forEach(function(a, i){
+        var b = document.createElement("button");
+        b.className = "album-btn"; b.type = "button";
+        b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
+        var bold = document.createElement("b"); bold.textContent = a.name;
+        var span = document.createElement("span"); span.textContent = a.meta;
+        b.appendChild(bold); b.appendChild(span);
+        b.addEventListener("click", function(){
+          listEl.querySelectorAll(".album-btn").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
+          b.setAttribute("aria-pressed","true");
+          renderAlbum(a);
+        });
+        listEl.appendChild(b);
+      });
+      renderAlbum(ALBUMS[0]);
+
+      /* ---------- Letra completa: Vai e Vem (versão do autor) ---------- */
+      var VAI_E_VEM = [
+        ["Intro", "Yeah...\nMadrugada...\nVocê virou o ponto cego da rota."],
+        ["Verso 1", "Duas e pouco, eu sigo pela Marginal,\nLanterna no painel, rádio baixo, tudo igual.\nTinha meu mapa, tinha o dia pra fechar,\nMas teu nome na tela faz tudo descarrilar.\n\nUma linha sua e eu já saio do eixo,\nJogo o volante reto, mas penso no teu jeito.\nEu pago de frio, mas você leu sem falar:\nTem uma coisa em você que me faz voltar."],
+        ["Pré-Refrão", "Eu fecho os olhos, mas volto pra você,\nToda madrugada eu finjo que vou te esquecer."],
+        ["Refrão", "É você, é você,\nQue me faz voltar, me faz voltar.\nÉ você, é você,\nNão dá pra esconder, não dá pra esconder.\nÉ você, é você,\nNo meio do vai e vem.\nÉ você, é você,\nQue a minha cabeça tem."],
+        ["Verso 2 — Rap Melódico", "Camisa escura, rua molhada de posto,\nEu passo alinhado, mas desvio do seu rosto.\nSem holofote, sem banca, sem faísca de vitrine,\nTeu jeito simples é o que mais me define.\n\nVocê entra na cena e muda o ar da sala,\nUm olhar teu pesa mais que conversa cara.\nSem jogada, sem mapa, deixa a noite dizer,\nSe é pra ir até o fim, eu vou com você."],
+        ["Ponte", "Talvez seja impulso, talvez seja direção,\nMas toda estrada encosta na tua mão.\nSem correr, sem pressa, deixa o tempo falar,\nQuando você chega, meu mundo para no lugar."],
+        ["Refrão Final", "É você, é você,\nQue me faz voltar, me faz voltar.\nÉ você, é você,\nNão dá pra esconder, não dá pra esconder.\nÉ você, é você,\nNo meio do vai e vem.\nÉ você, é você,\nQue a minha cabeça tem."],
+        ["Outro", "Você...\nNão sai da minha cabeça."]
+      ];
+      var vv = document.getElementById("vaiEvem");
+      VAI_E_VEM.forEach(function(part){
+        var h = document.createElement("h4"); h.textContent = part[0];
+        var p = document.createElement("p"); p.textContent = part[1];
+        vv.appendChild(h); vv.appendChild(p);
+      });
+
+      /* ---------- Hieróglifos: tradutor de nomes ---------- */
+      var GLYPHS = {a:"𓄿",b:"𓃀",c:"𓎟",d:"𓂧",e:"𓇋",f:"𓆑",g:"𓎼",h:"𓎛",i:"𓇋",j:"𓆓",k:"𓎟",l:"𓃭",m:"𓅓",n:"𓈖",o:"𓅱",p:"𓊵",q:"𓏘",r:"𓂋",s:"𓋴",t:"𓏏",u:"𓅱",v:"𓆑",w:"𓅱",x:"𓎟",y:"𓇋",z:"𓊃"};
+      var input = document.getElementById("glyphInput");
+      var out = document.getElementById("glyphOut");
+      function translate(){
+        var name = (input.value || "").trim();
+        out.innerHTML = "";
+        if(!name){ var s = document.createElement("span"); s.className = "empty"; s.textContent = "Digite um nome para ver os sinais…"; out.appendChild(s); return; }
+        name.toLowerCase().split("").forEach(function(ch){
+          if(ch === " "){ var sp = document.createElement("span"); sp.style.minWidth = "22px"; out.appendChild(sp); return; }
+          var g = GLYPHS[ch]; if(!g) return;
+          var cell = document.createElement("span"); cell.className = "glyph";
+          var gg = document.createElement("span"); gg.className = "g"; gg.textContent = g;
+          var ll = document.createElement("span"); ll.className = "l"; ll.textContent = ch;
+          cell.appendChild(gg); cell.appendChild(ll); out.appendChild(cell);
+        });
+        if(!out.children.length){ var s2 = document.createElement("span"); s2.className = "empty"; s2.textContent = "Use letras de A a Z para traduzir."; out.appendChild(s2); }
+      }
+      document.getElementById("glyphBtn").addEventListener("click", translate);
+      input.addEventListener("input", translate);
+      input.addEventListener("keydown", function(e){ if(e.key === "Enter"){ e.preventDefault(); translate(); } });
+      document.getElementById("glyphEx").addEventListener("click", function(){ input.value = "Hallef Schinayder"; translate(); input.focus(); });
+
+      /* ---------- Copiar bio ---------- */
+      document.getElementById("copyBio").addEventListener("click", function(){
+        var text = document.getElementById("bioText").textContent.trim();
+        var msg = document.getElementById("copyMsg");
+        function done(){ msg.textContent = "Bio copiada — cole no Instagram, YouTube, TikTok e Jamendo."; }
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(text).then(done, function(){ msg.textContent = "Selecione o texto da bio e copie manualmente."; });
+        } else { msg.textContent = "Selecione o texto da bio e copie manualmente."; }
+      });
+    </script>
+  </body>
+</html>
