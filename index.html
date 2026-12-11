@@ -283,31 +283,40 @@
       footer{padding:44px 0 30px;color:var(--ink2);font-size:.9rem}
       footer .cols{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;border-top:1px solid var(--line);padding-top:22px}
       footer a{color:var(--ink2)}
+
+      /* ---------- BORDA ANIMADA DA PÁGINA ---------- */
+      .page-border{position:fixed;inset:0;z-index:90;pointer-events:none}
+      .page-border::before{content:"";position:absolute;inset:0;padding:3px;background:linear-gradient(115deg,transparent 0%,var(--gold-bright) 18%,var(--lapis) 38%,transparent 55%,var(--gold-bright) 72%,var(--lapis) 88%,transparent 100%);background-size:280% 280%;-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;opacity:.65;animation:borderFlow 9s linear infinite}
+      .page-border::after{content:"";position:absolute;inset:3px;border:1px solid color-mix(in srgb,var(--gold-bright) 28%,transparent);opacity:.5;animation:borderPulse 4.5s ease-in-out infinite}
+      @keyframes borderFlow{from{background-position:0% 50%}to{background-position:280% 50%}}
+      @keyframes borderPulse{0%,100%{opacity:.28}50%{opacity:.62}}
+      @media (prefers-color-scheme: dark){ .page-border::before{opacity:.8} }
+
+      /* ---------- CABEÇALHO — SÓ O NOME ---------- */
+      .hero-name-only .inner{padding-top:72px;padding-bottom:72px;text-align:center}
+      .hero-name-only h1{margin:0 auto;font-size:clamp(3rem,10vw,6.2rem)}
+
+      /* ---------- RODAPÉ — LICENCIADA E VERIFICADA ---------- */
+      .verified-box{display:flex;align-items:center;gap:18px;background:var(--lapis-deep);color:#eef1f8;border:2px solid var(--gold-bright);border-radius:var(--radius);padding:22px 24px;margin-bottom:24px;box-shadow:0 10px 30px rgba(13,33,64,.22)}
+      .verified-seal{flex:0 0 auto;width:58px;height:58px;border-radius:50%;background:var(--gold-bright);color:#221a04;display:flex;align-items:center;justify-content:center}
+      .verified-seal svg{width:30px;height:30px}
+      .verified-text{flex:1;min-width:220px}
+      .verified-text strong{display:block;color:#fff;font-size:1.18rem;font-weight:900;letter-spacing:.02em;line-height:1.2}
+      .verified-text span{display:block;margin-top:5px;color:#c8d2e4;font-size:.94rem;line-height:1.45}
+      .verified-pill{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.35);color:#fff;font-weight:800;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+      .verified-pill i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.18);display:inline-block}
+      @media (max-width:640px){ .verified-box{flex-wrap:wrap} .verified-pill{margin-left:76px} }
     </style>
   </head>
   <body>
+    <div class="page-border" aria-hidden="true"></div>
     <canvas id="bgCanvas" aria-hidden="true"></canvas>
     <div class="bg-notes" id="bgNotes" aria-hidden="true"></div>
-    <header class="hero">
+    <header class="hero hero-name-only">
       <img class="bg" src="img-9d39d29d.webp" alt="Ilustração de uma rua de paralelepípedos à noite, com um boteco de madeira iluminado por uma lâmpada e trilhas de luz de carros na avenida — cenário no estilo dos vídeos de música de Schinayder" />
       <div class="shade"></div>
       <div class="inner wrap">
-        <div class="local">Uberlândia · Minas Gerais · Brasil</div>
         <h1>Hallef Schinayder</h1>
-        <div class="artist">nome artístico: Schinayder</div>
-        <p class="lead">Cantor, compositor, produtor musical e escritor. <strong>Mais de 60 músicas 100% autorais</strong> nas plataformas digitais, livros publicados na <strong>Amazon</strong> e vídeos curtos que ele mesmo edita — tudo com o mesmo nome, nesta página.</p>
-        <div class="cta-row">
-          <a class="btn btn-gold" href="#musica">Ouvir agora — “Cê Vira Meu Sono”</a>
-          <a class="btn btn-ghost" href="https://open.spotify.com/artist/7IlozlSg4f1Yy7WZbRASZR" target="_blank" rel="noopener">Perfil no Spotify</a>
-          <a class="btn btn-ghost" href="#livros">Conhecer os livros</a>
-          <a class="btn btn-ghost" href="#video">Contratar edição de vídeo</a>
-        </div>
-        <div class="stats">
-          <div class="stat"><b>60+</b><span>músicas autorais lançadas</span></div>
-          <div class="stat"><b>5</b><span>álbuns e projetos musicais</span></div>
-          <div class="stat"><b>100%</b><span>letra, melodia e produção dele</span></div>
-          <div class="stat"><b>2</b><span>frentes literárias — livro e história</span></div>
-        </div>
       </div>
     </header>
 
@@ -353,7 +362,7 @@
             <p>Catálogo distribuído pelo DistroKid para Spotify, Amazon Music, Qobuz, Anghami, Boomplay e outras plataformas. Nos créditos, Hallef Schinayder aparece como letrista, compositor e produtor. Escolha um álbum para ver as faixas.</p>
           </div>
 
-          <div class="player reveal" id="player">
+          <div class="player" id="player">
             <button class="play-btn" id="playBtn" type="button" aria-label="Ouvir Cê Vira Meu Sono">
               <svg id="iconPlay" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
               <svg id="iconPause" viewBox="0 0 24 24" aria-hidden="true" style="display:none"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg>
@@ -373,7 +382,7 @@
             <audio id="audioCe" src="ce-vira-meu-sono.mp3" preload="metadata" loop></audio>
           </div>
 
-          <div class="spotify-card reveal">
+          <div class="spotify-card">
             <div>
               <h3><span class="spotify-dot" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#052e16" stroke-width="2" stroke-linecap="round"><path d="M6 9.5c4-1.2 8.5-.8 12 1"/><path d="M6.5 13c3.4-1 7.2-.6 10.3 1"/><path d="M7 16.4c2.9-.8 6-.4 8.7.9"/></svg></span>Schinayder no Spotify</h3>
               <p>Este é o perfil oficial do artista no Spotify: os álbuns, os singles e as faixas mais ouvidas — incluindo “Cê Vira Meu Sono”, do álbum <em>Mandelão</em>. Siga o perfil para acompanhar os próximos lançamentos.</p>
@@ -562,9 +571,21 @@ Cê vira meu sono.</p>
     </main>
 
     <footer>
-      <div class="wrap cols">
-        <div><strong>Hallef Schinayder · Schinayder</strong> — cantor, compositor, produtor, escritor e editor de vídeo · Uberlândia, MG</div>
-        <div>Página atualizada em dezembro de 2026 · Ilustrações de cenário geradas para esta página</div>
+      <div class="wrap">
+        <div class="verified-box">
+          <div class="verified-seal" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 4.5 5.2v5.6c0 4.9 3.2 8.4 7.5 10.2 4.3-1.8 7.5-5.3 7.5-10.2V5.2L12 2.5z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></svg>
+          </div>
+          <div class="verified-text">
+            <strong>Página licenciada e verificada</strong>
+            <span>Site oficial de Hallef Schinayder — músicas, livros e textos de autoria dele, com conteúdo protegido.</span>
+          </div>
+          <span class="verified-pill"><i aria-hidden="true"></i>Verificada</span>
+        </div>
+        <div class="cols">
+          <div><strong>Hallef Schinayder · Schinayder</strong> — cantor, compositor, produtor, escritor e editor de vídeo · Uberlândia, MG</div>
+          <div>Página atualizada em dezembro de 2026 · Ilustrações de cenário geradas para esta página</div>
+        </div>
       </div>
     </footer>
 
@@ -738,7 +759,7 @@ Cê vira meu sono.</p>
 
       /* ---------- Entrada suave ao rolar ---------- */
       (function(){
-        var sel = ".sec-head,.panel,.albums,.platforms,.quote,.book,.translator,.lyric-item,.service,.about>*,.bio-box,.contact";
+        var sel = ".sec-head,.panel,.quote,.book,.translator,.lyric-item,.service,.about>*,.bio-box,.contact";
         var els = document.querySelectorAll(sel);
         els.forEach(function(el){ el.classList.add("reveal"); });
         var all = document.querySelectorAll(".reveal");
