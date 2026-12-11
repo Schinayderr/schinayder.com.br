@@ -12,6 +12,14 @@
     <meta property="og:title" content="Hallef Schinayder — Cantor, Compositor, Produtor e Escritor" />
     <meta property="og:description" content="Músicas autorais, livros na Amazon e edição de vídeo — tudo de Hallef Schinayder (Schinayder), de Uberlândia, em um só lugar." />
     <meta property="og:image" content="img-9d39d29d.webp" />
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1N829CZXMP"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-1N829CZXMP');
+    </script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -891,6 +899,7 @@ Cê vira meu sono.</p>
 
           <p class="source-note">Também vale conhecer o trabalho do UNICEF com crianças com desnutrição: <a href="https://help.unicef.org/brazil/pt-br/pmax-desnutricao?language=pt-br&utm_source=schinayder.com.br&utm_medium=referral&utm_campaign=arrecadacao_comunitaria&utm_content=link_unicef" target="_blank" rel="noopener">página oficial de doação do UNICEF Brasil</a>. Se não puder doar em dinheiro, doe alimentos não perecíveis em campanhas locais, seja voluntário ou compartilhe esta página — divulgar a causa também ajuda.</p>
           <p class="source-note"><strong>Rastreio de origem ativo:</strong> todos os links de doação acima levam a marca <em>utm_source=schinayder.com.br</em> (com <em>utm_medium=referral</em> e <em>utm_campaign=arrecadacao_comunitaria</em>). Assim, cada ONG consegue identificar nos seus relatórios que a visita — e a doação concluída no site dela — veio desta página. O valor doado continua indo direto para a ONG; este site não recebe nem soma valores, apenas a origem do clique fica registrada para medir o alcance da campanha.</p>
+          <p class="source-note"><strong>Visitas medidas no Google Analytics:</strong> este site usa o Google Analytics 4 (ID <em>G-1N829CZXMP</em>). Cada clique em um link de doação é registrado no painel do Analytics como o evento <em>clique_doacao_ong</em>, com o nome da ONG clicada — em Relatórios → Engajamento → Eventos você vê quantas pessoas clicaram para doar a partir daqui, e para qual ONG foram. O valor da doação em si só aparece para a ONG, porque o pagamento acontece no site dela.</p>
         </div>
       </section>
     </main>
@@ -1473,6 +1482,51 @@ Cê vira meu sono.</p>
             navigator.clipboard.writeText(ta.value).then(done, function(){ ta.select(); st.textContent = "Selecione o texto e copie manualmente."; });
           } else { ta.select(); st.textContent = "Selecione o texto e copie manualmente."; }
         });
+      })();
+    </script>
+    <script>
+      /* ---------- Google Analytics: cliques nos links de doação das ONGs ---------- */
+      (function(){
+        function ongInfo(link){
+          var href = (link.getAttribute("href") || "").toLowerCase();
+          var slug = (link.getAttribute("data-ong") || "").toLowerCase();
+          if(slug === "acao_da_cidadania" || href.indexOf("acaodacidadania") >= 0) return { nome: "Ação da Cidadania", slug: "acao_da_cidadania" };
+          if(slug === "amigos_do_bem" || href.indexOf("amigosdobem") >= 0) return { nome: "Amigos do Bem", slug: "amigos_do_bem" };
+          if(slug === "cufa" || href.indexOf("cufa.org") >= 0) return { nome: "CUFA", slug: "cufa" };
+          if(slug === "gastromotiva" || href.indexOf("gastromotiva") >= 0) return { nome: "Gastromotiva", slug: "gastromotiva" };
+          if(slug === "banco_de_alimentos" || href.indexOf("bancodealimentos") >= 0) return { nome: "ONG Banco de Alimentos", slug: "banco_de_alimentos" };
+          if(slug === "wfp" || href.indexOf("wfp.org") >= 0) return { nome: "WFP — Programa Mundial de Alimentos", slug: "wfp" };
+          if(href.indexOf("unicef") >= 0) return { nome: "UNICEF", slug: "unicef" };
+          return { nome: slug || "ONG", slug: slug || "desconhecida" };
+        }
+        function isDonationLink(link){
+          var href = link.getAttribute("href") || "";
+          if(link.id === "donateGo") return true;
+          if(href.indexOf("utm_campaign=arrecadacao_comunitaria") >= 0) return true;
+          var domains = ["acaodacidadania.org.br","amigosdobem.org","cufa.org.br","gastromotiva.org","bancodealimentos.org.br","wfp.org/support-us","unicef.org"];
+          for(var i = 0; i < domains.length; i++){ if(href.indexOf(domains[i]) >= 0) return true; }
+          return false;
+        }
+        document.addEventListener("click", function(e){
+          var link = e.target && e.target.closest ? e.target.closest("a") : null;
+          if(!link || !isDonationLink(link)) return;
+          var info = ongInfo(link);
+          var texto = (link.textContent || "").trim().replace(/\s+/g, " ").slice(0, 120);
+          var valor = "";
+          var m = texto.match(/R\$\s*(\d+)/);
+          if(m) valor = m[1];
+          if(typeof gtag === "function"){
+            gtag("event", "clique_doacao_ong", {
+              ong_nome: info.nome,
+              ong_slug: info.slug,
+              link_url: link.href,
+              link_texto: texto,
+              valor_referencia: valor,
+              pagina_origem: window.location.pathname,
+              transport_type: "beacon"
+            });
+          }
+        }, true);
       })();
     </script>
   </body>
