@@ -356,6 +356,41 @@
       @media (max-width:900px){ .ongs{grid-template-columns:1fr 1fr} }
       @media (max-width:560px){ .ongs{grid-template-columns:1fr} }
       .source-note{margin-top:18px;font-size:.88rem;color:var(--ink2)}
+
+      /* ---------- CONTRATAR / ORÇAMENTO / AGENDA / PLAY NAS FAIXAS ---------- */
+      .tracks li{align-items:center}
+      .tracks li .tname{flex:1;min-width:0}
+      .track-play{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);border-radius:999px;padding:6px 14px;font:inherit;font-size:.82rem;font-weight:800;cursor:pointer;text-decoration:none;min-height:2.25rem}
+      .track-play:hover{border-color:var(--gold)}
+      .track-play.here{background:var(--gold-bright);color:#221a04;border-color:var(--gold-bright)}
+      .listen-note{margin-top:14px;font-size:.9rem;color:var(--ink2)}
+      .hire-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+      .hire-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:10px}
+      .hire-card h3{font-size:1.12rem;font-weight:800}
+      .hire-card p{color:var(--ink2);margin:0;font-size:.96rem;flex:1}
+      .hire-card .btn{align-self:flex-start}
+      @media (max-width:760px){ .hire-grid{grid-template-columns:1fr} }
+      .agenda-list{margin-top:28px;display:flex;flex-direction:column;gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--surface)}
+      .agenda-item{display:grid;grid-template-columns:170px 1fr;gap:18px;padding:22px 24px;border-top:1px solid var(--line)}
+      .agenda-item:first-child{border-top:none}
+      .agenda-when{font-weight:900;color:var(--gold-ink);font-size:.95rem;line-height:1.35}
+      .agenda-item h3{font-size:1.08rem;font-weight:800}
+      .agenda-item p{color:var(--ink2);margin:6px 0 0;font-size:.96rem}
+      @media (max-width:640px){ .agenda-item{grid-template-columns:1fr;gap:6px} }
+      .budget{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+      .budget h3{font-size:1.3rem;font-weight:800}
+      .budget>p{color:var(--ink2);margin:8px 0 0;max-width:640px}
+      .budget form{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+      .budget label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:.92rem}
+      .budget label.full{grid-column:1/-1}
+      .budget input,.budget select,.budget textarea{font:inherit;font-weight:400;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:3rem;width:100%}
+      .budget textarea{min-height:110px;resize:vertical}
+      @media (max-width:640px){ .budget form{grid-template-columns:1fr} }
+      .budget-out{margin-top:20px;display:none}
+      .budget-out.show{display:block}
+      .budget-out textarea{width:100%;min-height:170px;font:inherit;font-size:.95rem;padding:14px 16px;border-radius:12px;border:1px dashed var(--gold);background:var(--surface2);color:var(--ink);resize:vertical}
+      .budget-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;align-items:center}
+      .budget-hint{font-size:.88rem;color:var(--ink2);margin-top:10px}
     </style>
   </head>
   <body>
@@ -470,6 +505,46 @@
         </div>
       </section>
 
+      <!-- AGENDA DE LANÇAMENTOS -->
+      <section id="agenda" class="view-section" data-view="musicas" hidden>
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Agenda de lançamentos</h2>
+            <p>O que já está no ar e o ritmo de novidades de Schinayder. Lançamento novo é sempre anunciado primeiro nas redes e no perfil do Spotify — siga para não perder.</p>
+          </div>
+          <div class="agenda-list">
+            <div class="agenda-item">
+              <div class="agenda-when">Todos os dias · 7h</div>
+              <div>
+                <h3>Vídeo diário de uma música do catálogo</h3>
+                <p>Um vídeo de cenário de uma música de Schinayder por dia, no Instagram, Facebook, TikTok e YouTube Shorts — o catálogo tem mais de 60 músicas na fila.</p>
+              </div>
+            </div>
+            <div class="agenda-item">
+              <div class="agenda-when">Já no ar</div>
+              <div>
+                <h3>Álbuns de 2026 nas plataformas</h3>
+                <p><em>Mandelão</em>, <em>Mesa de vidro</em>, <em>O Kapa</em>, <em>Felicidades</em>, <em>Fim de tarde</em> e <em>Light up high</em> estão publicados e disponíveis para ouvir no Spotify e nas demais plataformas.</p>
+              </div>
+            </div>
+            <div class="agenda-item">
+              <div class="agenda-when">Em andamento</div>
+              <div>
+                <h3>Letras sincronizadas chegando às plataformas</h3>
+                <p>As letras autorais das músicas foram enviadas pelo DistroKid para exibição sincronizada nas plataformas de música, para você cantar junto lendo a letra oficial.</p>
+              </div>
+            </div>
+            <div class="agenda-item">
+              <div class="agenda-when">Próximos lançamentos</div>
+              <div>
+                <h3>Novidades anunciadas nas redes</h3>
+                <p>As próximas músicas e singles são anunciados no <a href="https://www.instagram.com/hallef.schinayder/" target="_blank" rel="noopener">Instagram @hallef.schinayder</a> e chegam primeiro a quem <a href="https://open.spotify.com/artist/7IlozlSg4f1Yy7WZbRASZR" target="_blank" rel="noopener">segue Schinayder no Spotify</a>.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- LIVROS -->
       <section id="livros" class="view-section" data-view="livros" hidden>
         <div class="wrap">
@@ -486,8 +561,10 @@
                 <p>Um livro para quem sempre olhou aqueles símbolos — o olho, o escaravelho, o falcão, o ankh — e quis saber o que eles realmente dizem. Hallef apresenta a escrita sagrada dos faraós e o que cada sinal carrega de significado.</p>
                 <div class="foot">
                   <span class="amazon-note">À venda na Amazon</span>
+                  <a class="btn btn-gold" href="https://www.amazon.com.br/s?k=Hieroglifos+Escrita+Sagrada+do+Egito+Antigo+Hallef+Schinayder" target="_blank" rel="noopener">Buscar e comprar na Amazon</a>
                   <a class="btn btn-lapis" href="https://www.topleituras.com/listas/historia-antiga?p=2" target="_blank" rel="noopener">Ver o livro listado</a>
                 </div>
+                <p style="font-size:.88rem">A busca abre a Amazon com o título e o nome do autor já preenchidos — é lá que a compra é concluída, no ambiente seguro da Amazon.</p>
               </div>
             </article>
             <article class="book">
@@ -499,7 +576,8 @@
                 <div class="foot">
                   <span class="tag">Literatura</span>
                   <span class="tag">Autor: Hallef Schinayder</span>
-                  <span class="amazon-note">Livros do autor na Amazon</span>
+                  <span class="tag">Em escrita — ainda sem link de venda</span>
+                  <a class="btn btn-lapis" href="https://www.amazon.com.br/s?k=Hallef+Schinayder" target="_blank" rel="noopener">Buscar o autor na Amazon</a>
                 </div>
               </div>
             </article>
@@ -577,6 +655,72 @@ Cê vira meu sono.</p>
         </div>
       </section>
 
+      <!-- CONTRATAR / ORÇAMENTO -->
+      <section id="contratar" class="view-section" data-view="sobre">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Contrate Hallef Schinayder</h2>
+            <p>Licenciamento de músicas, shows e edição de vídeo: escolha o que você precisa e monte seu pedido de orçamento aqui mesmo. O contato é feito pelos perfis oficiais — Instagram <strong>@hallef.schinayder</strong> e TikTok <strong>@dj_schinayder</strong>.</p>
+          </div>
+          <div class="hire-grid">
+            <div class="hire-card">
+              <h3>Licenciamento de músicas</h3>
+              <p>Mais de 60 músicas 100% autorais — letra, melodia e produção de Hallef — para trilha de vídeos, podcasts, projetos e campanhas. Sem sample e sem coautoria: um único autor para autorizar.</p>
+              <button class="btn btn-lapis hire-pick" type="button" data-service="Licenciamento de música">Pedir orçamento</button>
+            </div>
+            <div class="hire-card">
+              <h3>Shows e apresentações</h3>
+              <p>Schinayder ao vivo com o repertório dos álbuns <em>Mandelão</em>, <em>Mesa de vidro</em> e <em>O Kapa</em> — para eventos, casas de show e projetos culturais em Uberlândia e região.</p>
+              <button class="btn btn-lapis hire-pick" type="button" data-service="Show / apresentação">Pedir orçamento</button>
+            </div>
+            <div class="hire-card">
+              <h3>Edição de vídeo</h3>
+              <p>Vídeos curtos verticais e lyric videos com cenário, no padrão dos vídeos diários das próprias músicas. Perfis freelancer ativos no 99Freelas e na Workana.</p>
+              <button class="btn btn-lapis hire-pick" type="button" data-service="Edição de vídeo">Pedir orçamento</button>
+            </div>
+          </div>
+
+          <div class="budget" id="orcamento">
+            <h3>Formulário de orçamento</h3>
+            <p>Preencha os campos e toque em “Montar mensagem”. A página gera um texto pronto com o seu pedido — aí é só copiar e enviar pelo Instagram <strong>@hallef.schinayder</strong>. Nada é enviado automaticamente por aqui.</p>
+            <form id="budgetForm">
+              <label>Seu nome ou empresa
+                <input type="text" id="bfName" autocomplete="name" placeholder="Ex.: Padaria do Bairro / Ana Souza" />
+              </label>
+              <label>Tipo de serviço
+                <select id="bfService">
+                  <option>Licenciamento de música</option>
+                  <option>Show / apresentação</option>
+                  <option>Edição de vídeo</option>
+                  <option>Outro projeto</option>
+                </select>
+              </label>
+              <label class="full">O que você precisa?
+                <textarea id="bfDetails" placeholder="Conte o projeto: qual música quer licenciar, data e cidade do show, ou quantos vídeos precisa editar…"></textarea>
+              </label>
+              <label>Prazo desejado
+                <input type="text" id="bfDeadline" placeholder="Ex.: até o fim do mês / 20 de janeiro" />
+              </label>
+              <label>Seu contato para resposta
+                <input type="text" id="bfContact" placeholder="Instagram, e-mail ou telefone — como preferir ser respondido" />
+              </label>
+              <div>
+                <button class="btn btn-gold" type="submit">Montar mensagem do pedido</button>
+              </div>
+            </form>
+            <div class="budget-out" id="budgetOut">
+              <textarea id="budgetMsg" readonly aria-label="Mensagem pronta do pedido de orçamento"></textarea>
+              <div class="budget-actions">
+                <button class="btn btn-lapis" id="budgetCopy" type="button">Copiar mensagem</button>
+                <a class="btn btn-gold" href="https://www.instagram.com/hallef.schinayder/" target="_blank" rel="noopener">Abrir o Instagram para enviar</a>
+                <span class="copied" id="budgetMsgStatus" role="status"></span>
+              </div>
+              <p class="budget-hint">Cole a mensagem na conversa (Direct) do Instagram @hallef.schinayder. Guarde uma cópia com você: este formulário não salva nem envia nada sozinho.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- SOBRE -->
       <section id="sobre" class="view-section" data-view="sobre">
         <div class="wrap">
@@ -608,7 +752,7 @@ Cê vira meu sono.</p>
               <a class="handle" href="https://www.boomplay.com/artists/EQJGzxToDymftH_Xpt2PgaUn" target="_blank" rel="noopener">Boomplay — Hallef Schinayder</a>
               <a class="handle" href="https://www.qobuz.com/br-pt/album/mandelao-schinayder/gj8bgu6voogdx" target="_blank" rel="noopener">Qobuz — Mandelão</a>
               <a class="handle" href="https://www.facebook.com/reel/2383003292510228/" target="_blank" rel="noopener">Facebook — “Cê Vira Meu Sono”</a>
-              <span class="handle">Instagram — @hallef.schinayder</span>
+              <a class="handle" href="https://www.instagram.com/hallef.schinayder/" target="_blank" rel="noopener">Instagram — @hallef.schinayder</a>
               <span class="handle">TikTok — @dj_schinayder</span>
               <span class="handle">YouTube — canal Schinayder</span>
             </div>
@@ -824,22 +968,53 @@ Cê vira meu sono.</p>
       renderTab("cantor");
 
       /* ---------- Discografia interativa ---------- */
+      var ARTIST_URL = "https://open.spotify.com/artist/7IlozlSg4f1Yy7WZbRASZR";
       var ALBUMS = [
         { id:"mandelao", name:"Mandelão", meta:"2026 · Hip-Hop/Rap · 11266658 Records DK",
           desc:"O álbum que reúne a fase atual de Schinayder, com “Cê Vira Meu Sono” entre as faixas.",
-          tracks:["Cê Vira Meu Sono"] },
+          tracks:[{ n:"Cê Vira Meu Sono", u:"https://open.spotify.com/track/2aahA7pPsB973cPqkKMorW" }] },
         { id:"mesa", name:"Mesa de vidro", meta:"2026 · Álbum publicado no Jamendo",
           desc:"Três faixas em volta da mesma imagem: a mesa — de vidro, de boteco, cheia de gente e de história.",
-          tracks:["Mesa de vidro","Copos de vidro","Mesa cheia"] },
+          tracks:[
+            { n:"Mesa de vidro", u:"https://open.spotify.com/track/7EoD07DSidHrnsG3KC85Ao" },
+            { n:"Copos de vidro", u:"https://open.spotify.com/track/1NR7ojKwQRLPbINapilnU4" },
+            { n:"Mesa cheia", u:"https://open.spotify.com/track/1qbMTxWsdiA2jGT18m5UDC" }
+          ] },
         { id:"okapa", name:"O Kapa", meta:"2026 · Álbum",
           desc:"Álbum de faixas como “Delírio” e “Noite lenta”, no catálogo de Schinayder no Anghami.",
-          tracks:["Delírio","Infinito","Noite lenta","Noite lenta parte 2","Modo calmo","Perfume","Máfia","Rei do gelo","Família"] },
+          tracks:[
+            { n:"Delírio", u:"https://open.spotify.com/track/04g70rUTsl7KH3eJVlK8O8" },
+            { n:"Infinito", u:"https://open.spotify.com/track/5Nefm0iMfeGdPhOcHLWBH7" },
+            { n:"Noite lenta", u:"https://open.spotify.com/track/1QLTm7cndCMjmutXOCaoaA" },
+            { n:"Noite lenta parte 2", u:"https://open.spotify.com/track/224QNECyTyvmZGtrSTCFa6" },
+            { n:"Modo calmo", u:"https://open.spotify.com/track/1afLwLkXtIWLurrW5cymMb" },
+            { n:"Perfume", u:"https://open.spotify.com/track/21wgQMgOWtxgOlEo1ZRdAS" },
+            { n:"Máfia", u:"https://open.spotify.com/track/4OwQpfP61cYsNPRrf8cedb" },
+            { n:"Rei do gelo", u:"https://open.spotify.com/track/4B6OfGKarDEHPWBEfjhs2T" },
+            { n:"Família", u:"https://open.spotify.com/track/1VtjlLep4RUTDyN7DsFp8g" }
+          ] },
         { id:"light", name:"Light up high", meta:"2026 · Álbum · 9 faixas em inglês",
           desc:"O lado internacional do catálogo: nove músicas em inglês, do título “Light up high” a “Shadow”.",
-          tracks:["Light up high","Can't see it","My skin","I lose control","They tried","My own mind","Late nigth","Beach sand","Shadow"] },
+          tracks:[
+            { n:"Light up high", u:"https://open.spotify.com/track/0Zs717RtQUjwbxxcRlwcZl" },
+            { n:"Can't see it", u:"https://open.spotify.com/track/7ofsJnuA78lQhk4VPYVfXq" },
+            { n:"My skin", u:"https://open.spotify.com/track/3uG43QBIDimcgDoiT1tIzQ" },
+            { n:"I lose control", u:"https://open.spotify.com/track/7euYHDYjWY38USpqx9wWgh" },
+            { n:"They tried", u:"https://open.spotify.com/track/72JvnkT7LBqFVFePG3QZMm" },
+            { n:"My own mind", u:"https://open.spotify.com/track/6K0w3j7e7vGblqOgDr5qKZ" },
+            { n:"Late nigth", u:"https://open.spotify.com/track/1GUqsxFB2IwXGhgaWhlJz9" },
+            { n:"Beach sand", u:"https://open.spotify.com/track/1eanAcacIuGqoeQC7qeNq3" },
+            { n:"Shadow", u:"https://open.spotify.com/track/2v0lrRfe9Ke2GZaISML2WX" }
+          ] },
         { id:"felicidades", name:"Felicidades · Fim de tarde", meta:"2026 · Álbuns",
-          desc:"Dois outros álbuns do catálogo de Schinayder nas plataformas, ao lado de singles como “Calor do Sol”.",
-          tracks:["Felicidades (álbum)","Fim de tarde (álbum)","Calor do Sol (single)"] }
+          desc:"Dois outros álbuns do catálogo de Schinayder nas plataformas: Felicidades, com “Calor do Sol”, e Fim de tarde, com “Claro em brasa”, “Foi sem querer” e “Volta”.",
+          tracks:[
+            { n:"Felicidades", u:"https://open.spotify.com/track/1eWM7wpFpefAXFJy3JSvNP" },
+            { n:"Calor do Sol", u:"https://open.spotify.com/track/1WAKA4P3eYE4CD4VrqTw1S" },
+            { n:"Claro em brasa", u:"https://open.spotify.com/track/26HxBJW4AGYzuDFjQDr1N1" },
+            { n:"Foi sem querer", u:"https://open.spotify.com/track/1w7gleTIwWjrmTcP1BQIfA" },
+            { n:"Volta", u:"https://open.spotify.com/track/5GX5vC6Po2bBrs41dEBzZC" }
+          ] }
       ];
       var listEl = document.getElementById("albumList");
       var detailEl = document.getElementById("albumDetail");
@@ -849,8 +1024,38 @@ Cê vira meu sono.</p>
         var m = document.createElement("div"); m.className = "meta"; m.textContent = a.meta;
         var p = document.createElement("p"); p.textContent = a.desc;
         var ul = document.createElement("ul"); ul.className = "tracks";
-        a.tracks.forEach(function(t){ var li = document.createElement("li"); li.textContent = t; ul.appendChild(li); });
-        detailEl.appendChild(h); detailEl.appendChild(m); detailEl.appendChild(p); detailEl.appendChild(ul);
+        a.tracks.forEach(function(t){
+          var li = document.createElement("li");
+          var nm = document.createElement("span"); nm.className = "tname"; nm.textContent = t.n;
+          li.appendChild(nm);
+          if(t.n === "Cê Vira Meu Sono"){
+            var bp = document.createElement("button");
+            bp.type = "button"; bp.className = "track-play here"; bp.textContent = "▶ Ouvir aqui";
+            bp.addEventListener("click", function(){
+              var au = document.getElementById("audioCe");
+              var pl = document.getElementById("player");
+              if(pl){ pl.scrollIntoView({ behavior: "smooth", block: "center" }); }
+              if(au){ au.play(); }
+            });
+            li.appendChild(bp);
+          } else if(t.u){
+            var lk = document.createElement("a");
+            lk.className = "track-play"; lk.textContent = "▶ Ouvir no Spotify";
+            lk.href = t.u;
+            lk.target = "_blank"; lk.rel = "noopener";
+            li.appendChild(lk);
+          } else {
+            var pf = document.createElement("a");
+            pf.className = "track-play"; pf.textContent = "Ver perfil no Spotify";
+            pf.href = ARTIST_URL;
+            pf.target = "_blank"; pf.rel = "noopener";
+            li.appendChild(pf);
+          }
+          ul.appendChild(li);
+        });
+        var note = document.createElement("p"); note.className = "listen-note";
+        note.textContent = "“Cê Vira Meu Sono” toca aqui mesmo na página. As demais faixas listadas abrem direto na própria música no Spotify, pelo link oficial de cada faixa.";
+        detailEl.appendChild(h); detailEl.appendChild(m); detailEl.appendChild(p); detailEl.appendChild(ul); detailEl.appendChild(note);
       }
       ALBUMS.forEach(function(a, i){
         var b = document.createElement("button");
@@ -1201,6 +1406,47 @@ Cê vira meu sono.</p>
           }
         }
         syncDonate();
+      })();
+
+      /* ---------- Orçamento: monta a mensagem pronta para o visitante enviar ---------- */
+      (function(){
+        var form = document.getElementById("budgetForm");
+        if(!form) return;
+        var sel = document.getElementById("bfService");
+        document.querySelectorAll(".hire-pick").forEach(function(b){
+          b.addEventListener("click", function(){
+            sel.value = b.getAttribute("data-service");
+            document.getElementById("orcamento").scrollIntoView({ behavior: "smooth", block: "start" });
+            document.getElementById("bfName").focus({ preventScroll: true });
+          });
+        });
+        form.addEventListener("submit", function(e){
+          e.preventDefault();
+          var name = document.getElementById("bfName").value.trim();
+          var details = document.getElementById("bfDetails").value.trim();
+          var deadline = document.getElementById("bfDeadline").value.trim();
+          var contact = document.getElementById("bfContact").value.trim();
+          var lines = ["Olá, Hallef! Vim pelo seu site e quero um orçamento.", ""];
+          lines.push("Serviço: " + sel.value);
+          if(name) lines.push("Nome/empresa: " + name);
+          if(details){ lines.push(""); lines.push("O que eu preciso:"); lines.push(details); }
+          if(deadline) lines.push("Prazo desejado: " + deadline);
+          if(contact) lines.push("Meu contato para resposta: " + contact);
+          lines.push("");
+          lines.push("Aguardo o retorno. Obrigado!");
+          document.getElementById("budgetMsg").value = lines.join("\n");
+          document.getElementById("budgetOut").classList.add("show");
+          document.getElementById("budgetMsgStatus").textContent = "";
+          document.getElementById("budgetOut").scrollIntoView({ behavior: "smooth", block: "nearest" });
+        });
+        document.getElementById("budgetCopy").addEventListener("click", function(){
+          var ta = document.getElementById("budgetMsg");
+          var st = document.getElementById("budgetMsgStatus");
+          function done(){ st.textContent = "Mensagem copiada — cole no Direct do Instagram."; }
+          if(navigator.clipboard && navigator.clipboard.writeText){
+            navigator.clipboard.writeText(ta.value).then(done, function(){ ta.select(); st.textContent = "Selecione o texto e copie manualmente."; });
+          } else { ta.select(); st.textContent = "Selecione o texto e copie manualmente."; }
+        });
       })();
     </script>
   </body>
