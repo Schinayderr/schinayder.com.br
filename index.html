@@ -306,6 +306,56 @@
       .verified-pill{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.35);color:#fff;font-weight:800;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
       .verified-pill i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.18);display:inline-block}
       @media (max-width:640px){ .verified-box{flex-wrap:wrap} .verified-pill{margin-left:76px} }
+
+      /* ---------- MENU PRINCIPAL POR ÁREAS ---------- */
+      nav.bar.main-menu{padding:0}
+      nav.bar.main-menu .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding-top:12px;padding-bottom:12px}
+      .menu-btn{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:14px 16px;border-radius:16px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;cursor:pointer;min-height:4.2rem}
+      .menu-btn strong{font-size:1rem;font-weight:800;line-height:1.15}
+      .menu-btn span{font-size:.82rem;color:var(--ink2);line-height:1.3}
+      .menu-btn[aria-selected="true"]{background:var(--lapis-deep);border-color:var(--lapis-deep);color:#fff}
+      .menu-btn[aria-selected="true"] span{color:#c8d2e4}
+      .menu-btn.solidarity[aria-selected="true"]{background:#7a2e12;border-color:#7a2e12}
+      @media (prefers-color-scheme: dark){ .menu-btn[aria-selected="true"]{background:var(--gold-bright);border-color:var(--gold-bright);color:#221a04} .menu-btn[aria-selected="true"] span{color:#4a3a05} .menu-btn.solidarity[aria-selected="true"]{background:#e07840;border-color:#e07840;color:#2a1204} .menu-btn.solidarity[aria-selected="true"] span{color:#4a240d} }
+      @media (max-width:760px){ nav.bar.main-menu .wrap{grid-template-columns:1fr 1fr} .menu-btn{padding:12px 14px} .menu-btn strong{font-size:.94rem} }
+      .view-section[hidden]{display:none!important}
+
+      /* ---------- SOLIDARIEDADE ---------- */
+      .alert-direct{background:#fff7e6;border:1px solid #e6c87a;border-radius:var(--radius);padding:20px 22px;margin-top:24px;color:#4a3603}
+      @media (prefers-color-scheme: dark){ .alert-direct{background:#2a2108;color:#f3e3a1;border-color:#6b5514} }
+      .alert-direct strong{display:block;font-size:1.05rem;margin-bottom:6px}
+      .alert-direct p{margin:0;font-size:.97rem;line-height:1.55}
+      .impact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+      .impact-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+      .impact-card b{display:block;font-size:2rem;font-weight:900;line-height:1;color:var(--lapis)}
+      @media (prefers-color-scheme: dark){ .impact-card b{color:var(--gold-bright)} }
+      .impact-card strong{display:block;margin-top:10px;font-size:1.02rem}
+      .impact-card p{color:var(--ink2);margin:8px 0 0;font-size:.95rem}
+      @media (max-width:760px){ .impact-grid{grid-template-columns:1fr} }
+      .themes{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:16px}
+      .theme{background:var(--surface2);border-radius:var(--radius);padding:22px}
+      .theme h3{font-size:1.05rem;font-weight:800}
+      .theme p{color:var(--ink2);margin:8px 0 0;font-size:.95rem}
+      @media (max-width:760px){ .themes{grid-template-columns:1fr} }
+      .donate-helper{margin-top:28px;background:var(--lapis-deep);color:#eef1f8;border-radius:var(--radius);padding:28px}
+      .donate-helper h3{color:#fff;font-size:1.4rem}
+      .donate-helper>p{color:#c8d2e4;max-width:680px}
+      .helper-label{font-size:.8rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-bright);margin:22px 0 10px}
+      .helper-opts{display:flex;flex-wrap:wrap;gap:10px}
+      .helper-opt{border:1px solid #35507c;background:rgba(255,255,255,.06);color:#fff;border-radius:999px;padding:10px 16px;font:inherit;font-weight:700;cursor:pointer;min-height:2.75rem}
+      .helper-opt[aria-pressed="true"]{background:var(--gold-bright);color:#221a04;border-color:var(--gold-bright)}
+      .helper-amount{border-radius:14px;padding:12px 18px;font-size:1.05rem}
+      .helper-action{margin-top:24px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+      .helper-note{font-size:.88rem;color:#c8d2e4;max-width:520px}
+      .ongs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+      .ong{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:10px}
+      .ong h3{font-size:1.15rem;font-weight:800}
+      .ong .ong-meta{font-size:.82rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-ink)}
+      .ong p{color:var(--ink2);margin:0;font-size:.96rem;flex:1}
+      .ong .btn{align-self:flex-start;margin-top:6px}
+      @media (max-width:900px){ .ongs{grid-template-columns:1fr 1fr} }
+      @media (max-width:560px){ .ongs{grid-template-columns:1fr} }
+      .source-note{margin-top:18px;font-size:.88rem;color:var(--ink2)}
     </style>
   </head>
   <body>
@@ -324,21 +374,18 @@
       <div class="track" id="tickerTrack"></div>
     </div>
 
-    <nav class="bar" aria-label="Seções da página">
-      <div class="wrap">
-        <a class="chip" href="#habilidades">Habilidades</a>
-        <a class="chip" href="#musica">Música</a>
-        <a class="chip" href="#livros">Livros</a>
-        <a class="chip" href="#letras">Letras</a>
-        <a class="chip" href="#video">Vídeo &amp; serviços</a>
-        <a class="chip" href="#sobre">Sobre</a>
-        <a class="chip" href="#contato">Contato</a>
+    <nav class="bar main-menu" aria-label="Menu principal">
+      <div class="wrap" role="tablist" aria-label="Áreas do site">
+        <button class="menu-btn" type="button" role="tab" aria-selected="true" data-menu="sobre"><strong>Sobre Hallef Schinayder</strong><span>Habilidades, história, vídeo e contato</span></button>
+        <button class="menu-btn" type="button" role="tab" aria-selected="false" data-menu="musicas"><strong>Músicas e letras</strong><span>Ouça, veja os álbuns e leia as letras</span></button>
+        <button class="menu-btn" type="button" role="tab" aria-selected="false" data-menu="livros"><strong>Livros e Histórias</strong><span>Hieróglifos, Sadrac e tradutor</span></button>
+        <button class="menu-btn solidarity" type="button" role="tab" aria-selected="false" data-menu="solidariedade"><strong>Arrecadação comunitária</strong><span>Solidariedade e ONGs verificadas</span></button>
       </div>
     </nav>
 
     <main>
       <!-- HABILIDADES -->
-      <section id="habilidades">
+      <section id="habilidades" class="view-section" data-view="sobre">
         <div class="wrap">
           <div class="sec-head">
             <h2>Um nome, quatro ofícios</h2>
@@ -355,7 +402,7 @@
       </section>
 
       <!-- MÚSICA -->
-      <section id="musica">
+      <section id="musica" class="view-section" data-view="musicas" hidden>
         <div class="wrap">
           <div class="sec-head">
             <h2>Música — Schinayder</h2>
@@ -424,7 +471,7 @@
       </section>
 
       <!-- LIVROS -->
-      <section id="livros">
+      <section id="livros" class="view-section" data-view="livros" hidden>
         <div class="wrap">
           <div class="sec-head">
             <h2>Livros — Hallef Schinayder, escritor</h2>
@@ -472,7 +519,7 @@
       </section>
 
       <!-- LETRAS -->
-      <section id="letras">
+      <section id="letras" class="view-section" data-view="musicas" hidden>
         <div class="wrap">
           <div class="sec-head">
             <h2>Letras</h2>
@@ -507,7 +554,7 @@ Cê vira meu sono.</p>
       </section>
 
       <!-- VÍDEO -->
-      <section id="video">
+      <section id="video" class="view-section" data-view="sobre">
         <div class="wrap">
           <div class="sec-head">
             <h2>Vídeo &amp; serviços</h2>
@@ -531,7 +578,7 @@ Cê vira meu sono.</p>
       </section>
 
       <!-- SOBRE -->
-      <section id="sobre">
+      <section id="sobre" class="view-section" data-view="sobre">
         <div class="wrap">
           <div class="sec-head">
             <h2>Sobre Hallef</h2>
@@ -566,6 +613,122 @@ Cê vira meu sono.</p>
               <span class="handle">YouTube — canal Schinayder</span>
             </div>
           </div>
+        </div>
+      </section>
+      <!-- SOLIDARIEDADE / ARRECADAÇÃO COMUNITÁRIA -->
+      <section id="solidariedade" class="view-section" data-view="solidariedade" hidden>
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Programa de arrecadação comunitária</h2>
+            <p>Uma página de solidariedade para quem quer ajudar pessoas que enfrentam a fome, a pobreza e a dificuldade de ter uma vida saudável. Aqui, Hallef usa a própria visibilidade para divulgar a causa — e direciona você direto para ONGs verificadas.</p>
+          </div>
+
+          <div class="alert-direct" role="note">
+            <strong>Doação direta à ONG — sem intermediário</strong>
+            <p>Esta página <strong>não recebe, não guarda e não repassa dinheiro</strong>. Não há Pix, QR Code ou conta de Hallef para doações aqui. Ao clicar em “Doar no site oficial”, você sai desta página e conclui a doação diretamente no ambiente seguro da ONG escolhida, que é quem recebe o valor e presta contas do trabalho.</p>
+          </div>
+
+          <div class="impact-grid" aria-label="Números da fome no mundo">
+            <div class="impact-card">
+              <b>733 milhões</b>
+              <strong>de pessoas passaram fome em 2023</strong>
+              <p>É 1 em cada 11 pessoas no mundo — e 1 em cada 5 na África, segundo o relatório SOFI 2024, de FAO, FIDA, UNICEF, WFP e OMS.</p>
+            </div>
+            <div class="impact-card">
+              <b>2,33 bilhões</b>
+              <strong>em insegurança alimentar</strong>
+              <p>Pessoas que enfrentaram insegurança alimentar moderada ou grave em 2023: sem acesso constante a comida suficiente e adequada.</p>
+            </div>
+            <div class="impact-card">
+              <b>+150 milhões</b>
+              <strong>a mais do que em 2019</strong>
+              <p>O mundo retrocedeu cerca de 15 anos nos níveis de subnutrição, com crises climáticas, conflitos e choques econômicos empurrando mais famílias para a fome.</p>
+            </div>
+          </div>
+          <p class="source-note">Fonte dos números: <a href="https://brasil.un.org/pt-br/274884-onu-n%C3%ADveis-de-fome-seguem-persistentemente-altos-por-tr%C3%AAs-anos-consecutivos-enquanto-crises" target="_blank" rel="noopener">ONU Brasil — relatório “O Estado da Segurança Alimentar e Nutrição no Mundo” (SOFI 2024)</a>.</p>
+
+          <div class="themes">
+            <div class="theme">
+              <h3>A fome no dia a dia</h3>
+              <p>Quem tem fome tem pressa: crianças vão à escola de estômago vazio e perdem concentração e aprendizado, famílias pulam refeições e a desnutrição atinge justamente quem está em fase de crescimento ou já está doente.</p>
+            </div>
+            <div class="theme">
+              <h3>Pobreza que se repete</h3>
+              <p>Sem renda estável, a família escolhe entre comida, gás, remédio e transporte. A pobreza limita o acesso à escola, ao trabalho e à moradia — e, sem apoio, esse ciclo passa de uma geração para a outra.</p>
+            </div>
+            <div class="theme">
+              <h3>Vida saudável fora do alcance</h3>
+              <p>Uma dieta saudável custa caro para bilhões de pessoas. Some a isso falta de água potável, saneamento e atendimento de saúde, e o resultado é mais doença evitável e menos chance de sair da vulnerabilidade.</p>
+            </div>
+          </div>
+
+          <div class="donate-helper" aria-label="Escolha como ajudar">
+            <h3>Escolha o valor que você sente no coração — e doe direto à ONG</h3>
+            <p>Use os passos abaixo só para organizar sua intenção. O valor final e o pagamento são confirmados <strong>somente no site oficial da ONG</strong>, com Pix, cartão ou boleto oferecidos por ela.</p>
+
+            <div class="helper-label" id="labelOng">1 · Escolha a ONG</div>
+            <div class="helper-opts" id="ongOpts" role="group" aria-labelledby="labelOng"></div>
+
+            <div class="helper-label" id="labelValor">2 · Escolha um valor de referência</div>
+            <div class="helper-opts" id="amountOpts" role="group" aria-labelledby="labelValor">
+              <button class="helper-opt helper-amount" type="button" data-amount="20" aria-pressed="false">R$ 20</button>
+              <button class="helper-opt helper-amount" type="button" data-amount="50" aria-pressed="true">R$ 50</button>
+              <button class="helper-opt helper-amount" type="button" data-amount="100" aria-pressed="false">R$ 100</button>
+              <button class="helper-opt helper-amount" type="button" data-amount="200" aria-pressed="false">R$ 200</button>
+              <button class="helper-opt helper-amount" type="button" data-amount="" aria-pressed="false">Outro valor</button>
+            </div>
+
+            <div class="helper-action">
+              <a class="btn btn-gold" id="donateGo" href="https://doacao.acaodacidadania.org.br/" target="_blank" rel="noopener">Doar R$ 50 direto à Ação da Cidadania no site oficial</a>
+              <span class="helper-note" id="donateNote">Você será direcionado à página oficial da ONG para escolher a forma de pagamento e concluir a doação com segurança.</span>
+            </div>
+          </div>
+
+          <div class="sec-head" style="margin-top:44px">
+            <h2 style="font-size:clamp(1.5rem,3.6vw,2rem)">ONGs verificadas para doar</h2>
+            <p>Organizações com atuação reconhecida no combate à fome no Brasil e no mundo. Confira sempre se o endereço aberto é o site oficial da instituição antes de pagar.</p>
+          </div>
+
+          <div class="ongs">
+            <article class="ong">
+              <span class="ong-meta">Brasil · Desde 1993</span>
+              <h3>Ação da Cidadania</h3>
+              <p>Fundada pelo sociólogo Herbert de Souza, o Betinho, mobiliza o Brasil contra a fome e criou o Natal Sem Fome, a maior campanha solidária de alimentos da América Latina. CNPJ 00.346.076/0001-73.</p>
+              <a class="btn btn-lapis" href="https://doacao.acaodacidadania.org.br/" target="_blank" rel="noopener">Doar no site oficial</a>
+            </article>
+            <article class="ong">
+              <span class="ong-meta">Sertão nordestino · Desde 1993</span>
+              <h3>Amigos do Bem</h3>
+              <p>Leva alimento, água, educação, trabalho, saúde e moradia a famílias do sertão nordestino, para romper o ciclo da miséria. Instituição Nacional Contra a Fome e a Miséria, CNPJ 05.108.918/0001-72.</p>
+              <a class="btn btn-lapis" href="https://amigosdobem.org/como-ajudar/" target="_blank" rel="noopener">Doar no site oficial</a>
+            </article>
+            <article class="ong">
+              <span class="ong-meta">Favelas · Mais de 20 anos</span>
+              <h3>CUFA — Central Única das Favelas</h3>
+              <p>Atua em favelas de todo o Brasil com educação, cultura, esporte, cidadania e campanhas humanitárias de alimentos, como o Mães da Favela, em emergências e ao longo de todo o ano.</p>
+              <a class="btn btn-lapis" href="https://cufa.org.br/doar/" target="_blank" rel="noopener">Doar no site oficial</a>
+            </article>
+            <article class="ong">
+              <span class="ong-meta">Gastronomia social · Desde 2006</span>
+              <h3>Gastromotiva</h3>
+              <p>Usa a comida para transformar vidas: forma cozinheiros, mantém o Refettorio Gastromotiva no Rio e apoia cozinhas solidárias que servem refeições a pessoas em vulnerabilidade, aproveitando alimentos que seriam descartados.</p>
+              <a class="btn btn-lapis" href="https://gastromotiva.org/doe-aqui/" target="_blank" rel="noopener">Doar no site oficial</a>
+            </article>
+            <article class="ong">
+              <span class="ong-meta">Contra o desperdício · Desde 1998</span>
+              <h3>ONG Banco de Alimentos</h3>
+              <p>Coleta alimentos em perfeitas condições que perderiam valor comercial e entrega a 65 instituições parceiras, que atendem cerca de 45 mil pessoas por dia. Tem auditoria independente e relatório anual público.</p>
+              <a class="btn btn-lapis" href="https://bancodealimentos.org.br/" target="_blank" rel="noopener">Doar no site oficial</a>
+            </article>
+            <article class="ong">
+              <span class="ong-meta">Mundo · ONU · Mais de 120 países</span>
+              <h3>Programa Mundial de Alimentos (WFP)</h3>
+              <p>A maior organização humanitária do mundo, da ONU: leva comida a mais de 150 milhões de pessoas em urgência, em guerras, secas, enchentes e outras emergências, e mantém programas de refeição escolar.</p>
+              <a class="btn btn-lapis" href="https://www.wfp.org/support-us" target="_blank" rel="noopener">Doar no site oficial</a>
+            </article>
+          </div>
+
+          <p class="source-note">Também vale conhecer o trabalho do UNICEF com crianças com desnutrição: <a href="https://help.unicef.org/brazil/pt-br/pmax-desnutricao?language=pt-br" target="_blank" rel="noopener">página oficial de doação do UNICEF Brasil</a>. Se não puder doar em dinheiro, doe alimentos não perecíveis em campanhas locais, seja voluntário ou compartilhe esta página — divulgar a causa também ajuda.</p>
         </div>
       </section>
     </main>
@@ -965,6 +1128,79 @@ Cê vira meu sono.</p>
           io.observe(mainPlayer);
         }
         sync();
+      })();
+
+      /* ---------- Menu principal: Sobre / Músicas e letras / Livros / Solidariedade ---------- */
+      (function(){
+        var menuBtns = document.querySelectorAll(".menu-btn");
+        var views = document.querySelectorAll(".view-section");
+        function showView(key, push){
+          menuBtns.forEach(function(b){ b.setAttribute("aria-selected", b.getAttribute("data-menu") === key ? "true" : "false"); });
+          views.forEach(function(v){
+            var on = v.getAttribute("data-view") === key;
+            v.hidden = !on;
+            if(on){ v.querySelectorAll(".reveal").forEach(function(el){ el.classList.add("in"); }); }
+          });
+          if(push){ try{ history.replaceState(null, "", "#" + key); }catch(e){} }
+          window.scrollTo({ top: document.querySelector(".main-menu").offsetTop - 4, behavior: "smooth" });
+        }
+        menuBtns.forEach(function(b){
+          b.addEventListener("click", function(){ showView(b.getAttribute("data-menu"), true); });
+        });
+        var initial = (location.hash || "").replace("#", "");
+        if(["sobre","musicas","livros","solidariedade"].indexOf(initial) >= 0){
+          showView(initial, false);
+        } else {
+          views.forEach(function(v){ v.querySelectorAll(".reveal").forEach(function(el){ if(!v.hidden) el.classList.add("in"); }); });
+        }
+      })();
+
+      /* ---------- Solidariedade: escolher ONG e valor, doar direto no site oficial ---------- */
+      (function(){
+        var ONGS = [
+          { name: "Ação da Cidadania", url: "https://doacao.acaodacidadania.org.br/" },
+          { name: "Amigos do Bem", url: "https://amigosdobem.org/como-ajudar/" },
+          { name: "CUFA", url: "https://cufa.org.br/doar/" },
+          { name: "Gastromotiva", url: "https://gastromotiva.org/doe-aqui/" },
+          { name: "ONG Banco de Alimentos", url: "https://bancodealimentos.org.br/" },
+          { name: "WFP — ONU", url: "https://www.wfp.org/support-us" }
+        ];
+        var ongOpts = document.getElementById("ongOpts");
+        var go = document.getElementById("donateGo");
+        var note = document.getElementById("donateNote");
+        var selectedOng = ONGS[0];
+        var selectedAmount = "50";
+        ONGS.forEach(function(o, i){
+          var b = document.createElement("button");
+          b.type = "button"; b.className = "helper-opt"; b.textContent = o.name;
+          b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
+          b.addEventListener("click", function(){
+            selectedOng = o;
+            ongOpts.querySelectorAll(".helper-opt").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
+            b.setAttribute("aria-pressed","true");
+            syncDonate();
+          });
+          ongOpts.appendChild(b);
+        });
+        document.querySelectorAll("#amountOpts .helper-opt").forEach(function(b){
+          b.addEventListener("click", function(){
+            document.querySelectorAll("#amountOpts .helper-opt").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
+            b.setAttribute("aria-pressed","true");
+            selectedAmount = b.getAttribute("data-amount");
+            syncDonate();
+          });
+        });
+        function syncDonate(){
+          go.href = selectedOng.url;
+          if(selectedAmount){
+            go.textContent = "Doar R$ " + selectedAmount + " direto à " + selectedOng.name + " no site oficial";
+            note.textContent = "Valor de referência: R$ " + selectedAmount + ". Na página oficial da " + selectedOng.name + " você confirma o valor e a forma de pagamento — a doação vai direto para a ONG, sem passar por esta página.";
+          } else {
+            go.textContent = "Escolher o valor e doar direto à " + selectedOng.name + " no site oficial";
+            note.textContent = "Na página oficial da " + selectedOng.name + " você escolhe o valor que sentir no coração e conclui a doação com segurança, direto para a ONG.";
+          }
+        }
+        syncDonate();
       })();
     </script>
   </body>
