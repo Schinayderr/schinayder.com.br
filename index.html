@@ -11,7 +11,7 @@
     <meta property="og:type" content="profile" />
     <meta property="og:title" content="Hallef Schinayder — Cantor, Compositor, Produtor e Escritor" />
     <meta property="og:description" content="Músicas autorais, livros na Amazon e edição de vídeo — tudo de Hallef Schinayder (Schinayder), de Uberlândia, em um só lugar." />
-    <meta property="og:image" content="asset-1-9d39d29d.webp" />
+    <meta property="og:image" content="img-9d39d29d.webp" />
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -243,14 +243,53 @@
       .spotify-alt{display:inline-block;margin-top:12px;font-weight:700;font-size:.94rem}
       @media (max-width:760px){ .spotify-card{grid-template-columns:1fr} .spotify-card iframe{height:352px} }
 
+      /* ---------- FUNDO ANIMADO ---------- */
+      #bgCanvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+      .bg-notes{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+      .bg-notes span{position:absolute;bottom:-8vh;font-family:"Newsreader",Georgia,serif;color:var(--gold);opacity:0;animation:noteFloat linear infinite;will-change:transform,opacity}
+      .bg-notes span:nth-child(3n){color:var(--lapis)}
+      @keyframes noteFloat{
+        0%{transform:translate3d(0,0,0) rotate(-8deg);opacity:0}
+        10%{opacity:.34}
+        55%{opacity:.22}
+        100%{transform:translate3d(4vw,-112vh,0) rotate(14deg);opacity:0}
+      }
+      main,footer,.ticker{position:relative;z-index:1}
+      .hero{z-index:1}
+      @media (prefers-color-scheme: dark){ .bg-notes span{opacity:0} @keyframes noteFloat{0%{transform:translate3d(0,0,0) rotate(-8deg);opacity:0}10%{opacity:.42}55%{opacity:.28}100%{transform:translate3d(4vw,-112vh,0) rotate(14deg);opacity:0}} }
+
+      /* ---------- AO VIVO ---------- */
+      .live-badge{display:none;align-items:center;gap:7px;padding:4px 12px;border-radius:999px;background:#b91c1c;color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.14em;white-space:nowrap}
+      .live-badge .dot{width:8px;height:8px;border-radius:50%;background:#fff;animation:livePulse 1.1s ease-in-out infinite}
+      .player.playing .live-badge{display:inline-flex}
+      @keyframes livePulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
+
+      /* ---------- MINI PLAYER FIXO ---------- */
+      .mini-player{position:fixed;left:12px;right:12px;bottom:calc(12px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));z-index:60;background:var(--lapis-deep);color:#eef1f8;border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:10px 14px;display:none;gap:12px;align-items:center;box-shadow:0 14px 34px rgba(5,10,22,.38);max-width:560px;margin:0 auto}
+      .mini-player.show{display:flex;animation:miniIn .45s ease both}
+      @keyframes miniIn{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}
+      .mini-btn{flex:0 0 auto;width:46px;height:46px;border-radius:50%;border:none;background:var(--gold-bright);color:#221a04;cursor:pointer;display:flex;align-items:center;justify-content:center}
+      .mini-btn svg{width:20px;height:20px;fill:currentColor}
+      .mini-main{flex:1;min-width:0}
+      .mini-top{display:flex;align-items:center;gap:9px;min-width:0}
+      .mini-top strong{font-size:.98rem;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+      .mini-live{display:none;align-items:center;gap:6px;font-size:.66rem;font-weight:800;letter-spacing:.13em;color:#fca5a5;white-space:nowrap}
+      .mini-live .dot{width:7px;height:7px;border-radius:50%;background:#ef4444;animation:livePulse 1.1s ease-in-out infinite}
+      .mini-player.playing .mini-live{display:inline-flex}
+      .mini-sub{font-size:.8rem;color:#c8d2e4;margin-top:1px}
+      .mini-progress{height:4px;border-radius:2px;background:rgba(255,255,255,.18);margin-top:8px;overflow:hidden}
+      .mini-progress i{display:block;height:100%;width:0%;background:var(--gold-bright);border-radius:2px;transition:width .3s linear}
+
       footer{padding:44px 0 30px;color:var(--ink2);font-size:.9rem}
       footer .cols{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;border-top:1px solid var(--line);padding-top:22px}
       footer a{color:var(--ink2)}
     </style>
   </head>
   <body>
+    <canvas id="bgCanvas" aria-hidden="true"></canvas>
+    <div class="bg-notes" id="bgNotes" aria-hidden="true"></div>
     <header class="hero">
-      <img class="bg" src="asset-2-9d39d29d.webp" alt="Ilustração de uma rua de paralelepípedos à noite, com um boteco de madeira iluminado por uma lâmpada e trilhas de luz de carros na avenida — cenário no estilo dos vídeos de música de Schinayder" />
+      <img class="bg" src="img-9d39d29d.webp" alt="Ilustração de uma rua de paralelepípedos à noite, com um boteco de madeira iluminado por uma lâmpada e trilhas de luz de carros na avenida — cenário no estilo dos vídeos de música de Schinayder" />
       <div class="shade"></div>
       <div class="inner wrap">
         <div class="local">Uberlândia · Minas Gerais · Brasil</div>
@@ -323,14 +362,15 @@
               <div class="player-top">
                 <div>
                   <h3>Cê Vira Meu Sono</h3>
-                  <p>Schinayder · álbum Mandelão · toque para ouvir aqui mesmo</p>
+                  <p>Schinayder · álbum Mandelão · fica ao vivo enquanto você navega na página</p>
                 </div>
+                <span class="live-badge" aria-hidden="true"><span class="dot"></span>AO VIVO</span>
                 <div class="eq" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
               </div>
               <input type="range" id="seek" min="0" max="1000" value="0" step="1" aria-label="Progresso da música" />
               <div class="times"><span id="curTime">0:00</span><span id="durTime">2:57</span></div>
             </div>
-            <audio id="audioCe" src="ce-vira-meu-sono.mp3" preload="metadata"></audio>
+            <audio id="audioCe" src="ce-vira-meu-sono.mp3" preload="metadata" loop></audio>
           </div>
 
           <div class="spotify-card reveal">
@@ -383,7 +423,7 @@
           </div>
           <div class="books">
             <article class="book">
-              <img src="asset-4-7adc4937.webp" alt="Ilustração de parede de pedra de templo egípcio com hieróglifos entalhados, Olho de Hórus, ankh, escaravelho e falcão em dourado e azul-lápis" />
+              <img src="img-7adc4937.webp" alt="Ilustração de parede de pedra de templo egípcio com hieróglifos entalhados, Olho de Hórus, ankh, escaravelho e falcão em dourado e azul-lápis" />
               <div class="body">
                 <h3>Hieróglifos: A Escrita Sagrada do Egito Antigo</h3>
                 <div class="sub">Desvende os mistérios da escrita egípcia</div>
@@ -488,7 +528,7 @@ Cê vira meu sono.</p>
             <h2>Sobre Hallef</h2>
           </div>
           <div class="about">
-            <figure><img src="asset-5-6b039d97.webp" alt="Ilustração de um estúdio caseiro à noite, com microfone, fones, teclado MIDI, notebook com ondas de áudio e discos de vinil na parede" /></figure>
+            <figure><img src="img-6b039d97.webp" alt="Ilustração de um estúdio caseiro à noite, com microfone, fones, teclado MIDI, notebook com ondas de áudio e discos de vinil na parede" /></figure>
             <div class="txt">
               <p><strong>Hallef Schinayder Silva Mota</strong> é cantor, compositor, produtor musical e escritor de <strong>Uberlândia (MG)</strong>. Com o nome artístico <strong>Schinayder</strong>, lança músicas que são inteiramente dele: letra, melodia e produção, sem beat de terceiros, sem sample e sem coautoria.</p>
               <p>O catálogo passa de <strong>60 músicas</strong> distribuídas pelo DistroKid, com álbuns como <em>Mandelão</em>, <em>O Kapa</em>, <em>Felicidades</em>, <em>Light up high</em> — este, com nove faixas em inglês — e singles como “Mesa de vidro”, “Cê Vira Meu Sono” e “Vai e Vem”.</p>
@@ -528,6 +568,21 @@ Cê vira meu sono.</p>
       </div>
     </footer>
 
+    <div class="mini-player" id="miniPlayer" aria-label="Música tocando">
+      <button class="mini-btn" id="miniPlayBtn" type="button" aria-label="Pausar Cê Vira Meu Sono">
+        <svg id="miniIconPlay" viewBox="0 0 24 24" aria-hidden="true" style="display:none"><path d="M8 5.5v13l11-6.5z"/></svg>
+        <svg id="miniIconPause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg>
+      </button>
+      <div class="mini-main">
+        <div class="mini-top">
+          <strong>Cê Vira Meu Sono</strong>
+          <span class="mini-live"><span class="dot"></span>AO VIVO</span>
+        </div>
+        <div class="mini-sub">Schinayder · Mandelão</div>
+        <div class="mini-progress" aria-hidden="true"><i id="miniBar"></i></div>
+      </div>
+    </div>
+
     <script>
       /* ---------- Abas de ofícios ---------- */
       var TABS = {
@@ -535,28 +590,28 @@ Cê vira meu sono.</p>
           title: "Cantor & compositor",
           text: "Schinayder canta o que escreve. As músicas nascem de madrugadas, mesas de boteco e idas e vindas — e cada letra é dele, do primeiro ao último verso.",
           items: ["Mais de 60 músicas lançadas nas plataformas", "Singles: “Mesa de vidro”, “Cê Vira Meu Sono”, “Vai e Vem”, “Calor do Sol”", "Álbuns: Mandelão, O Kapa, Felicidades, Light up high, Fim de tarde"],
-          img: "asset-6-9d39d29d.webp",
+          img: "img-9d39d29d.webp",
           alt: "Ilustração de rua à noite com boteco iluminado e trilhas de luz de carros"
         },
         produtor: {
           title: "Produtor musical",
           text: "Nos créditos das plataformas, Hallef Schinayder assina como letrista, compositor e produtor. Ele monta a faixa inteira — da ideia à versão final que sobe pelo DistroKid.",
           items: ["Créditos de composição e produção no Qobuz e nas plataformas", "Catálogo 100% autoral: sem beat comprado, sem sample, sem coautoria", "Músicas disponíveis para licenciamento como trilha"],
-          img: "asset-7-6b039d97.webp",
+          img: "img-6b039d97.webp",
           alt: "Ilustração de estúdio caseiro com microfone, teclado MIDI e notebook"
         },
         escritor: {
           title: "Escritor",
           text: "Autor de “Hieróglifos: A Escrita Sagrada do Egito Antigo”, à venda na Amazon, e escritor da história de Sadrac, que vem desenvolvendo. A mesma mão que escreve refrões escreve livros.",
           items: ["“Hieróglifos: A Escrita Sagrada do Egito Antigo” — Amazon", "“A história de Sadrac” — frente literária do autor", "Temas: símbolos, história antiga e narrativa"],
-          img: "asset-8-7adc4937.webp",
+          img: "img-7adc4937.webp",
           alt: "Ilustração de parede egípcia com hieróglifos, Olho de Hórus e ankh"
         },
         editor: {
           title: "Editor de vídeo",
           text: "Edita os vídeos diários das próprias músicas — cenários, letra sincronizada e formato vertical — e oferece o mesmo serviço para outros criadores e negócios.",
           items: ["Vídeos curtos verticais para Instagram, TikTok e YouTube Shorts", "Lyric videos só com cenários, sem precisar aparecer", "Perfis freelancer ativos no 99Freelas e na Workana"],
-          img: "asset-9-9d39d29d.webp",
+          img: "img-9d39d29d.webp",
           alt: "Ilustração de cenário noturno usado nos vídeos de música de Schinayder"
         }
       };
@@ -761,6 +816,135 @@ Cê vira meu sono.</p>
           navigator.clipboard.writeText(text).then(done, function(){ msg.textContent = "Selecione o texto da bio e copie manualmente."; });
         } else { msg.textContent = "Selecione o texto da bio e copie manualmente."; }
       });
+
+      /* ---------- Fundo animado: notas, partículas e ondas ---------- */
+      (function(){
+        var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        var notesBox = document.getElementById("bgNotes");
+        var glyphs = ["♪","♫","♩","♬","♪","♫"];
+        for(var n = 0; n < 14; n++){
+          var s = document.createElement("span");
+          s.textContent = glyphs[n % glyphs.length];
+          s.style.left = (3 + (n * 67) % 92) + "%";
+          s.style.fontSize = (1.1 + ((n * 37) % 16) / 10) + "rem";
+          s.style.animationDuration = (26 + (n * 53) % 30) + "s";
+          s.style.animationDelay = (-(n * 41) % 40) + "s";
+          notesBox.appendChild(s);
+        }
+        var canvas = document.getElementById("bgCanvas");
+        var ctx = canvas.getContext("2d");
+        var W = 0, H = 0, parts = [], phase = 0, raf = null;
+        var dark = window.matchMedia("(prefers-color-scheme: dark)");
+        function resize(){
+          var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+          W = window.innerWidth; H = window.innerHeight;
+          canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+        function makeParts(){
+          parts = [];
+          var count = Math.max(18, Math.min(46, Math.round(W / 34)));
+          for(var i = 0; i < count; i++){
+            parts.push({
+              x: Math.random() * W,
+              y: Math.random() * H,
+              r: 1 + Math.random() * 2.2,
+              vy: 0.12 + Math.random() * 0.35,
+              vx: (Math.random() - 0.5) * 0.16,
+              a: 0.12 + Math.random() * 0.3,
+              gold: Math.random() > 0.45
+            });
+          }
+        }
+        function colors(){
+          return dark.matches
+            ? { gold: "232,200,90", lapis: "126,166,221" }
+            : { gold: "169,126,18", lapis: "23,58,107" };
+        }
+        function drawWaves(c){
+          var live = document.body.classList.contains("music-live");
+          var amp = live ? 15 : 8;
+          ctx.lineWidth = 1.4;
+          for(var w = 0; w < 2; w++){
+            ctx.beginPath();
+            ctx.strokeStyle = "rgba(" + (w ? c.lapis : c.gold) + "," + (w ? 0.13 : 0.16) + ")";
+            var baseY = H - 60 - w * 26;
+            for(var x = 0; x <= W; x += 14){
+              var y = baseY + Math.sin(x / 130 + phase * (0.7 + w * 0.3) + w * 1.7) * amp
+                      + Math.sin(x / 47 + phase * 1.4) * amp * 0.35;
+              if(x === 0){ ctx.moveTo(x, y); } else { ctx.lineTo(x, y); }
+            }
+            ctx.stroke();
+          }
+        }
+        function frame(){
+          var c = colors();
+          var live = document.body.classList.contains("music-live");
+          var speed = live ? 1.9 : 1;
+          ctx.clearRect(0, 0, W, H);
+          phase += 0.008 * speed;
+          parts.forEach(function(p){
+            p.y -= p.vy * speed;
+            p.x += p.vx + Math.sin(phase * 2 + p.y / 90) * 0.12;
+            if(p.y < -6){ p.y = H + 6; p.x = Math.random() * W; }
+            if(p.x < -6){ p.x = W + 6; } if(p.x > W + 6){ p.x = -6; }
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fillStyle = "rgba(" + (p.gold ? c.gold : c.lapis) + "," + p.a + ")";
+            ctx.fill();
+          });
+          drawWaves(c);
+          raf = requestAnimationFrame(frame);
+        }
+        resize(); makeParts();
+        window.addEventListener("resize", function(){ resize(); makeParts(); if(reduceMotion){ ctx.clearRect(0,0,W,H); drawWaves(colors()); } });
+        if(reduceMotion){
+          drawWaves(colors());
+        } else {
+          raf = requestAnimationFrame(frame);
+          document.addEventListener("visibilitychange", function(){
+            if(document.hidden){ if(raf) cancelAnimationFrame(raf); raf = null; }
+            else if(!raf){ raf = requestAnimationFrame(frame); }
+          });
+        }
+      })();
+
+      /* ---------- Música ao vivo: mini player fixo ---------- */
+      (function(){
+        var audio = document.getElementById("audioCe");
+        var mainPlayer = document.getElementById("player");
+        var mini = document.getElementById("miniPlayer");
+        var miniBtn = document.getElementById("miniPlayBtn");
+        var miniPlay = document.getElementById("miniIconPlay");
+        var miniPause = document.getElementById("miniIconPause");
+        var miniBar = document.getElementById("miniBar");
+        var started = false, mainVisible = true;
+        function sync(){
+          var playing = !audio.paused && !audio.ended;
+          document.body.classList.toggle("music-live", playing);
+          mini.classList.toggle("playing", playing);
+          miniPlay.style.display = playing ? "none" : "";
+          miniPause.style.display = playing ? "" : "none";
+          miniBtn.setAttribute("aria-label", playing ? "Pausar Cê Vira Meu Sono" : "Ouvir Cê Vira Meu Sono");
+          mini.classList.toggle("show", started && !mainVisible);
+        }
+        miniBtn.addEventListener("click", function(){
+          if(audio.paused){ audio.play(); } else { audio.pause(); }
+        });
+        audio.addEventListener("play", function(){ started = true; sync(); });
+        audio.addEventListener("pause", sync);
+        audio.addEventListener("timeupdate", function(){
+          if(audio.duration){ miniBar.style.width = (audio.currentTime / audio.duration * 100) + "%"; }
+        });
+        if("IntersectionObserver" in window){
+          var io = new IntersectionObserver(function(entries){
+            mainVisible = entries[0].isIntersecting;
+            sync();
+          }, { threshold: 0.15 });
+          io.observe(mainPlayer);
+        }
+        sync();
+      })();
     </script>
   </body>
 </html>
