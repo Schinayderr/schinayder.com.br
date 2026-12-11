@@ -391,6 +391,14 @@
       .budget-out textarea{width:100%;min-height:170px;font:inherit;font-size:.95rem;padding:14px 16px;border-radius:12px;border:1px dashed var(--gold);background:var(--surface2);color:var(--ink);resize:vertical}
       .budget-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;align-items:center}
       .budget-hint{font-size:.88rem;color:var(--ink2);margin-top:10px}
+      .btn-whatsapp{background:#25d366;color:#06381b}
+      .btn-whatsapp:hover{background:#1ebe5d}
+      .whats-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:22px;background:#e9fbef;border:1px solid #b7e8c6;border-radius:var(--radius);padding:20px 22px}
+      @media (prefers-color-scheme: dark){ .whats-cta{background:#0f2a1a;border-color:#1f4d30} }
+      .whats-cta strong{display:block;font-size:1.08rem}
+      .whats-cta span{display:block;color:var(--ink2);font-size:.95rem;margin-top:2px}
+      .whats-cta .btn{margin-left:auto}
+      @media (max-width:640px){ .whats-cta .btn{margin-left:0} }
     </style>
   </head>
   <body>
@@ -660,7 +668,14 @@ Cê vira meu sono.</p>
         <div class="wrap">
           <div class="sec-head">
             <h2>Contrate Hallef Schinayder</h2>
-            <p>Licenciamento de músicas, shows e edição de vídeo: escolha o que você precisa e monte seu pedido de orçamento aqui mesmo. O contato é feito pelos perfis oficiais — Instagram <strong>@hallef.schinayder</strong> e TikTok <strong>@dj_schinayder</strong>.</p>
+            <p>Licenciamento de músicas, shows e edição de vídeo: escolha o que você precisa e monte seu pedido de orçamento aqui mesmo — ou chame direto no WhatsApp.</p>
+          </div>
+          <div class="whats-cta">
+            <div>
+              <strong>Fale com Hallef no WhatsApp</strong>
+              <span>+55 34 99892-9423 · Resposta direta para licenciamento, shows e edição de vídeo</span>
+            </div>
+            <a class="btn btn-whatsapp" href="https://wa.me/5534998929423?text=Ol%C3%A1%2C%20Hallef!%20Vim%20pelo%20seu%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Chamar no WhatsApp</a>
           </div>
           <div class="hire-grid">
             <div class="hire-card">
@@ -682,7 +697,7 @@ Cê vira meu sono.</p>
 
           <div class="budget" id="orcamento">
             <h3>Formulário de orçamento</h3>
-            <p>Preencha os campos e toque em “Montar mensagem”. A página gera um texto pronto com o seu pedido — aí é só copiar e enviar pelo Instagram <strong>@hallef.schinayder</strong>. Nada é enviado automaticamente por aqui.</p>
+            <p>Preencha os campos e toque em “Montar mensagem”. A página gera um texto pronto com o seu pedido e abre a conversa no WhatsApp de Hallef <strong>+55 34 99892-9423</strong> já com a mensagem preenchida — é só conferir e enviar por lá.</p>
             <form id="budgetForm">
               <label>Seu nome ou empresa
                 <input type="text" id="bfName" autocomplete="name" placeholder="Ex.: Padaria do Bairro / Ana Souza" />
@@ -711,11 +726,12 @@ Cê vira meu sono.</p>
             <div class="budget-out" id="budgetOut">
               <textarea id="budgetMsg" readonly aria-label="Mensagem pronta do pedido de orçamento"></textarea>
               <div class="budget-actions">
+                <a class="btn btn-whatsapp" id="budgetWhats" href="https://wa.me/5534998929423" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
                 <button class="btn btn-lapis" id="budgetCopy" type="button">Copiar mensagem</button>
                 <a class="btn btn-gold" href="https://www.instagram.com/hallef.schinayder/" target="_blank" rel="noopener">Abrir o Instagram para enviar</a>
                 <span class="copied" id="budgetMsgStatus" role="status"></span>
               </div>
-              <p class="budget-hint">Cole a mensagem na conversa (Direct) do Instagram @hallef.schinayder. Guarde uma cópia com você: este formulário não salva nem envia nada sozinho.</p>
+              <p class="budget-hint">Ao tocar em “Enviar pelo WhatsApp”, a conversa abre no número +55 34 99892-9423 com a mensagem já montada. Guarde uma cópia com você: este formulário não salva nada sozinho.</p>
             </div>
           </div>
         </div>
@@ -747,6 +763,7 @@ Cê vira meu sono.</p>
             <h3>Onde encontrar Hallef Schinayder</h3>
             <p>Para ouvir, ler ou contratar: estes são os perfis e páginas oficiais ligados a este nome.</p>
             <div class="handles">
+              <a class="handle" href="https://wa.me/5534998929423?text=Ol%C3%A1%2C%20Hallef!%20Vim%20pelo%20seu%20site." target="_blank" rel="noopener">WhatsApp — +55 34 99892-9423</a>
               <a class="handle" href="https://open.spotify.com/artist/7IlozlSg4f1Yy7WZbRASZR" target="_blank" rel="noopener">Spotify — Schinayder</a>
               <a class="handle" href="https://play.anghami.com/artist/26855130" target="_blank" rel="noopener">Anghami — Hallef Schinayder</a>
               <a class="handle" href="https://www.boomplay.com/artists/EQJGzxToDymftH_Xpt2PgaUn" target="_blank" rel="noopener">Boomplay — Hallef Schinayder</a>
@@ -1434,7 +1451,10 @@ Cê vira meu sono.</p>
           if(contact) lines.push("Meu contato para resposta: " + contact);
           lines.push("");
           lines.push("Aguardo o retorno. Obrigado!");
-          document.getElementById("budgetMsg").value = lines.join("\n");
+          var msg = lines.join("\n");
+          document.getElementById("budgetMsg").value = msg;
+          var whats = document.getElementById("budgetWhats");
+          if(whats){ whats.href = "https://wa.me/5534998929423?text=" + encodeURIComponent(msg); }
           document.getElementById("budgetOut").classList.add("show");
           document.getElementById("budgetMsgStatus").textContent = "";
           document.getElementById("budgetOut").scrollIntoView({ behavior: "smooth", block: "nearest" });
@@ -1442,7 +1462,7 @@ Cê vira meu sono.</p>
         document.getElementById("budgetCopy").addEventListener("click", function(){
           var ta = document.getElementById("budgetMsg");
           var st = document.getElementById("budgetMsgStatus");
-          function done(){ st.textContent = "Mensagem copiada — cole no Direct do Instagram."; }
+          function done(){ st.textContent = "Mensagem copiada — cole no WhatsApp ou no Direct do Instagram."; }
           if(navigator.clipboard && navigator.clipboard.writeText){
             navigator.clipboard.writeText(ta.value).then(done, function(){ ta.select(); st.textContent = "Selecione o texto e copie manualmente."; });
           } else { ta.select(); st.textContent = "Selecione o texto e copie manualmente."; }
