@@ -483,11 +483,11 @@
       .mascot-bubble{position:relative;max-width:330px;background:#fff;color:#101623;border:2px solid var(--gold-bright);border-radius:16px;padding:11px 15px;font-size:.95rem;font-weight:700;line-height:1.35;text-align:center;box-shadow:0 12px 28px rgba(5,10,22,.32);transition:opacity .25s ease,transform .25s ease;z-index:2}
       .mascot-bubble::after{content:"";position:absolute;left:50%;bottom:-9px;width:14px;height:14px;background:#fff;border-right:2px solid var(--gold-bright);border-bottom:2px solid var(--gold-bright);transform:translateX(-50%) rotate(45deg)}
       .mascot-bubble.swap{opacity:0;transform:translateY(5px)}
-      .mascot-stage{width:min(490px,100%);height:432px;cursor:grab;touch-action:pan-y;outline-offset:4px;margin-top:-6px}
+      .mascot-stage{width:min(490px,100%);height:472px;cursor:grab;touch-action:pan-y;outline-offset:4px;margin-top:-6px}
       .mascot-stage:active{cursor:grabbing}
       .mascot-stage canvas{display:block;width:100%;height:100%}
       .mascot-fallback{display:none;width:210px;height:238px;margin:36px auto 0}
-      @media (max-width:820px){ .mascot-card{grid-template-columns:1fr;padding:24px 20px} .mascot-txt{text-align:center} .mascot-txt p{margin-left:auto;margin-right:auto} .mascot-bar{justify-content:center} .mascot-stage{height:384px} }
+      @media (max-width:820px){ .mascot-card{grid-template-columns:1fr;padding:24px 20px} .mascot-txt{text-align:center} .mascot-txt p{margin-left:auto;margin-right:auto} .mascot-bar{justify-content:center} .mascot-stage{height:424px} }
 
       /* ---------- ADSENSE / PUBLICIDADE / LEGAL ---------- */
       .ad-slot{max-width:1120px;margin:22px auto 0;padding:0 20px}
@@ -969,7 +969,7 @@
           <div class="mascot-card" id="mascot">
             <div class="mascot-txt">
               <h2>Conheça o Schinaydinho</h2>
-              <p>O boneco totalmente 3D de Hallef Schinayder, no padrão das estatuetas colecionáveis premium — barba e cabelo esculpidos mecha a mecha, pele de resina fosca, camiseta e calça cargo com dobras e costuras, tênis de cadarço, fone dourado metálico e microfone na mão, sobre base de colecionador com plaquinha, <strong>se exibindo aqui na página</strong>: ele acena, dança, gira igual disco de vinil e pula de alegria — sozinho, de tempos em tempos.</p>
+              <p>O boneco totalmente 3D de Hallef Schinayder, no padrão das estatuetas colecionáveis premium — proporções adultas naturais, rosto com maxilar definido, cabelo escuro esculpido varrido para trás, barba curta aparada seguindo a mandíbula, pele de resina fosca, camiseta off-white e calça cargo cinza-taupe com dobras, bolsos e costuras, tênis brancos de cadarço, fone dourado metálico e microfone na mão, sobre base quadrada preta de colecionador com plaquinha, <strong>se exibindo aqui na página</strong>: ele acena, dança, gira igual disco de vinil e pula de alegria — sozinho, de tempos em tempos.</p>
               <p>Toque nele para fazer uma gracinha, arraste para girar o boneco ou escolha o passo:</p>
               <div class="mascot-bar">
                 <button type="button" data-trick="wave">Acenar</button>
@@ -983,15 +983,25 @@
               <div class="mascot-bubble" id="mascotBubble">Oi! Eu sou o Schinaydinho, mascote do Hallef. Toque em mim pra eu fazer uma gracinha!</div>
               <div class="mascot-stage" id="mascotStage" role="button" tabindex="0" aria-label="Schinaydinho, boneco 3D mascote de Hallef Schinayder. Toque ou aperte Enter para ele acenar, dançar, girar e pular. Arraste para girar o boneco.">
                 <canvas id="mascotCanvas" aria-hidden="true"></canvas>
-                <svg class="mascot-fallback" id="mascotFallback" viewBox="0 0 150 170" aria-hidden="true">
-                  <circle cx="75" cy="62" r="46" fill="#f0bd8d" stroke="#17233b" stroke-width="4"/>
-                  <path d="M29 62 Q30 14 75 13 Q120 14 121 62 L104 62 Q102 30 75 29 Q48 30 46 62 Z" fill="#173a6b" stroke="#17233b" stroke-width="4"/>
-                  <rect x="20" y="52" width="18" height="34" rx="8" fill="#c9a227" stroke="#17233b" stroke-width="4"/>
-                  <rect x="112" y="52" width="18" height="34" rx="8" fill="#c9a227" stroke="#17233b" stroke-width="4"/>
-                  <circle cx="58" cy="64" r="6" fill="#17233b"/><circle cx="92" cy="64" r="6" fill="#17233b"/>
-                  <path d="M60 84 Q75 96 90 84" fill="none" stroke="#17233b" stroke-width="4" stroke-linecap="round"/>
-                  <path d="M38 162 Q42 112 75 110 Q108 112 112 162 Z" fill="#173a6b" stroke="#17233b" stroke-width="4"/>
-                  <path d="M75 122 l4 9 10 1 -7 7 2 10 -9 -5 -9 5 2 -10 -7 -7 10 -1 Z" fill="#c9a227"/>
+                <svg class="mascot-fallback" id="mascotFallback" viewBox="0 0 150 210" aria-hidden="true">
+                  <ellipse cx="75" cy="38" rx="17" ry="21" fill="#d29a6b"/>
+                  <path d="M58 36 Q57 14 75 13 Q93 14 92 36 Q90 24 75 23 Q60 24 58 36Z" fill="#2a1f17"/>
+                  <path d="M61 46 Q63 60 75 61 Q87 60 89 46 Q86 55 75 55 Q64 55 61 46Z" fill="#2e2118"/>
+                  <circle cx="68" cy="38" r="2.2" fill="#241a12"/><circle cx="82" cy="38" r="2.2" fill="#241a12"/>
+                  <path d="M69 49 Q75 53 81 49" fill="none" stroke="#6e3a2e" stroke-width="2" stroke-linecap="round"/>
+                  <rect x="52" y="28" width="8" height="20" rx="4" fill="#d9ab3e"/>
+                  <rect x="90" y="28" width="8" height="20" rx="4" fill="#d9ab3e"/>
+                  <path d="M54 30 Q75 8 96 30" fill="none" stroke="#d9ab3e" stroke-width="4"/>
+                  <path d="M52 66 Q75 58 98 66 L102 108 L48 108Z" fill="#efe9dc"/>
+                  <path d="M52 66 L38 84 L48 90 L52 80Z" fill="#efe9dc"/>
+                  <path d="M98 66 L112 84 L102 90 L98 80Z" fill="#efe9dc"/>
+                  <path d="M44 88 L40 118" stroke="#d29a6b" stroke-width="9" stroke-linecap="round"/>
+                  <path d="M106 88 L96 104" stroke="#d29a6b" stroke-width="9" stroke-linecap="round"/>
+                  <circle cx="94" cy="100" r="7" fill="#3d434f"/>
+                  <path d="M50 108 L100 108 L98 168 L80 168 L75 126 L70 168 L52 168Z" fill="#716a5e"/>
+                  <rect x="46" y="168" width="26" height="9" rx="4" fill="#f4f1e9"/>
+                  <rect x="78" y="168" width="26" height="9" rx="4" fill="#f4f1e9"/>
+                  <rect x="34" y="182" width="82" height="14" rx="2" fill="#14151a"/>
                 </svg>
               </div>
             </div>
@@ -2817,30 +2827,40 @@ Cê vira meu sono.</p>
         stage.addEventListener("pointerup", endPointer);
         stage.addEventListener("pointercancel", function(){ dragging = false; });
 
-        /* ---------- Cena 3D ---------- */
+        /* ---------- Cena 3D: estatueta colecionável realista ---------- */
         var canvas = document.getElementById("mascotCanvas");
         var renderer, scene, camera, root, char, body, head, armR, armL, foreR, foreL, eyeL, eyeR, pendant, micGroup, halo, notes = [], sparkles = [], clouds = [];
+        var lastFrame = 0, frameGap = 33;
+        var clockStart = performance.now();
+        var autoAt = clockStart + 5200;
+        function showFallback(){
+          canvas.style.display = "none";
+          document.getElementById("mascotFallback").style.display = "block";
+          renderer = null;
+        }
         function initScene(){
         try{
           if(typeof THREE === "undefined") throw new Error("three");
-          renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true, antialias: true });
-          renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
-          renderer.shadowMap.enabled = true;
           var softwareGL = false;
           try{
-            var dbg = renderer.getContext().getExtension("WEBGL_debug_renderer_info");
-            var gpuName = dbg ? String(renderer.getContext().getParameter(dbg.UNMASKED_RENDERER_WEBGL)) : "";
-            if(/swift|software|llvmpipe|mesa|virgl|basic render|angle \(google/i.test(gpuName)){
-              softwareGL = true;
-              renderer.setPixelRatio(0.65);
-              renderer.shadowMap.enabled = false;
-              frameGap = 260;
+            var probe = document.createElement("canvas").getContext("webgl2") ||
+                        document.createElement("canvas").getContext("webgl");
+            if(probe){
+              var dbg0 = probe.getExtension("WEBGL_debug_renderer_info");
+              var gpu0 = dbg0 ? String(probe.getParameter(dbg0.UNMASKED_RENDERER_WEBGL)) : "";
+              if(/swift|software|llvmpipe|mesa|virgl|basic render|angle \(google/i.test(gpu0)) softwareGL = true;
+              var lose = probe.getExtension("WEBGL_lose_context");
+              if(lose) lose.loseContext();
             }
           }catch(err){}
+          renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true, antialias: !softwareGL, powerPreference: "high-performance" });
+          renderer.setPixelRatio(softwareGL ? 0.55 : Math.min(window.devicePixelRatio || 1, 1.75));
+          renderer.shadowMap.enabled = !softwareGL;
+          if(softwareGL) frameGap = 320;
           renderer.shadowMap.type = THREE.PCFShadowMap;
           renderer.outputColorSpace = THREE.SRGBColorSpace;
           renderer.toneMapping = THREE.ACESFilmicToneMapping;
-          renderer.toneMappingExposure = 1.06;
+          renderer.toneMappingExposure = 1.0;
           scene = new THREE.Scene();
           if(!softwareGL){
             try{
@@ -2848,33 +2868,36 @@ Cê vira meu sono.</p>
               scene.environment = pmrem.fromScene(new THREE.RoomEnvironment(), 0.04).texture;
             }catch(err){}
           }
-          camera = new THREE.PerspectiveCamera(33, 0.9, 0.1, 50);
-          camera.position.set(0.35, 1.82, 7.05);
-          camera.lookAt(0, 1.36, 0);
+          camera = new THREE.PerspectiveCamera(31, 0.95, 0.1, 60);
+          camera.position.set(0.5, 1.9, 6.55);
+          camera.lookAt(0, 1.47, 0);
 
-          /* Luz de estúdio de colecionador: chave quente, preenchimento frio, contorno dourado */
-          scene.add(new THREE.HemisphereLight(0xfff6e4, 0x3a4a86, 0.72));
-          var key = new THREE.DirectionalLight(0xfff0d8, 2.9);
-          key.position.set(3.4, 5.8, 4.6);
+          /* Iluminação de estúdio: chave quente, preenchimento frio, contorno dourado */
+          scene.add(new THREE.HemisphereLight(0xfff4e0, 0x35406e, 0.55));
+          var key = new THREE.DirectionalLight(0xfff0da, 2.7);
+          key.position.set(3.2, 5.8, 4.6);
           key.castShadow = true;
-          key.shadow.mapSize.set(512, 512);
-          key.shadow.camera.left = -2.4; key.shadow.camera.right = 2.4;
-          key.shadow.camera.top = 4.2; key.shadow.camera.bottom = -1.4;
+          key.shadow.mapSize.set(768, 768);
+          key.shadow.camera.left = -2.2; key.shadow.camera.right = 2.2;
+          key.shadow.camera.top = 4.0; key.shadow.camera.bottom = -1.2;
           key.shadow.bias = -0.0004;
-          key.shadow.normalBias = 0.02;
+          key.shadow.normalBias = 0.018;
           scene.add(key);
-          var fill = new THREE.DirectionalLight(0xcfe0ff, 0.85);
-          fill.position.set(-4, 2.2, 4.2);
+          var fill = new THREE.DirectionalLight(0xcfe0ff, 0.72);
+          fill.position.set(-4.2, 2.4, 3.8);
           scene.add(fill);
-          var rim = new THREE.DirectionalLight(0xffd98a, 1.9);
-          rim.position.set(-3.2, 4.2, -4.2);
+          var rim = new THREE.DirectionalLight(0xffd98a, 1.65);
+          rim.position.set(-2.8, 4.6, -4.2);
           scene.add(rim);
+          var front = new THREE.DirectionalLight(0xfff6e8, 0.38);
+          front.position.set(0.4, 2.2, 6.5);
+          scene.add(front);
 
-          /* ---------- Texturas procedurais de resina, tecido e cabelo ---------- */
-          function canvasTex(size, draw, rx, ry, srgb){
+          /* ---------- Texturas procedurais ---------- */
+          function canvasTex(w, h, draw, rx, ry, srgb){
             var c = document.createElement("canvas");
-            c.width = c.height = size;
-            draw(c.getContext("2d"), size);
+            c.width = w; c.height = h;
+            draw(c.getContext("2d"), w, h);
             var tex = new THREE.CanvasTexture(c);
             tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
             tex.repeat.set(rx || 1, ry || 1);
@@ -2882,155 +2905,157 @@ Cê vira meu sono.</p>
             if(srgb) tex.colorSpace = THREE.SRGBColorSpace;
             return tex;
           }
-          function weave(ctx, s, base, dark, light){
-            ctx.fillStyle = base; ctx.fillRect(0, 0, s, s);
-            for(var i = 0; i < s; i += 4){
-              ctx.fillStyle = (i / 4) % 2 ? dark : light;
-              ctx.fillRect(i, 0, 2, s);
-              ctx.fillRect(0, i, s, 2);
+          function weave(ctx, w, h, base, dark, light){
+            ctx.fillStyle = base; ctx.fillRect(0, 0, w, h);
+            for(var i = 0; i < w; i += 3){
+              ctx.fillStyle = (i / 3) % 2 ? dark : light;
+              ctx.fillRect(i, 0, 1.5, h);
+              ctx.fillRect(0, i, w, 1.5);
             }
           }
-          var weaveBump = canvasTex(256, function(ctx, s){ weave(ctx, s, "#808080", "#717171", "#8f8f8f"); }, 12, 12);
-          /* Camiseta off-white com dobras suaves pintadas no tecido */
-          var teeMap = canvasTex(512, function(ctx, s){
-            weave(ctx, s, "#f4f0e6", "#e9e2d2", "#fbf8f1");
-            for(var i = 0; i < 9; i++){
-              var x = 30 + i * 56;
-              var g = ctx.createLinearGradient(x - 18, 0, x + 18, 0);
-              g.addColorStop(0, "rgba(120,105,80,0)");
-              g.addColorStop(0.5, "rgba(120,105,80,.13)");
-              g.addColorStop(1, "rgba(255,255,255,.10)");
+          var weaveBump = canvasTex(256, 256, function(ctx, w, h){ weave(ctx, w, h, "#808080", "#6f6f6f", "#929292"); }, 14, 14);
+          /* Camiseta off-white: trama fina + sombreamento suave de dobras */
+          var teeMap = canvasTex(512, 512, function(ctx, w, h){
+            weave(ctx, w, h, "#efe9dc", "#e2dac8", "#faf6ec");
+            for(var i = 0; i < 11; i++){
+              var x = 18 + i * 48;
+              var g = ctx.createLinearGradient(x - 20, 0, x + 20, 0);
+              g.addColorStop(0, "rgba(112,98,74,0)");
+              g.addColorStop(0.5, "rgba(112,98,74,.12)");
+              g.addColorStop(1, "rgba(255,255,255,.09)");
               ctx.fillStyle = g;
-              ctx.fillRect(x - 18, 0, 36, s);
+              ctx.fillRect(x - 20, 0, 40, h);
             }
-          }, 2, 2, true);
-          /* Calça cargo cinza-taupe com trama de sarja */
-          var cargoMap = canvasTex(512, function(ctx, s){
-            ctx.fillStyle = "#7e7668"; ctx.fillRect(0, 0, s, s);
-            for(var i = -s; i < s * 2; i += 7){
-              ctx.strokeStyle = (i / 7) % 2 ? "rgba(70,62,50,.28)" : "rgba(210,200,180,.22)";
-              ctx.lineWidth = 3;
-              ctx.beginPath(); ctx.moveTo(i, 0); ctx.lineTo(i + s * 0.4, s); ctx.stroke();
+            var gb = ctx.createLinearGradient(0, h * 0.72, 0, h);
+            gb.addColorStop(0, "rgba(96,82,60,0)");
+            gb.addColorStop(1, "rgba(96,82,60,.14)");
+            ctx.fillStyle = gb; ctx.fillRect(0, 0, w, h);
+          }, 2, 1, true);
+          /* Calça cargo cinza-taupe: sarja diagonal */
+          var cargoMap = canvasTex(512, 512, function(ctx, w, h){
+            ctx.fillStyle = "#716a5e"; ctx.fillRect(0, 0, w, h);
+            for(var i = -h; i < w * 2; i += 6){
+              ctx.strokeStyle = (i / 6) % 2 ? "rgba(62,56,46,.30)" : "rgba(206,196,176,.20)";
+              ctx.lineWidth = 2.6;
+              ctx.beginPath(); ctx.moveTo(i, 0); ctx.lineTo(i + w * 0.38, h); ctx.stroke();
             }
-            for(var n = 0; n < 1400; n++){
-              ctx.fillStyle = n % 2 ? "rgba(255,250,238,.07)" : "rgba(40,34,26,.08)";
-              ctx.fillRect((n * 97) % s, (n * 61) % s, 2, 2);
+            for(var n = 0; n < 1800; n++){
+              ctx.fillStyle = n % 2 ? "rgba(255,250,238,.06)" : "rgba(36,30,22,.08)";
+              ctx.fillRect((n * 97) % w, (n * 61) % h, 2, 2);
             }
           }, 3, 3, true);
-          /* Cabelo e barba esculpidos: fios finos em castanho profundo */
-          var hairMap = canvasTex(512, function(ctx, s){
-            ctx.fillStyle = "#2c2019"; ctx.fillRect(0, 0, s, s);
-            for(var i = 0; i < 520; i++){
-              var x = (i * 47) % s;
-              ctx.strokeStyle = i % 4 === 0 ? "rgba(166,118,74,.8)" : (i % 2 ? "rgba(104,72,46,.75)" : "rgba(24,16,11,.85)");
-              ctx.lineWidth = 1.7;
-              ctx.beginPath(); ctx.moveTo(x, -12);
-              ctx.bezierCurveTo(x + 16, s * 0.3, x - 16, s * 0.64, x + 8, s + 12); ctx.stroke();
+          /* Cabelo escuro esculpido: fios finos com luz castanha */
+          var hairMap = canvasTex(512, 512, function(ctx, w, h){
+            ctx.fillStyle = "#2a1f17"; ctx.fillRect(0, 0, w, h);
+            for(var i = 0; i < 900; i++){
+              var x = (i * 37) % w;
+              ctx.strokeStyle = i % 5 === 0 ? "rgba(172,124,78,.75)" : (i % 2 ? "rgba(112,78,50,.7)" : "rgba(20,13,9,.85)");
+              ctx.lineWidth = 1.4;
+              ctx.beginPath(); ctx.moveTo(x, -10);
+              ctx.bezierCurveTo(x + 13, h * 0.3, x - 13, h * 0.64, x + 6, h + 10); ctx.stroke();
             }
           }, 3, 2, true);
-          var skinBump = canvasTex(256, function(ctx, s){
-            ctx.fillStyle = "#808080"; ctx.fillRect(0, 0, s, s);
-            for(var i = 0; i < 3200; i++){
-              ctx.fillStyle = i % 2 ? "rgba(255,255,255,.13)" : "rgba(0,0,0,.1)";
-              ctx.beginPath(); ctx.arc((i * 89) % s, (i * 57) % s, 1, 0, 7); ctx.fill();
-            }
-          }, 4, 4);
-          var brushed = canvasTex(256, function(ctx, s){
-            ctx.fillStyle = "#5a5a5a"; ctx.fillRect(0, 0, s, s);
-            for(var i = 0; i < 800; i++){
-              ctx.strokeStyle = i % 2 ? "rgba(255,255,255,.2)" : "rgba(0,0,0,.18)";
-              ctx.lineWidth = 1;
-              var y = (i * 37) % s;
-              ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(s, y + ((i % 7) - 3)); ctx.stroke();
-            }
-          }, 3, 3);
-          var grilleMap = canvasTex(256, function(ctx, s){
-            ctx.fillStyle = "#434956"; ctx.fillRect(0, 0, s, s);
-            for(var y = 8; y < s; y += 15) for(var x = 8; x < s; x += 15){
-              ctx.fillStyle = "#141824"; ctx.beginPath(); ctx.arc(x + ((y / 15) % 2) * 7, y, 4.4, 0, 7); ctx.fill();
-              ctx.fillStyle = "rgba(255,226,160,.6)"; ctx.beginPath(); ctx.arc(x + ((y / 15) % 2) * 7 - 1.6, y - 1.8, 1.4, 0, 7); ctx.fill();
+          /* Barba curta: fios curtos e densos */
+          var beardMap = canvasTex(512, 512, function(ctx, w, h){
+            ctx.fillStyle = "#2e2118"; ctx.fillRect(0, 0, w, h);
+            for(var i = 0; i < 2600; i++){
+              var x = (i * 53) % w, y = (i * 97) % h;
+              ctx.strokeStyle = i % 6 === 0 ? "rgba(176,130,84,.8)" : (i % 2 ? "rgba(116,82,54,.75)" : "rgba(22,15,10,.9)");
+              ctx.lineWidth = 1.3;
+              ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + ((i % 5) - 2) * 1.6, y + 15); ctx.stroke();
             }
           }, 4, 3, true);
-          /* Tampo da base: obsidiana com veios dourados */
-          var obsidianMap = canvasTex(512, function(ctx, s){
-            var g = ctx.createRadialGradient(s/2, s/2, 40, s/2, s/2, s * 0.74);
-            g.addColorStop(0, "#2c3350"); g.addColorStop(0.55, "#1b2138"); g.addColorStop(1, "#10142a");
-            ctx.fillStyle = g; ctx.fillRect(0, 0, s, s);
-            for(var i = 0; i < 30; i++){
-              ctx.strokeStyle = i % 3 ? "rgba(190,200,240,.22)" : "rgba(227,185,78,.5)";
-              ctx.lineWidth = 0.8 + (i % 3) * 0.6;
+          var skinBump = canvasTex(256, 256, function(ctx, w, h){
+            ctx.fillStyle = "#808080"; ctx.fillRect(0, 0, w, h);
+            for(var i = 0; i < 3600; i++){
+              ctx.fillStyle = i % 2 ? "rgba(255,255,255,.10)" : "rgba(0,0,0,.08)";
+              ctx.beginPath(); ctx.arc((i * 89) % w, (i * 57) % h, 0.9, 0, 7); ctx.fill();
+            }
+          }, 5, 5);
+          var brushed = canvasTex(256, 256, function(ctx, w, h){
+            ctx.fillStyle = "#5c5c5c"; ctx.fillRect(0, 0, w, h);
+            for(var i = 0; i < 900; i++){
+              ctx.strokeStyle = i % 2 ? "rgba(255,255,255,.18)" : "rgba(0,0,0,.16)";
+              ctx.lineWidth = 1;
+              var y = (i * 37) % h;
+              ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y + ((i % 7) - 3)); ctx.stroke();
+            }
+          }, 3, 3);
+          var grilleMap = canvasTex(256, 256, function(ctx, w, h){
+            ctx.fillStyle = "#3d434f"; ctx.fillRect(0, 0, w, h);
+            for(var y = 7; y < h; y += 13) for(var x = 7; x < w; x += 13){
+              ctx.fillStyle = "#12151d"; ctx.beginPath(); ctx.arc(x + ((y / 13) % 2) * 6, y, 3.8, 0, 7); ctx.fill();
+              ctx.fillStyle = "rgba(255,226,160,.55)"; ctx.beginPath(); ctx.arc(x + ((y / 13) % 2) * 6 - 1.4, y - 1.6, 1.2, 0, 7); ctx.fill();
+            }
+          }, 5, 4, true);
+          var irisMap = canvasTex(256, 256, function(ctx, w, h){
+            var g = ctx.createRadialGradient(w/2, h/2, 6, w/2, h/2, w/2);
+            g.addColorStop(0, "#7c4c1e"); g.addColorStop(0.45, "#96662a"); g.addColorStop(0.82, "#4e2c0e"); g.addColorStop(1, "#241204");
+            ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+            for(var i = 0; i < 160; i++){
+              var a = i * 0.0393;
+              ctx.strokeStyle = i % 2 ? "rgba(255,216,140,.5)" : "rgba(36,18,4,.55)";
+              ctx.lineWidth = 1.8;
               ctx.beginPath();
-              var x = (i * 83) % s, y = (i * 149) % s;
-              ctx.moveTo(x, y);
-              ctx.bezierCurveTo(x + 90, y + 34, x + 44, y + 128, x + 158, y + 186);
+              ctx.moveTo(w/2 + Math.cos(a) * 20, h/2 + Math.sin(a) * 20);
+              ctx.lineTo(w/2 + Math.cos(a) * 126, h/2 + Math.sin(a) * 126);
               ctx.stroke();
             }
-            for(var n = 0; n < 90; n++){
-              ctx.fillStyle = "rgba(255,240,200,.75)";
-              ctx.beginPath(); ctx.arc((n * 131) % s, (n * 197) % s, 1.2 + (n % 2), 0, 7); ctx.fill();
-            }
           }, 1, 1, true);
-          var irisMap = canvasTex(256, function(ctx, s){
-            var g = ctx.createRadialGradient(s/2, s/2, 8, s/2, s/2, s/2);
-            g.addColorStop(0, "#8a5522"); g.addColorStop(0.45, "#a8742e"); g.addColorStop(0.8, "#5c3410"); g.addColorStop(1, "#2a1806");
-            ctx.fillStyle = g; ctx.fillRect(0, 0, s, s);
-            for(var i = 0; i < 140; i++){
-              var a = i * 0.045;
-              ctx.strokeStyle = i % 2 ? "rgba(255,216,140,.55)" : "rgba(40,20,4,.55)";
-              ctx.lineWidth = 2;
-              ctx.beginPath();
-              ctx.moveTo(s/2 + Math.cos(a) * 24, s/2 + Math.sin(a) * 24);
-              ctx.lineTo(s/2 + Math.cos(a) * 124, s/2 + Math.sin(a) * 124);
-              ctx.stroke();
-            }
-          }, 1, 1, true);
-          /* Plaquinha da base, como estatueta de colecionador */
-          var plaqueMap = canvasTex(512, function(ctx, s){
-            ctx.fillStyle = "#141a30"; ctx.fillRect(0, 0, s, s);
-            ctx.strokeStyle = "rgba(227,185,78,.9)"; ctx.lineWidth = 5;
-            ctx.strokeRect(18, 118, s - 36, s - 236);
-            ctx.fillStyle = "#f0d078";
-            ctx.font = "700 74px Georgia, serif";
+          var plaqueMap = canvasTex(640, 160, function(ctx, w, h){
+            ctx.fillStyle = "#101216"; ctx.fillRect(0, 0, w, h);
+            ctx.strokeStyle = "rgba(216,178,84,.95)"; ctx.lineWidth = 3;
+            ctx.strokeRect(10, 10, w - 20, h - 20);
+            ctx.fillStyle = "#e8c877";
+            ctx.font = "700 52px Georgia, serif";
             ctx.textAlign = "center"; ctx.textBaseline = "middle";
-            ctx.fillText("S C H I N A Y D E R", s/2, s/2 - 34);
-            ctx.font = "italic 44px Georgia, serif";
-            ctx.fillStyle = "#d9c9a0";
-            ctx.fillText("edição celestial", s/2, s/2 + 52);
+            ctx.fillText("S C H I N A Y D E R", w/2, h/2 - 24);
+            ctx.font = "italic 32px Georgia, serif";
+            ctx.fillStyle = "#c9b489";
+            ctx.fillText("edição celestial", w/2, h/2 + 34);
           }, 1, 1, true);
+          var shadowMap = canvasTex(256, 256, function(ctx, w, h){
+            var g = ctx.createRadialGradient(w/2, h/2, 8, w/2, h/2, w/2);
+            g.addColorStop(0, "rgba(8,10,24,.55)");
+            g.addColorStop(0.62, "rgba(8,10,24,.30)");
+            g.addColorStop(1, "rgba(8,10,24,0)");
+            ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+          }, 1, 1);
 
           /* ---------- Materiais: resina fosca premium ---------- */
-          function phys(o){ return new THREE.MeshStandardMaterial(o); }
-          function physX(o){ return new THREE.MeshPhysicalMaterial(o); }
-          var SKIN = physX({ color: 0xdfa06f, roughness: 0.52, clearcoat: 0.12, clearcoatRoughness: 0.7, bumpMap: skinBump, bumpScale: 0.02, envMapIntensity: 0.55 });
-          var SKIN_D = phys({ color: 0xc47e4e, roughness: 0.55, bumpMap: skinBump, bumpScale: 0.02, envMapIntensity: 0.5 });
-          var HAIR = phys({ map: hairMap, color: 0x7d5c40, roughness: 0.42, bumpMap: hairMap, bumpScale: 0.03, envMapIntensity: 0.6 });
-          var HAIR_L = phys({ color: 0x5d3d24, roughness: 0.4, envMapIntensity: 0.6 });
-          var TEE = phys({ map: teeMap, roughness: 0.78, bumpMap: weaveBump, bumpScale: 0.025, envMapIntensity: 0.45 });
-          var TEE_D = phys({ color: 0xd9d0ba, roughness: 0.8, bumpMap: weaveBump, bumpScale: 0.025, envMapIntensity: 0.4 });
-          var CARGO = phys({ map: cargoMap, roughness: 0.82, bumpMap: weaveBump, bumpScale: 0.03, envMapIntensity: 0.4 });
-          var CARGO_D = phys({ color: 0x5f574c, roughness: 0.85, bumpMap: weaveBump, bumpScale: 0.03, envMapIntensity: 0.35 });
-          var GOLD = physX({ color: 0xd9ab3e, metalness: 1, roughness: 0.22, roughnessMap: brushed, envMapIntensity: 1.6, clearcoat: 0.3 });
-          var GOLD_L = physX({ color: 0xf2d17c, metalness: 1, roughness: 0.13, roughnessMap: brushed, envMapIntensity: 1.9, emissive: 0x4a3205, emissiveIntensity: 0.3 });
-          var CREAM = phys({ color: 0xfff6e2, roughness: 0.52, envMapIntensity: 0.5 });
-          var LEATHER = phys({ color: 0x3a2c22, roughness: 0.58, bumpMap: skinBump, bumpScale: 0.025, envMapIntensity: 0.55 });
-          var DARK = phys({ color: 0x1c2233, roughness: 0.34, envMapIntensity: 0.7 });
-          var WHITE = phys({ color: 0xffffff, roughness: 0.2, envMapIntensity: 0.7 });
-          var SHOE = phys({ color: 0xf7f4ec, roughness: 0.46, bumpMap: weaveBump, bumpScale: 0.02, envMapIntensity: 0.55 });
-          var SOLE = phys({ color: 0xe8e2d2, roughness: 0.62, envMapIntensity: 0.4 });
-          var IRIS = phys({ map: irisMap, roughness: 0.14, envMapIntensity: 0.9 });
-          var PUPIL = physX({ color: 0x120b06, roughness: 0.08, clearcoat: 1, envMapIntensity: 1.2 });
-          var LIP = phys({ color: 0x9c4636, roughness: 0.42, envMapIntensity: 0.55 });
-          var CHEEK = phys({ color: 0xe88a6a, roughness: 0.75, transparent: true, opacity: 0.4 });
-          var GEM = physX({ color: 0x14c8b4, roughness: 0.1, metalness: 0.1, emissive: 0x065a50, emissiveIntensity: 0.55, envMapIntensity: 1.6 });
-          var PINK = phys({ color: 0xf28bb4, roughness: 0.3, emissive: 0x57182e, emissiveIntensity: 0.4 });
-          var TEAL = phys({ color: 0x12b5a5, roughness: 0.3, emissive: 0x064a44, emissiveIntensity: 0.45 });
-          var OBSIDIAN = physX({ map: obsidianMap, roughness: 0.18, clearcoat: 0.7, clearcoatRoughness: 0.25, envMapIntensity: 1.1 });
-          var PLINTH = physX({ color: 0x171d33, roughness: 0.3, clearcoat: 0.55, clearcoatRoughness: 0.3, envMapIntensity: 0.95 });
-          var PLAQUE = phys({ map: plaqueMap, roughness: 0.32, metalness: 0.35, envMapIntensity: 0.9 });
-          var CLOUD = phys({ color: 0xffffff, roughness: 0.95, transparent: true, opacity: 0.96, envMapIntensity: 0.4 });
-          var GRILLE = phys({ map: grilleMap, roughness: 0.4, metalness: 0.78, bumpMap: grilleMap, bumpScale: 0.03, envMapIntensity: 1.25 });
+          function std(o){ return new THREE.MeshStandardMaterial(o); }
+          function phys(o){ delete o.clearcoat; delete o.clearcoatRoughness; delete o.sheen; delete o.sheenColor; return new THREE.MeshStandardMaterial(o); }
+          var SKIN = phys({ color: 0xd29a6b, roughness: 0.54, clearcoat: 0.08, clearcoatRoughness: 0.8, sheen: 0.35, sheenColor: 0xe8a37c, bumpMap: skinBump, bumpScale: 0.012, envMapIntensity: 0.42 });
+          var SKIN_D = std({ color: 0xb57a4c, roughness: 0.58, bumpMap: skinBump, bumpScale: 0.012, envMapIntensity: 0.38 });
+          var HAIR = std({ map: hairMap, color: 0x9a7a5c, roughness: 0.46, bumpMap: hairMap, bumpScale: 0.02, envMapIntensity: 0.5 });
+          var HAIR_L = std({ color: 0x6e4c2e, roughness: 0.44, envMapIntensity: 0.5 });
+          var BEARD = std({ map: beardMap, color: 0xa07c5c, roughness: 0.62, bumpMap: beardMap, bumpScale: 0.025, envMapIntensity: 0.4 });
+          var TEE = std({ map: teeMap, roughness: 0.82, bumpMap: weaveBump, bumpScale: 0.018, envMapIntensity: 0.34 });
+          var TEE_D = std({ color: 0xd8cfb8, roughness: 0.85, bumpMap: weaveBump, bumpScale: 0.018, envMapIntensity: 0.3 });
+          var CARGO = std({ map: cargoMap, roughness: 0.86, bumpMap: weaveBump, bumpScale: 0.022, envMapIntensity: 0.3 });
+          var CARGO_D = std({ color: 0x59534a, roughness: 0.88, bumpMap: weaveBump, bumpScale: 0.022, envMapIntensity: 0.26 });
+          var STITCH = std({ color: 0xcabfa4, roughness: 0.8, envMapIntensity: 0.25 });
+          var GOLD = phys({ color: 0xd9ab3e, metalness: 1, roughness: 0.24, roughnessMap: brushed, envMapIntensity: 1.45, clearcoat: 0.25 });
+          var GOLD_L = phys({ color: 0xf0cd76, metalness: 1, roughness: 0.15, roughnessMap: brushed, envMapIntensity: 1.7, emissive: 0x3d2804, emissiveIntensity: 0.25 });
+          var LEATHER = std({ color: 0x2e2620, roughness: 0.62, bumpMap: skinBump, bumpScale: 0.02, envMapIntensity: 0.45 });
+          var DARK = std({ color: 0x1a1d24, roughness: 0.36, envMapIntensity: 0.6 });
+          var WHITE = std({ color: 0xfdfbf6, roughness: 0.24, envMapIntensity: 0.55 });
+          var SHOE = std({ color: 0xf4f1e9, roughness: 0.5, bumpMap: weaveBump, bumpScale: 0.014, envMapIntensity: 0.45 });
+          var SOLE = std({ color: 0xe9e4d6, roughness: 0.66, envMapIntensity: 0.34 });
+          var LACE = std({ color: 0xf8f5ee, roughness: 0.72, envMapIntensity: 0.3 });
+          var IRIS = std({ map: irisMap, roughness: 0.16, envMapIntensity: 0.8 });
+          var PUPIL = phys({ color: 0x100a05, roughness: 0.08, clearcoat: 1, envMapIntensity: 1.1 });
+          var LIP = std({ color: 0x9d5a46, roughness: 0.46, envMapIntensity: 0.45 });
+          var LIP_D = std({ color: 0x6e3a2e, roughness: 0.5, envMapIntensity: 0.35 });
+          var NAIL = std({ color: 0xe6c3a6, roughness: 0.34, envMapIntensity: 0.5 });
+          var GEM = phys({ color: 0x12b5a5, roughness: 0.12, metalness: 0.1, emissive: 0x054a42, emissiveIntensity: 0.5, envMapIntensity: 1.4 });
+          var PLINTH = phys({ color: 0x14151a, roughness: 0.4, clearcoat: 0.3, clearcoatRoughness: 0.4, envMapIntensity: 0.8 });
+          var PLINTH_TOP = phys({ color: 0x1d1f26, roughness: 0.24, clearcoat: 0.55, clearcoatRoughness: 0.28, envMapIntensity: 1.0 });
+          var PLAQUE = std({ map: plaqueMap, roughness: 0.34, metalness: 0.3, envMapIntensity: 0.8 });
+          var CLOUD = std({ color: 0xffffff, roughness: 0.96, transparent: true, opacity: 0.88, envMapIntensity: 0.35 });
+          var GRILLE = std({ map: grilleMap, roughness: 0.42, metalness: 0.75, bumpMap: grilleMap, bumpScale: 0.02, envMapIntensity: 1.1 });
 
-          /* ---------- Ajudantes de forma ---------- */
+          /* ---------- Ajudantes de forma esculpida ---------- */
           function add(parent, geo, material, x, y, z){
             var m = new THREE.Mesh(geo, material);
             m.position.set(x || 0, y || 0, z || 0);
@@ -3039,104 +3064,142 @@ Cê vira meu sono.</p>
             return m;
           }
           function ball(parent, material, x, y, z, rx, ry, rz){
-            var big = Math.max(rx, ry, rz) > 0.13;
-            var m = add(parent, new THREE.SphereGeometry(1, big ? 30 : 16, big ? 22 : 12), material, x, y, z);
+            var big = Math.max(rx, ry, rz) > 0.09;
+            var m = add(parent, new THREE.SphereGeometry(1, big ? 26 : 16, big ? 19 : 12), material, x, y, z);
             m.scale.set(rx, ry, rz);
-            if(Math.max(rx, ry, rz) < 0.11) m.castShadow = false;
+            if(Math.max(rx, ry, rz) < 0.07) m.castShadow = false;
             return m;
           }
-          function capsule(parent, material, x, y, z, r, len){
-            return add(parent, new THREE.CapsuleGeometry(r, len, 5, 16), material, x, y, z);
+          function rbox(parent, material, x, y, z, w, h, d, r){
+            return add(parent, new THREE.RoundedBoxGeometry(w, h, d, 3, r || 0.02), material, x, y, z);
           }
           function tube(parent, pts, radius, material){
             var curve = new THREE.CatmullRomCurve3(pts.map(function(p){ return new THREE.Vector3(p[0], p[1], p[2]); }));
-            var tm = add(parent, new THREE.TubeGeometry(curve, 28, radius, 7, false), material, 0, 0, 0);
+            var tm = add(parent, new THREE.TubeGeometry(curve, 26, radius, 7, false), material, 0, 0, 0);
             tm.castShadow = false;
             return tm;
           }
           function ring(parent, radius, tubeR, material, x, y, z, arc){
-            var rm = add(parent, new THREE.TorusGeometry(radius, tubeR, 10, 42, arc || Math.PI * 2), material, x, y, z);
-            if(tubeR < 0.03) rm.castShadow = false;
+            var rm = add(parent, new THREE.TorusGeometry(radius, tubeR, 10, 40, arc || Math.PI * 2), material, x, y, z);
+            if(tubeR < 0.02) rm.castShadow = false;
             return rm;
           }
-          function lathe(parent, pts, material, x, y, z){
-            var v = pts.map(function(p){ return new THREE.Vector2(p[0], p[1]); });
-            return add(parent, new THREE.LatheGeometry(v, 44), material, x, y, z);
+          /* Membro esculpido: anéis ao longo de uma espinha curva, raio variável */
+          function limb(parent, pts, radii, material, squash){
+            var curve = new THREE.CatmullRomCurve3(pts.map(function(p){ return new THREE.Vector3(p[0], p[1], p[2]); }));
+            var segs = 30, radial = 20;
+            var frames = curve.computeFrenetFrames(segs, false);
+            var posArr = [], uvArr = [], idx = [];
+            for(var i = 0; i <= segs; i++){
+              var t = i / segs;
+              var c = curve.getPointAt(t);
+              var fr = t * (radii.length - 1);
+              var i0 = Math.min(Math.floor(fr), radii.length - 2);
+              var r = radii[i0] + (radii[i0 + 1] - radii[i0]) * (fr - i0);
+              var N = frames.normals[i], B = frames.binormals[i];
+              for(var j = 0; j <= radial; j++){
+                var a = j / radial * Math.PI * 2;
+                var co = Math.cos(a) * r, si = Math.sin(a) * r * (squash || 1);
+                posArr.push(c.x + N.x * co + B.x * si, c.y + N.y * co + B.y * si, c.z + N.z * co + B.z * si);
+                uvArr.push(j / radial * 2, t * 3);
+              }
+            }
+            for(var i2 = 0; i2 < segs; i2++) for(var j2 = 0; j2 < radial; j2++){
+              var a0 = i2 * (radial + 1) + j2, b0 = a0 + radial + 1;
+              idx.push(a0, b0, a0 + 1, b0, b0 + 1, a0 + 1);
+            }
+            var geo = new THREE.BufferGeometry();
+            geo.setAttribute("position", new THREE.Float32BufferAttribute(posArr, 3));
+            geo.setAttribute("uv", new THREE.Float32BufferAttribute(uvArr, 2));
+            geo.setIndex(idx);
+            geo.computeVertexNormals();
+            var m = add(parent, geo, material, 0, 0, 0);
+            var p0 = pts[0], p1 = pts[pts.length - 1];
+            ball(parent, material, p0[0], p0[1], p0[2], radii[0], radii[0], radii[0] * (squash || 1));
+            ball(parent, material, p1[0], p1[1], p1[2], radii[radii.length - 1], radii[radii.length - 1], radii[radii.length - 1] * (squash || 1));
+            return m;
           }
-          function box(parent, material, x, y, z, w, h, d){
-            return add(parent, new THREE.BoxGeometry(w, h, d), material, x, y, z);
+          /* Tronco/peça de roupa: perfil vertical elíptico com ondulação de dobras */
+          function profile(parent, rings, material, opt){
+            opt = opt || {};
+            var radial = 46;
+            var posArr = [], uvArr = [], idx = [];
+            rings.forEach(function(rg, ri){
+              var y = rg[0], rx = rg[1], rz = rg[2], cz = rg[3] || 0, cx = rg[4] || 0;
+              for(var j = 0; j <= radial; j++){
+                var a = j / radial * Math.PI * 2;
+                var wob = 1;
+                if(opt.wrinkle){
+                  var fade = 1;
+                  if(opt.wY0 !== undefined) fade = Math.max(0, Math.min(1, (y - opt.wY0) / 0.22)) * Math.max(0, Math.min(1, (opt.wY1 - y) / 0.22));
+                  wob = 1 + opt.wrinkle * fade * Math.sin(a * (opt.wFreq || 7) + y * (opt.wPhase || 5) + Math.sin(a * 3) * 1.4);
+                }
+                posArr.push(cx + Math.cos(a) * rx * wob, y, cz + Math.sin(a) * rz * wob);
+                uvArr.push(j / radial * 2, ri / (rings.length - 1));
+              }
+            });
+            for(var i = 0; i < rings.length - 1; i++) for(var j2 = 0; j2 < radial; j2++){
+              var a0 = i * (radial + 1) + j2, b0 = a0 + radial + 1;
+              idx.push(a0, a0 + 1, b0, b0, a0 + 1, b0 + 1);
+            }
+            var geo = new THREE.BufferGeometry();
+            geo.setAttribute("position", new THREE.Float32BufferAttribute(posArr, 3));
+            geo.setAttribute("uv", new THREE.Float32BufferAttribute(uvArr, 2));
+            geo.setIndex(idx);
+            geo.computeVertexNormals();
+            return add(parent, geo, material, 0, 0, 0);
           }
 
           root = new THREE.Group();
           root.rotation.y = targetRotY;
           scene.add(root);
 
-          /* ---------- Base quadrada de colecionador, versão celestial ---------- */
-          function roundedSquare(size, r){
-            var s = new THREE.Shape(), h = size / 2;
-            s.moveTo(-h + r, -h);
-            s.lineTo(h - r, -h); s.quadraticCurveTo(h, -h, h, -h + r);
-            s.lineTo(h, h - r); s.quadraticCurveTo(h, h, h - r, h);
-            s.lineTo(-h + r, h); s.quadraticCurveTo(-h, h, -h, h - r);
-            s.lineTo(-h, -h + r); s.quadraticCurveTo(-h, -h, -h + r, -h);
-            return s;
-          }
-          var plinthGeo = new THREE.ExtrudeGeometry(roundedSquare(1.86, 0.09),
-            { depth: 0.2, bevelEnabled: true, bevelThickness: 0.055, bevelSize: 0.055, bevelSegments: 3, curveSegments: 10 });
-          var plinth = add(root, plinthGeo, PLINTH, 0, -0.055, 0);
-          plinth.rotation.x = Math.PI / 2;
+          /* ---------- Base quadrada preta de colecionador ---------- */
+          var groundShadow = add(root, new THREE.PlaneGeometry(3.1, 3.1),
+            new THREE.MeshBasicMaterial({ map: shadowMap, transparent: true, depthWrite: false }), 0, -0.252, 0);
+          groundShadow.rotation.x = -Math.PI / 2;
+          groundShadow.castShadow = false; groundShadow.receiveShadow = false;
+          var plinth = rbox(root, PLINTH, 0, -0.125, 0, 1.74, 0.25, 1.74, 0.035);
           plinth.castShadow = false;
-          var topGeo = new THREE.ExtrudeGeometry(roundedSquare(1.72, 0.07),
-            { depth: 0.035, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.02, bevelSegments: 2, curveSegments: 10 });
-          var topPlate = add(root, topGeo, OBSIDIAN, 0, 0.012, 0);
-          topPlate.rotation.x = Math.PI / 2;
+          var topPlate = rbox(root, PLINTH_TOP, 0, -0.012, 0, 1.6, 0.035, 1.6, 0.02);
           topPlate.castShadow = false;
-          /* Filetes dourados finos no tampo e na lateral */
-          [0.8, 0.68].forEach(function(hs, i){
-            var pts = [];
-            for(var a = 0; a <= 64; a++){
-              var t = a / 64 * Math.PI * 2;
-              var cx = Math.cos(t), sz = Math.sin(t);
-              var m = Math.max(Math.abs(cx), Math.abs(sz)) || 1;
-              pts.push([cx / m * hs, 0.016 - i * 0.004, sz / m * hs]);
-            }
-            var curve = new THREE.CatmullRomCurve3(pts.map(function(p){ return new THREE.Vector3(p[0], p[1], p[2]); }), true);
-            var inlay = add(root, new THREE.TubeGeometry(curve, 96, i ? 0.006 : 0.009, 6, true), GOLD_L, 0, 0, 0);
-            inlay.castShadow = false;
+          [-1, 1].forEach(function(sd){
+            var trimF = add(root, new THREE.BoxGeometry(1.62, 0.012, 0.012), GOLD, 0, -0.032, 0.806 * sd);
+            trimF.castShadow = false;
+            var trimS = add(root, new THREE.BoxGeometry(0.012, 0.012, 1.62), GOLD, 0.806 * sd, -0.032, 0);
+            trimS.castShadow = false;
           });
-          var sideTrim = box(root, GOLD, 0, -0.13, 0.992, 1.7, 0.014, 0.012);
-          sideTrim.castShadow = false;
-          var plaque = add(root, new THREE.PlaneGeometry(0.92, 0.23), PLAQUE, 0, -0.155, 0.995);
+          var plaqueFrame = rbox(root, GOLD, 0, -0.13, 0.862, 0.84, 0.2, 0.018, 0.008);
+          plaqueFrame.castShadow = false;
+          var plaque = add(root, new THREE.PlaneGeometry(0.8, 0.17), PLAQUE, 0, -0.13, 0.874);
           plaque.castShadow = false;
-          /* Nuvens abraçando a base */
-          for(var ci = 0; ci < 8; ci++){
-            var ca = (ci / 8) * Math.PI * 2 + 0.3;
+          /* Nuvens baixas abraçando a base */
+          for(var ci = 0; ci < 7; ci++){
+            var ca = (ci / 7) * Math.PI * 2 + 0.45;
             var cluster = new THREE.Group();
-            var cr = 1.08 + (ci % 3) * 0.08;
-            cluster.position.set(Math.cos(ca) * cr, -0.3 - (ci % 2) * 0.05, Math.sin(ca) * cr);
-            var puffs = 3;
-            for(var pi = 0; pi < puffs; pi++){
-              var puff = ball(cluster, CLOUD, (pi - puffs / 2) * 0.16, (pi % 2) * 0.05, ((pi * 7) % 3 - 1) * 0.07,
-                0.19 - pi * 0.016, 0.115 - pi * 0.009, 0.16 - pi * 0.013);
-              puff.castShadow = false;
+            var cr = 1.02 + (ci % 3) * 0.07;
+            cluster.position.set(Math.cos(ca) * cr, -0.3 - (ci % 2) * 0.04, Math.sin(ca) * cr);
+            for(var pi = 0; pi < 3; pi++){
+              var puff = ball(cluster, CLOUD, (pi - 1) * 0.17, (pi % 2) * 0.03, ((pi * 7) % 3 - 1) * 0.06,
+                0.21 - pi * 0.02, 0.075 - pi * 0.008, 0.16 - pi * 0.014);
+              puff.castShadow = false; puff.receiveShadow = false;
             }
             cluster.userData.baseY = cluster.position.y;
-            cluster.userData.phase = ci * 0.85;
+            cluster.userData.phase = ci * 0.9;
             root.add(cluster);
             clouds.push(cluster);
           }
-
           /* Halo fino atrás da cabeça */
           halo = new THREE.Group();
-          halo.position.set(0, 2.7, -0.72);
+          halo.position.set(0, 2.74, -0.58);
           root.add(halo);
-          ring(halo, 0.66, 0.011, GOLD_L, 0, 0, 0).castShadow = false;
-          ring(halo, 0.74, 0.005, GOLD, 0, 0, -0.02).castShadow = false;
+          ring(halo, 0.54, 0.006, GOLD_L, 0, 0, 0).castShadow = false;
+          ring(halo, 0.605, 0.003, GOLD, 0, 0, -0.015).castShadow = false;
           for(var hi = 0; hi < 8; hi++){
-            var ha = hi * Math.PI / 4;
-            var hg = add(halo, new THREE.OctahedronGeometry(hi % 2 ? 0.024 : 0.034), hi % 2 ? GEM : GOLD_L,
-              Math.cos(ha) * 0.7, Math.sin(ha) * 0.7, 0);
-            hg.scale.set(0.7, 1.35, 0.7);
+            var ha = hi * Math.PI / 4 + 0.2;
+            var hg = add(halo, new THREE.OctahedronGeometry(hi % 2 ? 0.011 : 0.017), hi % 2 ? GEM : GOLD_L,
+              Math.cos(ha) * 0.572, Math.sin(ha) * 0.572, 0);
+            hg.scale.set(0.65, 1.4, 0.65);
             hg.rotation.z = ha - Math.PI / 2;
             hg.castShadow = false;
           }
@@ -3146,379 +3209,413 @@ Cê vira meu sono.</p>
           body = new THREE.Group();
           char.add(body);
 
-          /* ---------- Tênis brancos com cadarços ---------- */
-          function makeShoe(x, z, rotY){
+          /* ---------- Tênis brancos detalhados ---------- */
+          function makeShoe(x, z, rotY, side){
             var shoe = new THREE.Group();
             shoe.position.set(x, 0, z);
             shoe.rotation.y = rotY;
             body.add(shoe);
-            ball(shoe, SOLE, 0, 0.038, 0.05, 0.145, 0.042, 0.28);
-            var soleLine = ring(shoe, 0.14, 0.006, GOLD, 0, 0.062, 0.03);
-            soleLine.rotation.x = Math.PI / 2;
-            soleLine.scale.set(1, 1.78, 1);
-            ball(shoe, SHOE, 0, 0.1, -0.02, 0.132, 0.085, 0.225);
-            ball(shoe, SHOE, 0, 0.082, 0.16, 0.125, 0.068, 0.13);
-            ball(shoe, CREAM, 0, 0.068, 0.27, 0.11, 0.052, 0.085);
-            ball(shoe, SHOE, 0, 0.13, -0.17, 0.12, 0.095, 0.09);
-            var tongue = ball(shoe, CREAM, 0, 0.155, 0.02, 0.085, 0.045, 0.14);
-            tongue.rotation.x = 0.42;
-            var collarS = ring(shoe, 0.095, 0.028, SHOE, 0, 0.165, -0.1);
-            collarS.rotation.x = Math.PI / 2.25;
-            collarS.scale.set(1, 1.25, 1);
-            for(var li = 0; li < 4; li++){
-              var lz = 0.13 - li * 0.062, ly = 0.152 + li * 0.012;
+            /* Solado com forma de pé */
+            var sole = rbox(shoe, SOLE, 0, 0.037, 0.035, 0.205, 0.075, 0.53, 0.034);
+            ball(shoe, SOLE, 0, 0.04, 0.27, 0.098, 0.04, 0.07);
+            ball(shoe, SOLE, 0, 0.04, -0.2, 0.096, 0.04, 0.065);
+            var soleLine = rbox(shoe, STITCH, 0, 0.068, 0.035, 0.21, 0.012, 0.535, 0.006);
+            soleLine.castShadow = false;
+            /* Cabedal */
+            ball(shoe, SHOE, 0, 0.105, -0.01, 0.096, 0.072, 0.235);
+            ball(shoe, SHOE, 0, 0.09, 0.165, 0.092, 0.058, 0.125);
+            ball(shoe, WHITE, 0, 0.078, 0.255, 0.086, 0.046, 0.075);
+            ball(shoe, SHOE, 0, 0.13, -0.175, 0.09, 0.085, 0.08);
+            var tongue = ball(shoe, SHOE, 0, 0.165, 0.015, 0.062, 0.032, 0.115);
+            tongue.rotation.x = 0.5;
+            var collarS = ring(shoe, 0.068, 0.024, SHOE, 0, 0.185, -0.1);
+            collarS.rotation.x = Math.PI / 2.3;
+            collarS.scale.set(1, 1.3, 1);
+            ball(shoe, DARK, 0, 0.18, -0.1, 0.055, 0.02, 0.075);
+            /* Costura do bico e do calcanhar */
+            tube(shoe, [[-0.085, 0.1, 0.19], [-0.04, 0.128, 0.225], [0.04, 0.128, 0.225], [0.085, 0.1, 0.19]], 0.0035, STITCH);
+            tube(shoe, [[0.088 * side, 0.08, -0.2], [0.095 * side, 0.13, -0.16], [0.088 * side, 0.17, -0.12]], 0.0035, STITCH);
+            /* Cadarços cruzados com ilhoses */
+            for(var li = 0; li < 5; li++){
+              var lz = 0.135 - li * 0.052, ly = 0.148 + li * 0.011;
+              tube(shoe, [[-0.058, ly - 0.012, lz + 0.02], [0, ly + 0.008, lz], [0.058, ly - 0.012, lz - 0.02]], 0.0085, LACE);
+              tube(shoe, [[0.058, ly - 0.012, lz + 0.02], [0, ly + 0.011, lz], [-0.058, ly - 0.012, lz - 0.02]], 0.0085, LACE);
               [-1, 1].forEach(function(sd){
-                var lace = capsule(shoe, WHITE, 0, ly, lz, 0.011, 0.13);
-                lace.rotation.z = Math.PI / 2;
-                lace.rotation.y = 0.42 * sd;
-                lace.castShadow = false;
-                ball(shoe, GOLD, 0.098 * sd, ly - 0.012, lz + 0.02 * sd, 0.011, 0.011, 0.011);
+                ball(shoe, GOLD, 0.064 * sd, ly - 0.014, lz, 0.008, 0.008, 0.008);
               });
             }
-            var stripe = box(shoe, GOLD, x < 0 ? -0.132 : 0.132, 0.095, -0.02, 0.012, 0.028, 0.24);
-            stripe.rotation.x = 0.06;
             return shoe;
           }
-          makeShoe(-0.23, 0.09, 0.16);
-          makeShoe(0.24, -0.03, -0.1);
+          makeShoe(-0.175, 0.045, 0.1, -1);
+          makeShoe(0.18, -0.015, -0.07, 1);
 
-          /* ---------- Calça cargo com bolsos, costuras e dobras ---------- */
-          var pelvis = ball(body, CARGO, 0, 1.26, 0, 0.375, 0.24, 0.27);
-          var waist = ring(body, 0.36, 0.045, CARGO_D, 0, 1.38, 0);
-          waist.rotation.x = Math.PI / 2;
-          waist.scale.set(1, 0.76, 1);
+          /* ---------- Calça cargo cinza-taupe ---------- */
+          profile(body, [
+            [1.3, 0.205, 0.15, 0], [1.4, 0.262, 0.182, 0], [1.52, 0.278, 0.192, 0],
+            [1.6, 0.27, 0.188, 0], [1.65, 0.258, 0.18, 0]
+          ], CARGO, { wrinkle: 0.008, wFreq: 9, wPhase: 4, wY0: 1.3, wY1: 1.66 });
+          var waistband = ring(body, 0.266, 0.03, CARGO_D, 0, 1.615, 0);
+          waistband.rotation.x = Math.PI / 2;
+          waistband.scale.set(1, 0.71, 1);
+          /* Passantes e botão */
+          [-0.2, -0.07, 0.07, 0.2].forEach(function(lx){
+            var loop = rbox(body, CARGO_D, lx, 1.615, 0.176 - Math.abs(lx) * 0.22, 0.032, 0.085, 0.016, 0.006);
+            loop.rotation.y = -lx * 1.6;
+          });
+          ball(body, GOLD, 0, 1.615, 0.192, 0.017, 0.017, 0.009);
+          tube(body, [[0, 1.6, 0.19], [0, 1.5, 0.198], [0, 1.42, 0.185]], 0.0045, CARGO_D);
           [-1, 1].forEach(function(side){
-            var hipX = 0.2 * side, ankleX = 0.23 * side;
-            var thigh = capsule(body, CARGO, hipX, 0.94, side < 0 ? 0.03 : -0.01, 0.168, 0.4);
-            thigh.rotation.z = -0.05 * side;
-            var shin = capsule(body, CARGO, ankleX, 0.46, side < 0 ? 0.06 : 0, 0.142, 0.42);
-            shin.rotation.z = -0.03 * side;
-            ball(body, CARGO, 0.215 * side, 0.7, side < 0 ? 0.05 : 0, 0.15, 0.15, 0.15);
-            /* Vinco frontal e costura lateral finos */
-            tube(body, [[hipX, 1.22, 0.2], [0.21 * side, 0.92, 0.215], [0.22 * side, 0.62, 0.2], [ankleX, 0.3, 0.185]], 0.007, CARGO_D);
-            tube(body, [[0.36 * side, 1.24, 0.02], [0.375 * side, 0.94, 0.03], [0.37 * side, 0.6, 0.04], [0.365 * side, 0.3, 0.04]], 0.006, CARGO_D);
-            /* Bolso cargo lateral com lapela e botão */
-            var pocket = box(body, CARGO_D, 0.365 * side, 0.82, 0.03, 0.075, 0.27, 0.23);
-            pocket.rotation.z = -0.04 * side;
-            var flap = box(body, CARGO, 0.375 * side, 0.975, 0.03, 0.085, 0.09, 0.25);
-            flap.rotation.z = -0.04 * side;
-            ball(body, GOLD, 0.425 * side, 0.95, 0.03, 0.018, 0.018, 0.018);
-            tube(body, [[0.41 * side, 0.7, -0.07], [0.41 * side, 0.7, 0.13]], 0.005, GOLD);
+            var hipX = 0.15 * side, kneeX = 0.168 * side, ankleX = 0.178 * side;
+            var zOff = side < 0 ? 0.035 : -0.01;
+            limb(body, [
+              [hipX, 1.5, zOff * 0.4], [0.16 * side, 1.18, zOff * 0.7], [kneeX, 0.87, zOff],
+              [0.172 * side, 0.55, zOff * 0.8], [ankleX, 0.21, zOff * 0.6]
+            ], [0.134, 0.124, 0.1, 0.091, 0.072], CARGO, 0.92);
+            /* Vinco frontal e costura lateral */
+            tube(body, [[hipX, 1.42, 0.155], [0.16 * side, 1.12, 0.145], [kneeX, 0.86, 0.115], [ankleX, 0.32, 0.09]], 0.004, CARGO_D);
+            tube(body, [[0.268 * side, 1.46, 0.01], [0.275 * side, 1.14, 0.015], [0.26 * side, 0.84, 0.02], [0.245 * side, 0.34, 0.015]], 0.0038, STITCH);
+            /* Bolso cargo lateral com aba, botão e costura */
+            var pocket = rbox(body, CARGO, 0.262 * side, 1.0, 0.015, 0.07, 0.25, 0.205, 0.022);
+            pocket.rotation.z = -0.03 * side;
+            var flap = rbox(body, CARGO_D, 0.27 * side, 1.145, 0.015, 0.082, 0.095, 0.22, 0.02);
+            flap.rotation.z = -0.03 * side;
+            var pbtn = add(body, new THREE.CylinderGeometry(0.016, 0.016, 0.014, 18), GOLD, 0.315 * side, 1.13, 0.015);
+            pbtn.rotation.z = Math.PI / 2;
+            tube(body, [[0.3 * side, 0.9, -0.075], [0.3 * side, 0.9, 0.105]], 0.0035, STITCH);
+            tube(body, [[0.3 * side, 0.9, -0.075], [0.3 * side, 1.08, -0.075]], 0.0035, STITCH);
+            tube(body, [[0.3 * side, 0.9, 0.105], [0.3 * side, 1.08, 0.105]], 0.0035, STITCH);
             /* Bolso frontal curvo */
-            tube(body, [[0.13 * side, 1.36, 0.24], [0.27 * side, 1.3, 0.22], [0.33 * side, 1.18, 0.16]], 0.008, CARGO_D);
-            /* Dobras no joelho e na barra */
-            [0.66, 0.3, 0.22].forEach(function(fy, fi){
-              var fold = ring(body, fi === 0 ? 0.152 : 0.145, 0.011, fi === 0 ? CARGO : CARGO_D, ankleX, fy, side < 0 ? 0.06 : 0.01);
+            tube(body, [[0.1 * side, 1.6, 0.175], [0.21 * side, 1.54, 0.155], [0.26 * side, 1.42, 0.105]], 0.005, CARGO_D);
+            /* Dobras no joelho, tornozelo e barra */
+            [[0.8, 0.092], [0.34, 0.078], [0.27, 0.074]].forEach(function(fd, fi){
+              var fold = ring(body, fd[1], 0.0075, fi === 0 ? CARGO : CARGO_D, ankleX - (fi === 0 ? 0.01 * side : 0), fd[0], zOff * 0.7);
               fold.rotation.x = Math.PI / 2;
+              fold.rotation.y = 0.06 * side;
               fold.scale.set(1, 0.92, 1);
             });
-            var cuff = add(body, new THREE.CylinderGeometry(0.15, 0.158, 0.1, 28), CARGO_D, ankleX, 0.17, side < 0 ? 0.07 : 0.01);
-            ball(body, CREAM, ankleX, 0.13, side < 0 ? 0.07 : 0.01, 0.1, 0.07, 0.1);
+            var cuff = add(body, new THREE.CylinderGeometry(0.074, 0.08, 0.1, 30), CARGO_D, ankleX, 0.185, zOff * 0.6);
+            cuff.scale.z = 0.92;
+            ball(body, WHITE, ankleX, 0.15, zOff * 0.6, 0.052, 0.045, 0.052);
           });
-          tube(body, [[0, 1.38, 0.27], [0, 1.24, 0.285], [0, 1.12, 0.26]], 0.007, CARGO_D);
-          ball(body, GOLD, 0, 1.4, 0.275, 0.02, 0.02, 0.012);
 
-          /* ---------- Camiseta off-white com caimento e dobras ---------- */
-          var torso = lathe(body, [[0.01,1.2],[0.34,1.2],[0.42,1.3],[0.445,1.52],[0.44,1.76],[0.415,1.96],[0.34,2.08],[0.18,2.14],[0.01,2.15]], TEE, 0, 0, 0);
-          torso.scale.set(0.99, 1, 0.78);
+          /* ---------- Camiseta off-white com caimento ---------- */
+          profile(body, [
+            [1.565, 0.278, 0.188, 0], [1.64, 0.288, 0.194, 0], [1.8, 0.282, 0.19, 0.004],
+            [1.96, 0.298, 0.2, 0.006], [2.1, 0.308, 0.204, 0.004], [2.22, 0.298, 0.194, 0],
+            [2.31, 0.262, 0.172, -0.004], [2.375, 0.175, 0.138, -0.004], [2.405, 0.108, 0.104, 0]
+          ], TEE, { wrinkle: 0.013, wFreq: 7, wPhase: 5.5, wY0: 1.56, wY1: 2.34 });
           [-1, 1].forEach(function(side){
-            ball(body, TEE, 0.19 * side, 1.86, 0.17, 0.2, 0.26, 0.13);
-            ball(body, TEE, 0.42 * side, 2.02, 0, 0.17, 0.17, 0.17);
+            ball(body, TEE, 0.26 * side, 2.3, 0, 0.11, 0.095, 0.11);
           });
-          var hem = ring(body, 0.415, 0.026, TEE_D, 0, 1.26, 0);
+          var hem = ring(body, 0.28, 0.017, TEE_D, 0, 1.575, 0);
           hem.rotation.x = Math.PI / 2;
-          hem.scale.set(0.99, 0.78, 1);
-          var hemLine = ring(body, 0.42, 0.006, GOLD, 0, 1.305, 0);
-          hemLine.rotation.x = Math.PI / 2;
-          hemLine.scale.set(0.99, 0.78, 1);
-          /* Dobras verticais e diagonais do tecido */
-          [-0.3, -0.16, 0.17, 0.31].forEach(function(fx, i){
-            tube(body, [[fx, 1.98 - (i % 2) * 0.06, 0.3 - Math.abs(fx) * 0.28],
-                        [fx * 1.06, 1.66, 0.335 - Math.abs(fx) * 0.3],
-                        [fx * 1.1, 1.34, 0.315 - Math.abs(fx) * 0.28]], 0.008, TEE_D);
-          });
-          tube(body, [[-0.36, 1.78, 0.24], [-0.18, 1.62, 0.33], [0.04, 1.56, 0.345]], 0.007, TEE_D);
-          tube(body, [[0.37, 1.82, 0.23], [0.2, 1.68, 0.325], [0.02, 1.63, 0.345]], 0.007, TEE_D);
-          /* Gola careca com filete dourado */
-          var collar = ring(body, 0.165, 0.038, TEE_D, 0, 2.11, 0.015);
-          collar.rotation.x = Math.PI / 2.15;
-          collar.scale.set(1, 0.85, 1);
-          var collarLine = ring(body, 0.172, 0.006, GOLD_L, 0, 2.125, 0.02);
-          collarLine.rotation.x = Math.PI / 2.15;
-          collarLine.scale.set(1, 0.85, 1);
-          /* Correntinha fina com estrela */
-          tube(body, [[-0.15, 2.1, 0.16], [-0.11, 1.94, 0.3], [0, 1.88, 0.345], [0.11, 1.94, 0.3], [0.15, 2.1, 0.16]], 0.007, GOLD_L);
+          hem.scale.set(1, 0.68, 1);
+          /* Dobras diagonais do tecido sobre o abdômen */
+          tube(body, [[-0.24, 1.92, 0.155], [-0.12, 1.8, 0.19], [0.02, 1.74, 0.198]], 0.0045, TEE_D);
+          tube(body, [[0.25, 1.96, 0.15], [0.14, 1.84, 0.188], [0.03, 1.79, 0.2]], 0.0045, TEE_D);
+          tube(body, [[-0.26, 1.7, 0.13], [-0.15, 1.63, 0.175], [-0.04, 1.6, 0.19]], 0.004, TEE_D);
+          /* Gola careca */
+          var collar = ring(body, 0.107, 0.021, TEE_D, 0, 2.4, 0.004);
+          collar.rotation.x = Math.PI / 2.12;
+          collar.scale.set(1, 0.88, 1);
+          /* Correntinha fina com pingente */
+          tube(body, [[-0.085, 2.4, 0.1], [-0.07, 2.27, 0.185], [0, 2.22, 0.21], [0.07, 2.27, 0.185], [0.085, 2.4, 0.1]], 0.0045, GOLD_L);
           pendant = new THREE.Group();
-          pendant.position.set(0, 1.82, 0.35);
+          pendant.position.set(0, 2.185, 0.212);
           body.add(pendant);
-          var pendStar = add(pendant, new THREE.OctahedronGeometry(0.045), GOLD_L, 0, 0, 0);
-          pendStar.scale.set(0.75, 1.35, 0.45);
-          ball(pendant, GEM, 0, 0, 0.022, 0.016, 0.016, 0.01);
-          /* Bordado dourado discreto no peito */
-          var emblem = add(body, new THREE.OctahedronGeometry(0.032), GOLD, -0.24, 1.9, 0.325);
-          emblem.scale.set(0.7, 1.3, 0.35);
-          emblem.rotation.y = -0.35;
+          var pendStar = add(pendant, new THREE.OctahedronGeometry(0.03), GOLD_L, 0, 0, 0);
+          pendStar.scale.set(0.72, 1.35, 0.42);
+          ball(pendant, GEM, 0, 0, 0.014, 0.011, 0.011, 0.007);
 
-          /* ---------- Braços com manga curta, antebraço e mãos com dedos ---------- */
-          function makeHand(parent, gripping){
+          /* ---------- Braços naturais e mãos realistas ---------- */
+          function makeHand(parent, side, gripping){
             var hand = new THREE.Group();
-            hand.position.set(0, -0.54, 0);
+            hand.position.set(0, -0.4, 0.012);
             parent.add(hand);
-            ball(hand, SKIN, 0, -0.03, 0, 0.082, 0.105, 0.05);
-            ball(hand, SKIN, 0, 0.045, -0.01, 0.07, 0.06, 0.045);
+            var palm = ball(hand, SKIN, 0, -0.055, 0, 0.047, 0.068, 0.026);
+            ball(hand, SKIN, 0, -0.005, -0.004, 0.04, 0.04, 0.024);
+            var lens = [0.078, 0.092, 0.086, 0.066];
             for(var fi = 0; fi < 4; fi++){
-              var fx = -0.052 + fi * 0.035;
-              var fl = [0.075, 0.095, 0.09, 0.068][fi];
-              var finger = capsule(hand, SKIN, fx, gripping ? -0.1 : -0.13 - fl * 0.3, gripping ? 0.045 : 0.012, 0.019, gripping ? 0.045 : fl);
-              finger.rotation.x = gripping ? 1.25 : 0.14;
-              finger.rotation.z = (fi - 1.5) * (gripping ? 0.05 : 0.13);
-              if(!gripping) ball(hand, CREAM, fx * 1.18, -0.185 - fl * 0.55, 0.032, 0.013, 0.017, 0.007);
+              var fx = -0.034 + fi * 0.0225;
+              var fl = lens[fi];
+              if(gripping){
+                limb(hand, [[fx, -0.108, 0.008], [fx, -0.142, 0.042], [fx * 0.96, -0.178, 0.036], [fx * 0.94, -0.196, 0.012]],
+                  [0.0105, 0.0098, 0.0088, 0.0072], SKIN, 0.9);
+              } else {
+                limb(hand, [[fx, -0.11, 0.004], [fx * 1.06, -0.11 - fl * 0.52, 0.012], [fx * 1.1, -0.11 - fl, 0.024]],
+                  [0.0105, 0.0092, 0.0072], SKIN, 0.9);
+                var nail = ball(hand, NAIL, fx * 1.1, -0.108 - fl, 0.032, 0.0072, 0.0095, 0.0035);
+                nail.rotation.x = 0.35;
+              }
             }
-            var thumb = capsule(hand, SKIN, gripping ? 0.075 : 0.085, -0.07, 0.035, 0.021, 0.055);
-            thumb.rotation.z = -0.75;
-            thumb.rotation.x = 0.4;
+            /* Polegar */
+            if(gripping){
+              limb(hand, [[-side * 0.042, -0.05, 0.012], [-side * 0.058, -0.1, 0.04], [-side * 0.03, -0.15, 0.052]],
+                [0.0125, 0.011, 0.0085], SKIN, 0.9);
+            } else {
+              limb(hand, [[-side * 0.04, -0.045, 0.01], [-side * 0.062, -0.095, 0.026], [-side * 0.07, -0.145, 0.034]],
+                [0.0125, 0.0105, 0.008], SKIN, 0.9);
+              ball(hand, NAIL, -side * 0.07, -0.145, 0.042, 0.0075, 0.0095, 0.0035);
+            }
             return hand;
           }
           function makeArm(side, gripping){
             var g = new THREE.Group();
-            g.position.set(0.47 * side, 2.0, 0);
-            /* Manga curta da camiseta */
-            var sleeve = capsule(g, TEE, 0.055 * side, -0.14, 0, 0.148, 0.16);
-            sleeve.rotation.z = 0.22 * side;
-            var sleeveHem = ring(g, 0.15, 0.024, TEE_D, 0.095 * side, -0.27, 0);
-            sleeveHem.rotation.x = Math.PI / 2;
-            sleeveHem.rotation.z = 0.22 * side;
-            var sleeveLine = ring(g, 0.152, 0.005, GOLD, 0.1 * side, -0.295, 0);
-            sleeveLine.rotation.x = Math.PI / 2;
-            sleeveLine.rotation.z = 0.22 * side;
-            /* Braço e cotovelo */
-            var upper = capsule(g, SKIN, 0.12 * side, -0.42, 0, 0.102, 0.26);
-            upper.rotation.z = 0.14 * side;
-            ball(g, SKIN, 0.155 * side, -0.6, 0, 0.088, 0.088, 0.088);
-            var fore = new THREE.Group();
-            fore.position.set(0.155 * side, -0.6, 0);
-            g.add(fore);
-            var forearm = capsule(fore, SKIN, 0, -0.23, 0, 0.086, 0.27);
-            ball(fore, SKIN, 0, -0.47, 0, 0.068, 0.07, 0.068);
-            /* Pulseira dourada fina */
-            var bracelet = ring(fore, 0.082, 0.009, GOLD_L, 0, -0.44, 0);
-            bracelet.rotation.x = Math.PI / 2;
-            makeHand(fore, gripping);
+            g.position.set(0.335 * side, 2.3, 0);
             body.add(g);
+            ball(g, TEE, 0.015 * side, -0.015, 0, 0.098, 0.102, 0.098);
+            /* Braço */
+            limb(g, [[0.01 * side, -0.02, 0], [0.028 * side, -0.21, 0.004], [0.04 * side, -0.4, 0.008]],
+              [0.08, 0.07, 0.057], SKIN, 0.94);
+            /* Manga curta com barra e dobra */
+            limb(g, [[0.008 * side, 0.015, 0], [0.02 * side, -0.1, 0.002], [0.03 * side, -0.195, 0.004]],
+              [0.098, 0.093, 0.088], TEE, 0.96);
+            var sleeveHem = ring(g, 0.089, 0.013, TEE_D, 0.032 * side, -0.2, 0.004);
+            sleeveHem.rotation.x = Math.PI / 2;
+            sleeveHem.rotation.y = 0.1 * side;
+            sleeveHem.scale.set(1, 0.96, 1);
+            tube(g, [[0.085 * side, -0.05, 0.055], [0.095 * side, -0.13, 0.04], [0.09 * side, -0.19, 0.02]], 0.004, TEE_D);
+            var fore = new THREE.Group();
+            fore.position.set(0.04 * side, -0.4, 0.008);
+            g.add(fore);
+            ball(fore, SKIN, 0, 0, 0, 0.056, 0.056, 0.054);
+            limb(fore, [[0, -0.01, 0], [0.004 * side, -0.2, 0.006], [0.002 * side, -0.375, 0.01]],
+              [0.056, 0.049, 0.037], SKIN, 0.94);
+            if(side > 0){
+              var bracelet = ring(fore, 0.044, 0.0055, GOLD_L, 0.002, -0.345, 0.01);
+              bracelet.rotation.x = Math.PI / 2;
+            }
+            makeHand(fore, side, gripping);
             return { g: g, fore: fore };
           }
           var armRParts = makeArm(1, false);
           armR = armRParts.g; foreR = armRParts.fore;
           var armLParts = makeArm(-1, true);
           armL = armLParts.g; foreL = armLParts.fore;
-          armR.rotation.z = 0.16; foreR.rotation.x = -0.18;
-          armL.rotation.z = -0.24; foreL.rotation.x = -1.82;
+          armR.rotation.z = 0.13; armR.rotation.x = -0.05; foreR.rotation.x = -0.24;
+          armL.rotation.z = -0.17; armL.rotation.x = -0.3; foreL.rotation.x = -1.52;
 
-          /* Microfone de palco na mão esquerda, perto do peito */
+          /* Microfone de palco na mão esquerda, junto ao peito */
           micGroup = new THREE.Group();
-          micGroup.position.set(-0.01, -0.6, 0.05);
-          micGroup.rotation.x = 1.18;
-          micGroup.rotation.z = 0.14;
+          micGroup.position.set(0, -0.5, 0.045);
+          micGroup.rotation.x = 1.32;
+          micGroup.rotation.z = 0.1;
           foreL.add(micGroup);
-          add(micGroup, new THREE.CylinderGeometry(0.04, 0.05, 0.4, 28), DARK, 0, 0, 0);
-          [-0.16, -0.08, 0, 0.08].forEach(function(gy){
-            var groove = ring(micGroup, 0.047, 0.005, GOLD, 0, gy, 0);
+          var micBody = add(micGroup, new THREE.CylinderGeometry(0.027, 0.034, 0.34, 30), DARK, 0, 0.02, 0);
+          [-0.1, -0.03, 0.04].forEach(function(gy){
+            var groove = ring(micGroup, 0.0325, 0.0035, GOLD, 0, gy, 0);
             groove.rotation.x = Math.PI / 2;
           });
-          add(micGroup, new THREE.CylinderGeometry(0.068, 0.056, 0.08, 28), GOLD, 0, 0.23, 0);
-          ball(micGroup, GRILLE, 0, 0.39, 0, 0.112, 0.126, 0.112);
-          var micBand = ring(micGroup, 0.113, 0.011, GOLD_L, 0, 0.4, 0);
+          add(micGroup, new THREE.CylinderGeometry(0.045, 0.036, 0.055, 30), GOLD, 0, 0.215, 0);
+          ball(micGroup, GRILLE, 0, 0.325, 0, 0.072, 0.082, 0.072);
+          var micBand = ring(micGroup, 0.0725, 0.007, GOLD_L, 0, 0.33, 0);
           micBand.rotation.x = Math.PI / 2;
-          var micBand2 = ring(micGroup, 0.1, 0.006, GOLD, 0, 0.46, 0);
-          micBand2.rotation.x = Math.PI / 2;
-          ball(micGroup, GOLD_L, 0, -0.22, 0, 0.045, 0.034, 0.045);
-          var micGem = add(micGroup, new THREE.OctahedronGeometry(0.028), GEM, 0, 0.1, 0.05);
+          ball(micGroup, GOLD_L, 0, -0.16, 0, 0.03, 0.022, 0.03);
+          var micGem = add(micGroup, new THREE.OctahedronGeometry(0.018), GEM, 0, 0.1, 0.032);
           micGem.scale.set(0.8, 1.25, 0.5);
 
-          /* ---------- Cabeça de estatueta: rosto suave e expressivo ---------- */
-          capsule(body, SKIN, 0, 2.16, 0, 0.108, 0.12);
+          /* ---------- Cabeça adulta: maxilar definido, rosto natural ---------- */
+          limb(body, [[0, 2.36, 0], [0, 2.47, 0.004], [0, 2.56, 0.006]], [0.088, 0.076, 0.072], SKIN, 0.92);
+          [-1, 1].forEach(function(side){
+            var trap = ball(body, SKIN, 0.13 * side, 2.4, -0.01, 0.11, 0.055, 0.09);
+            trap.rotation.z = -0.35 * side;
+          });
           head = new THREE.Group();
-          head.position.set(0, 2.54, 0);
+          head.position.set(0, 2.7, 0.008);
+          head.scale.set(1.05, 1.05, 1.05);
           body.add(head);
-          var skullGeo = new THREE.SphereGeometry(0.345, 42, 32);
-          var pos = skullGeo.attributes.position;
-          for(var vi = 0; vi < pos.count; vi++){
-            var vx = pos.getX(vi), vy = pos.getY(vi), vz = pos.getZ(vi);
-            if(vy < -0.05){
-              var taper = 1 - (-vy - 0.05) * 0.34;
-              vx *= taper;
-              vz *= 1 - (-vy - 0.05) * 0.16;
+          function sculptHead(geo, grow){
+            var pos = geo.attributes.position;
+            for(var vi = 0; vi < pos.count; vi++){
+              var vx = pos.getX(vi), vy = pos.getY(vi), vz = pos.getZ(vi);
+              /* Mandíbula: afina em direção ao queixo */
+              if(vy < -0.12) vx *= 1 - (-vy - 0.12) * 0.42;
+              /* Maçãs do rosto */
+              if(Math.abs(vx) > 0.35) vx *= 1 + 0.055 * Math.exp(-Math.pow((vy + 0.08) / 0.24, 2));
+              /* Testa levemente inclinada, sobrancelha marcada */
+              if(vz > 0 && vy > 0.42) vz *= 1 - (vy - 0.42) * 0.16;
+              if(vz > 0 && vy > 0.08 && vy < 0.34) vz *= 1.035;
+              /* Queixo projetado */
+              if(vz > 0 && vy < -0.62) vz *= 1 + (-vy - 0.62) * 0.22;
+              /* Nuca achatada */
+              if(vz < 0) vz *= 0.95;
+              pos.setXYZ(vi, vx * (grow || 1), vy, vz * (grow || 1));
             }
-            if(vy > -0.16 && vy < 0.1 && vz > 0.1) vx *= 1.045;
-            if(vy > 0.2) vz *= 0.97;
-            pos.setXYZ(vi, vx, vy, vz);
+            geo.computeVertexNormals();
+            return geo;
           }
-          skullGeo.computeVertexNormals();
-          var skull = add(head, skullGeo, SKIN, 0, 0, 0);
-          skull.scale.set(0.95, 1.09, 0.98);
+          var skull = add(head, sculptHead(new THREE.SphereGeometry(1, 42, 32)), SKIN, 0, 0, 0);
+          skull.scale.set(0.205, 0.256, 0.224);
           [-1, 1].forEach(function(side){
-            ball(head, SKIN, 0.21 * side, -0.1, 0.2, 0.11, 0.13, 0.1);
-            var ear = ball(head, SKIN, 0.315 * side, -0.01, 0, 0.042, 0.085, 0.062);
-            ball(head, SKIN_D, 0.34 * side, -0.01, 0.012, 0.018, 0.045, 0.032);
+            ball(head, SKIN, 0.112 * side, -0.062, 0.158, 0.072, 0.062, 0.052);
+            ball(head, SKIN, 0.108 * side, -0.172, 0.098, 0.062, 0.072, 0.072);
+            /* Orelha natural */
+            var ear = ball(head, SKIN, 0.2 * side, -0.012, -0.004, 0.024, 0.048, 0.036);
+            ear.rotation.z = 0.08 * side;
+            ball(head, SKIN_D, 0.216 * side, -0.01, 0.002, 0.011, 0.028, 0.02);
           });
+          ball(head, SKIN, 0, -0.238, 0.148, 0.052, 0.042, 0.05);
 
-          /* Barba bem desenhada envolvendo mandíbula e queixo */
-          var beardBand = add(head,
-            new THREE.SphereGeometry(0.356, 42, 24, 0, Math.PI * 2, Math.PI * 0.6, Math.PI * 0.42), HAIR, 0, -0.035, 0.012);
-          beardBand.scale.set(0.94, 1.0, 0.97);
+          /* Barba curta aparada seguindo o maxilar */
+          var beardShell = add(head,
+            sculptHead(new THREE.SphereGeometry(1, 42, 24, Math.PI / 2 + 0.82, Math.PI * 2 - 1.64, 1.74, 1.32), 1.045),
+            BEARD, 0, -0.006, 0.004);
+          beardShell.scale.set(0.205, 0.256, 0.224);
+          /* Frente da barba: queixo e linha do maxilar abaixo da boca */
+          for(var bi = 0; bi <= 14; bi++){
+            var ba = -1.18 + (bi / 14) * 2.36;
+            var bx = Math.sin(ba) * 0.152;
+            var by = -0.196 - Math.cos(ba) * 0.052;
+            var bz = 0.062 + Math.cos(ba) * 0.128;
+            var clump = ball(head, BEARD, bx, by, bz, 0.04, 0.052, 0.034);
+            clump.rotation.y = ba * 0.85;
+            clump.rotation.z = -ba * 0.35;
+          }
+          for(var bj = 0; bj <= 10; bj++){
+            var bb = -0.95 + (bj / 10) * 1.9;
+            var clump2 = ball(head, BEARD, Math.sin(bb) * 0.128, -0.252 - Math.cos(bb) * 0.026, 0.07 + Math.cos(bb) * 0.112,
+              0.036, 0.042, 0.03);
+            clump2.rotation.y = bb * 0.85;
+          }
+          /* Linha da bochecha desenhada + costeletas */
           [-1, 1].forEach(function(side){
-            var cheekBeard = ball(head, HAIR, 0.23 * side, -0.16, 0.16, 0.09, 0.15, 0.08);
-            cheekBeard.rotation.z = 0.3 * side;
-            cheekBeard.rotation.y = 0.5 * side;
-            var jawBeard = ball(head, HAIR, 0.16 * side, -0.3, 0.15, 0.115, 0.13, 0.1);
-            jawBeard.rotation.z = 0.35 * side;
-            var sideburn = ball(head, HAIR, 0.3 * side, 0.02, 0.1, 0.045, 0.13, 0.07);
-            /* Bigode aparado sobre o sorriso */
-            var stache = capsule(head, HAIR, 0.062 * side, -0.168, 0.315, 0.026, 0.07);
-            stache.rotation.z = Math.PI / 2 - 0.38 * side;
-            stache.rotation.y = 0.25 * side;
-            stache.scale.set(1, 1, 0.72);
+            tube(head, [[0.185 * side, -0.02, 0.075], [0.175 * side, -0.1, 0.128], [0.148 * side, -0.168, 0.168], [0.1 * side, -0.205, 0.196]], 0.0045, BEARD);
+            var sideburn = ball(head, BEARD, 0.192 * side, 0.045, 0.045, 0.026, 0.075, 0.05);
+            sideburn.rotation.z = 0.06 * side;
+            /* Bigode aparado */
+            limb(head, [[0.006 * side, -0.134, 0.216], [0.034 * side, -0.138, 0.214], [0.058 * side, -0.146, 0.2]],
+              [0.0115, 0.013, 0.008], BEARD, 0.72);
           });
-          ball(head, HAIR, 0, -0.345, 0.16, 0.14, 0.105, 0.1);
-          ball(head, HAIR, 0, -0.27, 0.27, 0.045, 0.055, 0.04);
-          /* Fios de luz finos na barba */
-          [-0.18, -0.09, 0.09, 0.18].forEach(function(bx){
-            tube(head, [[bx, -0.2, 0.3 - Math.abs(bx) * 0.35], [bx * 0.92, -0.32, 0.29 - Math.abs(bx) * 0.3], [bx * 0.8, -0.42, 0.22 - Math.abs(bx) * 0.25]], 0.005, HAIR_L);
-          });
+          ball(head, BEARD, 0, -0.19, 0.204, 0.017, 0.021, 0.011);
 
-          /* Cabelo esculpido penteado para trás, com mechas definidas */
+          /* Olhos proporcionais, amendoados */
+          function makeEye(x){
+            var g = new THREE.Group();
+            g.position.set(x, 0.028, 0.196);
+            g.rotation.y = x < 0 ? -0.2 : 0.2;
+            head.add(g);
+            ball(g, WHITE, 0, 0, 0, 0.0335, 0.0205, 0.017);
+            ball(g, IRIS, 0, 0.001, 0.0115, 0.0162, 0.0162, 0.009);
+            ball(g, PUPIL, 0, 0.001, 0.019, 0.0078, 0.0078, 0.005);
+            ball(g, WHITE, 0.006, 0.007, 0.0235, 0.0038, 0.0038, 0.0022);
+            /* Pálpebra superior e linha dos cílios */
+            var lid = ball(g, SKIN, 0, 0.0135, 0.006, 0.0345, 0.013, 0.016);
+            lid.rotation.x = -0.25;
+            tube(g, [[-0.032, 0.004, 0.012], [-0.016, 0.016, 0.016], [0.004, 0.019, 0.017], [0.024, 0.014, 0.015], [0.034, 0.003, 0.011]], 0.0032, LIP_D);
+            tube(g, [[-0.028, -0.012, 0.011], [0, -0.019, 0.014], [0.028, -0.011, 0.011]], 0.0022, SKIN_D);
+            return g;
+          }
+          eyeL = makeEye(-0.077); eyeR = makeEye(0.077);
+          [-1, 1].forEach(function(side){
+            limb(head, [[0.026 * side, 0.104, 0.208], [0.072 * side, 0.118, 0.2], [0.122 * side, 0.1, 0.168]],
+              [0.0055, 0.0082, 0.0042], BEARD, 0.62);
+          });
+          /* Nariz esculpido */
+          limb(head, [[0, 0.052, 0.2], [0, 0.0, 0.226], [0, -0.052, 0.238]], [0.015, 0.019, 0.023], SKIN, 0.9);
+          ball(head, SKIN, 0, -0.068, 0.236, 0.026, 0.022, 0.024);
+          [-1, 1].forEach(function(side){
+            ball(head, SKIN, 0.025 * side, -0.084, 0.22, 0.018, 0.014, 0.016);
+            ball(head, LIP_D, 0.0135 * side, -0.096, 0.23, 0.007, 0.0055, 0.006);
+          });
+          /* Boca: sorriso discreto emoldurado pelo bigode */
+          ball(head, WHITE, 0, -0.157, 0.202, 0.033, 0.009, 0.008);
+          [-1, 1].forEach(function(side){
+            var lipU = ball(head, LIP, 0.021 * side, -0.148, 0.206, 0.024, 0.0095, 0.012);
+            lipU.rotation.z = -0.12 * side;
+          });
+          ball(head, LIP, 0, -0.17, 0.203, 0.031, 0.0115, 0.013);
+          tube(head, [[-0.047, -0.147, 0.196], [-0.024, -0.157, 0.211], [0, -0.159, 0.214], [0.024, -0.157, 0.211], [0.047, -0.147, 0.196]], 0.0034, LIP_D);
+
+          /* Cabelo escuro esculpido, varrido para trás com volume */
           var hairCap = add(head,
-            new THREE.SphereGeometry(0.362, 42, 26, 0, Math.PI * 2, 0, Math.PI * 0.56), HAIR, 0, 0.045, -0.028);
-          hairCap.scale.set(0.97, 1.08, 1);
-          hairCap.rotation.x = -0.42;
-          hairCap.position.y = 0.075;
-          ball(head, HAIR, 0, 0.16, -0.2, 0.3, 0.3, 0.2);
+            sculptHead(new THREE.SphereGeometry(1, 42, 26, 0, Math.PI * 2, 0, 1.92), 1.05),
+            HAIR, 0, 0.02, -0.014);
+          hairCap.scale.set(0.205, 0.256, 0.224);
+          hairCap.rotation.x = -0.34;
+          ball(head, HAIR, 0, 0.075, -0.165, 0.175, 0.165, 0.085);
           [-1, 1].forEach(function(side){
-            var fade = ball(head, HAIR, 0.295 * side, 0.14, -0.02, 0.075, 0.21, 0.24);
-            fade.rotation.z = 0.1 * side;
+            var fade = ball(head, HAIR, 0.188 * side, 0.1, -0.025, 0.04, 0.115, 0.135);
+            fade.rotation.z = 0.07 * side;
           });
-          /* Topete varrido: mechas alongadas da testa para trás */
+          /* Mechas do topete */
           var locks = [
-            [-0.2, 0.34, 0.14, 0.085, 0.075, 0.27, 0.34, -0.5],
-            [-0.1, 0.385, 0.15, 0.09, 0.08, 0.29, 0.18, -0.52],
-            [0.01, 0.4, 0.14, 0.095, 0.082, 0.3, 0.02, -0.54],
-            [0.12, 0.385, 0.13, 0.09, 0.08, 0.29, -0.16, -0.52],
-            [0.22, 0.335, 0.11, 0.082, 0.072, 0.26, -0.32, -0.48],
-            [-0.15, 0.4, -0.08, 0.09, 0.075, 0.26, 0.22, -0.3],
-            [0.05, 0.425, -0.09, 0.095, 0.078, 0.27, -0.04, -0.32],
-            [0.2, 0.38, -0.1, 0.085, 0.07, 0.24, -0.24, -0.28]
+            [-0.135, 0.205, 0.075, 0.052, 0.042, 0.14, 0.3],
+            [-0.07, 0.235, 0.085, 0.055, 0.045, 0.15, 0.15],
+            [0.0, 0.245, 0.08, 0.058, 0.047, 0.155, 0.0],
+            [0.072, 0.235, 0.078, 0.055, 0.045, 0.15, -0.15],
+            [0.138, 0.2, 0.065, 0.05, 0.04, 0.135, -0.3],
+            [-0.1, 0.245, -0.055, 0.055, 0.042, 0.13, 0.18],
+            [0.02, 0.258, -0.06, 0.058, 0.044, 0.135, -0.03],
+            [0.12, 0.235, -0.065, 0.052, 0.04, 0.125, -0.2]
           ];
           locks.forEach(function(l){
             var lock = ball(head, HAIR, l[0], l[1], l[2], l[3], l[4], l[5]);
             lock.rotation.y = l[6];
-            lock.rotation.x = l[7];
+            lock.rotation.x = -0.52;
           });
-          /* Linhas finas de fio sobre as mechas */
-          [-0.19, -0.09, 0.02, 0.13, 0.22].forEach(function(sx){
-            tube(head, [[sx, 0.36, 0.3], [sx * 1.08, 0.46, 0.08], [sx * 1.12, 0.42, -0.18], [sx, 0.3, -0.32]], 0.0055, HAIR_L);
+          /* Fios de luz sobre as mechas */
+          [-0.125, -0.062, 0.005, 0.072, 0.132].forEach(function(sx){
+            tube(head, [[sx, 0.215, 0.185], [sx * 1.06, 0.272, 0.05], [sx * 1.1, 0.262, -0.1], [sx, 0.2, -0.205]], 0.0032, HAIR_L);
           });
-          /* Linha da testa desenhada */
-          tube(head, [[-0.26, 0.24, 0.22], [-0.14, 0.3, 0.285], [0, 0.315, 0.3], [0.14, 0.3, 0.285], [0.26, 0.24, 0.22]], 0.009, HAIR);
+          /* Linha da testa */
+          tube(head, [[-0.165, 0.128, 0.128], [-0.09, 0.168, 0.178], [0, 0.18, 0.19], [0.09, 0.168, 0.178], [0.165, 0.128, 0.128]], 0.005, HAIR);
 
-          /* Olhos grandes e brilhantes, sobrancelhas marcantes */
-          function makeEye(x){
-            var g = new THREE.Group();
-            g.position.set(x, 0.055, 0.3);
-            g.rotation.y = x < 0 ? -0.22 : 0.22;
-            head.add(g);
-            ball(g, WHITE, 0, 0, 0, 0.06, 0.072, 0.032);
-            ball(g, IRIS, 0, 0.004, 0.024, 0.038, 0.048, 0.02);
-            ball(g, PUPIL, 0, 0.006, 0.042, 0.019, 0.025, 0.012);
-            ball(g, WHITE, 0.016, 0.028, 0.052, 0.012, 0.012, 0.007);
-            ball(g, WHITE, -0.013, -0.018, 0.052, 0.006, 0.006, 0.004);
-            var lash = ring(g, 0.066, 0.009, DARK, 0, 0.016, 0.028, Math.PI);
-            lash.scale.set(1, 1.18, 1);
-            var lid = ring(g, 0.063, 0.004, SKIN_D, 0, -0.014, 0.026, Math.PI);
-            lid.rotation.z = Math.PI;
-            lid.scale.set(1, 1.15, 1);
-            return g;
-          }
-          eyeL = makeEye(-0.128); eyeR = makeEye(0.128);
+          /* ---------- Fone dourado metálico ---------- */
+          var band = ring(head, 0.248, 0.019, GOLD, 0, 0.015, -0.012, Math.PI);
+          band.scale.set(1, 1.1, 0.62);
+          var bandPad = ring(head, 0.23, 0.015, LEATHER, 0, 0.015, -0.012, Math.PI);
+          bandPad.scale.set(1, 1.1, 0.8);
+          var bandLine = ring(head, 0.267, 0.004, GOLD_L, 0, 0.015, -0.012, Math.PI);
+          bandLine.scale.set(1, 1.1, 0.62);
           [-1, 1].forEach(function(side){
-            var brow = capsule(head, HAIR, 0.132 * side, 0.185, 0.305, 0.021, 0.085);
-            brow.rotation.z = Math.PI / 2 + 0.14 * side;
-            brow.rotation.y = 0.28 * side;
-            brow.scale.set(1, 1, 0.7);
-            var cheek = ball(head, CHEEK, 0.21 * side, -0.09, 0.25, 0.07, 0.045, 0.025);
-            cheek.rotation.y = 0.55 * side;
-            cheek.castShadow = false;
-          });
-          /* Nariz esculpido */
-          var bridge = capsule(head, SKIN, 0, -0.015, 0.325, 0.026, 0.07);
-          bridge.rotation.x = 0.28;
-          ball(head, SKIN, 0, -0.085, 0.345, 0.04, 0.036, 0.04);
-          [-1, 1].forEach(function(side){
-            ball(head, SKIN, 0.038 * side, -0.105, 0.325, 0.026, 0.02, 0.024);
-            ball(head, SKIN_D, 0.02 * side, -0.122, 0.345, 0.009, 0.007, 0.007);
-          });
-          /* Sorriso com dentes, emoldurado pela barba */
-          ball(head, phys({ color: 0x6e2a22, roughness: 0.45 }), 0, -0.215, 0.305, 0.068, 0.036, 0.024);
-          ball(head, WHITE, 0, -0.2, 0.322, 0.058, 0.02, 0.016);
-          tube(head, [[-0.082, -0.2, 0.3], [-0.04, -0.242, 0.33], [0.04, -0.242, 0.33], [0.082, -0.2, 0.3]], 0.011, LIP);
-          ball(head, LIP, 0, -0.252, 0.315, 0.04, 0.014, 0.016);
-
-          /* ---------- Fone dourado metálico premium ---------- */
-          ring(head, 0.445, 0.034, GOLD, 0, 0.07, -0.02, Math.PI);
-          ring(head, 0.412, 0.028, LEATHER, 0, 0.07, -0.02, Math.PI);
-          ring(head, 0.478, 0.007, GOLD_L, 0, 0.07, -0.02, Math.PI);
-          var bandGem = add(head, new THREE.OctahedronGeometry(0.038), GEM, 0, 0.545, -0.02);
-          bandGem.scale.set(0.8, 1.3, 0.8);
-          [-1, 1].forEach(function(side){
-            var x = 0.385 * side;
-            tube(head, [[0.4 * side, 0.12, -0.02], [0.43 * side, 0.04, -0.02], [0.41 * side, -0.03, -0.02]], 0.014, GOLD);
-            var cushion = ring(head, 0.115, 0.045, LEATHER, x, -0.03, 0);
+            var x = 0.228 * side;
+            tube(head, [[0.242 * side, 0.055, -0.012], [0.252 * side, 0.01, -0.008], [0.24 * side, -0.02, -0.004]], 0.009, GOLD);
+            var cushion = ring(head, 0.074, 0.028, LEATHER, x - 0.012 * side, -0.022, 0);
             cushion.rotation.y = Math.PI / 2;
-            var cup = add(head, new THREE.CylinderGeometry(0.158, 0.142, 0.1, 28), GOLD, x + 0.025 * side, -0.03, 0);
+            cushion.scale.set(1, 1.12, 1);
+            var cup = add(head, new THREE.CylinderGeometry(0.096, 0.088, 0.052, 36), GOLD, x + 0.014 * side, -0.022, 0);
             cup.rotation.z = Math.PI / 2;
-            var cupFace = add(head, new THREE.CylinderGeometry(0.124, 0.124, 0.032, 28), GOLD_L, x + 0.082 * side, -0.03, 0);
+            cup.scale.set(1, 1, 1.1);
+            var cupFace = add(head, new THREE.CylinderGeometry(0.078, 0.078, 0.02, 36), GOLD_L, x + 0.045 * side, -0.022, 0);
             cupFace.rotation.z = Math.PI / 2;
-            var cupRing = ring(head, 0.1, 0.007, GOLD, x + 0.1 * side, -0.03, 0);
+            cupFace.scale.set(1, 1, 1.1);
+            var cupRing = ring(head, 0.058, 0.0045, GOLD, x + 0.057 * side, -0.022, 0);
             cupRing.rotation.y = Math.PI / 2;
-            var cupInner = add(head, new THREE.CylinderGeometry(0.078, 0.078, 0.034, 28), DARK, x + 0.09 * side, -0.03, 0);
-            cupInner.rotation.z = Math.PI / 2;
-            var gem = add(head, new THREE.OctahedronGeometry(0.04), GEM, x + 0.115 * side, -0.03, 0);
-            gem.scale.set(0.55, 1.25, 1);
-            for(var di = 0; di < 8; di++){
-              var da = di * Math.PI / 4;
-              ball(head, GOLD_L, x + 0.102 * side, -0.03 + Math.sin(da) * 0.1, Math.cos(da) * 0.1, 0.008, 0.008, 0.008);
-            }
+            cupRing.scale.set(1, 1.1, 1);
+            var gem = add(head, new THREE.OctahedronGeometry(0.021), GEM, x + 0.06 * side, -0.022, 0);
+            gem.scale.set(0.5, 1.25, 0.85);
           });
 
-          /* ---------- Notas musicais e brilhos orbitando ---------- */
-          function makeNote(material, doubleNote){
+          /* ---------- Notas douradas e brilhos discretos ---------- */
+          function makeNote(doubleNote){
             var g = new THREE.Group();
-            var nHead = ball(g, material, 0, 0, 0, 0.095, 0.07, 0.052);
+            var nHead = ball(g, GOLD_L, 0, 0, 0, 0.062, 0.046, 0.034);
             nHead.rotation.z = -0.35;
-            add(g, new THREE.CylinderGeometry(0.018, 0.018, 0.34, 14), material, 0.085, 0.16, 0);
+            add(g, new THREE.CylinderGeometry(0.011, 0.011, 0.24, 12), GOLD_L, 0.056, 0.11, 0);
             if(doubleNote){
-              var nHead2 = ball(g, material, 0.25, 0.045, 0, 0.095, 0.07, 0.052);
+              var nHead2 = ball(g, GOLD_L, 0.17, 0.032, 0, 0.062, 0.046, 0.034);
               nHead2.rotation.z = -0.35;
-              add(g, new THREE.CylinderGeometry(0.018, 0.018, 0.34, 14), material, 0.335, 0.205, 0);
-              var beam = add(g, new THREE.BoxGeometry(0.31, 0.066, 0.04), material, 0.21, 0.35, 0);
+              add(g, new THREE.CylinderGeometry(0.011, 0.011, 0.24, 12), GOLD_L, 0.226, 0.142, 0);
+              var beam = add(g, new THREE.BoxGeometry(0.21, 0.044, 0.026), GOLD_L, 0.141, 0.238, 0);
               beam.rotation.z = 0.16;
             } else {
-              var flag = ball(g, material, 0.145, 0.29, 0, 0.066, 0.12, 0.028);
+              var flag = ball(g, GOLD_L, 0.096, 0.2, 0, 0.044, 0.082, 0.018);
               flag.rotation.z = -0.45;
             }
-            g.traverse(function(o){ o.castShadow = false; });
+            g.traverse(function(o){ o.castShadow = false; o.receiveShadow = false; });
             return g;
           }
-          [[GOLD_L, true], [PINK, false], [TEAL, false]].forEach(function(cfg, i){
-            var n = makeNote(cfg[0], cfg[1]);
-            n.userData.phase = i * (Math.PI * 2 / 3);
+          [true, false, false].forEach(function(dbl, i){
+            var n = makeNote(dbl);
+            n.userData.phase = i * (Math.PI * 2 / 3) + 0.6;
             root.add(n);
             notes.push(n);
           });
-          for(var s = 0; s < 9; s++){
-            var sp = add(root, new THREE.OctahedronGeometry(0.03 + (s % 3) * 0.012), s % 3 ? GOLD_L : GEM, 0, 0, 0);
-            sp.scale.set(0.65, 1.5, 0.65);
-            sp.userData.phase = s * 0.72;
-            sp.castShadow = false;
+          for(var s = 0; s < 7; s++){
+            var sp = add(root, new THREE.OctahedronGeometry(0.018 + (s % 3) * 0.007), s % 3 ? GOLD_L : GEM, 0, 0, 0);
+            sp.scale.set(0.62, 1.5, 0.62);
+            sp.userData.phase = s * 0.92;
+            sp.castShadow = false; sp.receiveShadow = false;
             sparkles.push(sp);
           }
           if(softwareGL){
@@ -3533,28 +3630,19 @@ Cê vira meu sono.</p>
           clockStart = performance.now();
           autoAt = clockStart + 9000;
           requestAnimationFrame(animate);
-          setTimeout(function(){ if(stageVisible) trigger("wave"); }, 450);
+          setTimeout(function(){ if(stageVisible) trigger("wave"); }, 500);
         }
         }
-        function showFallback(){
-          canvas.style.display = "none";
-          document.getElementById("mascotFallback").style.display = "block";
-          renderer = null;
-        }
-
         function resize(){
           if(!renderer) return;
-          var w = stage.clientWidth || 178, h = stage.clientHeight || 198;
+          var w = stage.clientWidth || 340, h = stage.clientHeight || 420;
           renderer.setSize(w, h, false);
           camera.aspect = w / h;
           camera.updateProjectionMatrix();
         }
         window.addEventListener("resize", resize);
 
-        var clockStart = performance.now();
-        var autoAt = clockStart + 5200;
         function ease(p){ return p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2; }
-        var lastFrame = 0, frameGap = 33;
         function animate(now){
           requestAnimationFrame(animate);
           if(!renderer || !stageVisible || document.hidden) return;
@@ -3563,84 +3651,84 @@ Cê vira meu sono.</p>
           var t = (now - clockStart) / 1000;
           if(!reduceMotion && !trick && now > autoAt){
             nextTrick();
-            autoAt = now + 9000;
+            autoAt = now + 10000;
           }
           root.rotation.y += (targetRotY - root.rotation.y) * 0.08;
           root.rotation.x += (targetTiltX - root.rotation.x) * 0.08;
 
-          var bob = reduceMotion ? 0 : Math.sin(t * 2.1) * 0.028;
-          var jumpY = 0, spinY = 0, sway = reduceMotion ? 0 : Math.sin(t * 1.6) * 0.032;
-          var armRz = 0.16 + (reduceMotion ? 0 : Math.sin(t * 2.1) * 0.07);
-          var armLz = -0.24 + (reduceMotion ? 0 : Math.cos(t * 1.8) * 0.05);
-          var foreRx = -0.18 + (reduceMotion ? 0 : Math.sin(t * 1.9) * 0.06);
-          var foreLx = -1.82 + (reduceMotion ? 0 : Math.sin(t * 2.2) * 0.07);
-          var headTilt = reduceMotion ? 0 : Math.sin(t * 1.3) * 0.06;
+          var bob = reduceMotion ? 0 : Math.sin(t * 1.9) * 0.012;
+          var jumpY = 0, spinY = 0, sway = reduceMotion ? 0 : Math.sin(t * 1.35) * 0.016;
+          var armRz = 0.13 + (reduceMotion ? 0 : Math.sin(t * 1.9) * 0.035);
+          var armLz = -0.17 + (reduceMotion ? 0 : Math.cos(t * 1.6) * 0.028);
+          var foreRx = -0.24 + (reduceMotion ? 0 : Math.sin(t * 1.7) * 0.04);
+          var foreLx = -1.52 + (reduceMotion ? 0 : Math.sin(t * 2.0) * 0.045);
+          var headTilt = reduceMotion ? 0 : Math.sin(t * 1.15) * 0.035;
           var squash = 1;
 
           if(trick){
             var p = Math.min((now - trick.start) / trick.dur, 1);
             var env = Math.sin(p * Math.PI);
             if(trick.name === "wave"){
-              armRz = 0.16 + env * 2.35 + Math.sin(now / 65) * 0.3 * env;
-              foreRx = -0.18 - env * 0.35 + Math.sin(now / 65) * 0.45 * env;
-              headTilt += 0.16 * env;
+              armRz = 0.13 + env * 2.42 + Math.sin(now / 70) * 0.26 * env;
+              foreRx = -0.24 - env * 0.3 + Math.sin(now / 70) * 0.4 * env;
+              headTilt += 0.1 * env;
             } else if(trick.name === "dance"){
-              jumpY = Math.abs(Math.sin(p * Math.PI * 4)) * 0.2 * env;
-              sway += Math.sin(now / 95) * 0.14 * env;
-              armRz = 0.16 + env * (1.65 + Math.sin(now / 95) * 0.7);
-              armLz = -0.24 - env * (1.35 + Math.cos(now / 95) * 0.7);
-              foreRx = -0.18 - env * (0.7 + Math.cos(now / 95) * 0.5);
-              foreLx = -1.82 + env * (0.9 + Math.sin(now / 95) * 0.5);
-              headTilt += Math.sin(now / 95) * 0.16 * env;
-              squash = 1 + Math.sin(now / 95) * 0.05 * env;
+              jumpY = Math.abs(Math.sin(p * Math.PI * 4)) * 0.13 * env;
+              sway += Math.sin(now / 100) * 0.09 * env;
+              armRz = 0.13 + env * (1.5 + Math.sin(now / 100) * 0.55);
+              armLz = -0.17 - env * (1.15 + Math.cos(now / 100) * 0.55);
+              foreRx = -0.24 - env * (0.6 + Math.cos(now / 100) * 0.4);
+              foreLx = -1.52 + env * (0.75 + Math.sin(now / 100) * 0.4);
+              headTilt += Math.sin(now / 100) * 0.1 * env;
+              squash = 1 + Math.sin(now / 100) * 0.022 * env;
             } else if(trick.name === "spin"){
               spinY = ease(p) * Math.PI * 2;
-              jumpY = env * 0.3;
-              armRz += env * 1.35;
-              armLz -= env * 1.35;
-              foreLx += env * 1.1;
+              jumpY = env * 0.2;
+              armRz += env * 1.15;
+              armLz -= env * 1.15;
+              foreLx += env * 0.85;
             } else if(trick.name === "jump"){
-              jumpY = env * 0.52;
-              squash = 1 - Math.sin(p * Math.PI * 2) * 0.06;
-              armRz += env * 2.1;
-              armLz -= env * 2.1;
-              foreLx += env * 1.2;
+              jumpY = env * 0.38;
+              squash = 1 - Math.sin(p * Math.PI * 2) * 0.03;
+              armRz += env * 1.9;
+              armLz -= env * 1.9;
+              foreLx += env * 0.95;
             }
-            if(p >= 1){ trick = null; autoAt = now + 9000; }
+            if(p >= 1){ trick = null; autoAt = now + 10000; }
           }
 
           char.position.y = bob + jumpY;
           char.rotation.y = spinY;
           char.rotation.z = sway;
-          body.scale.set(2 - squash > 1.12 ? 1.12 : 1 / Math.sqrt(squash), squash, 1 / Math.sqrt(squash));
+          body.scale.set(1 / Math.sqrt(squash), squash, 1 / Math.sqrt(squash));
           armR.rotation.z = armRz;
           armL.rotation.z = armLz;
           if(foreR) foreR.rotation.x = foreRx;
           if(foreL) foreL.rotation.x = foreLx;
           head.rotation.z = headTilt;
-          head.rotation.y = reduceMotion ? 0 : Math.sin(t * 0.9) * 0.14;
-          if(pendant) pendant.rotation.y = Math.sin(t * 2.4) * 0.5;
-          if(halo){ halo.rotation.z = reduceMotion ? 0 : t * 0.14; halo.position.y = 2.7 + (reduceMotion ? 0 : Math.sin(t * 1.4) * 0.03); }
-          if(micGroup) micGroup.rotation.x = 1.18 + (reduceMotion ? 0 : Math.sin(t * 2.2) * 0.05);
+          head.rotation.y = reduceMotion ? 0 : Math.sin(t * 0.75) * 0.09;
+          if(pendant) pendant.rotation.y = Math.sin(t * 2.2) * 0.45;
+          if(halo){ halo.rotation.z = reduceMotion ? 0 : t * 0.1; halo.position.y = 2.74 + (reduceMotion ? 0 : Math.sin(t * 1.25) * 0.02); }
+          if(micGroup) micGroup.rotation.x = 1.32 + (reduceMotion ? 0 : Math.sin(t * 2.0) * 0.035);
           clouds.forEach(function(c){
-            c.position.y = c.userData.baseY + (reduceMotion ? 0 : Math.sin(t * 0.9 + c.userData.phase) * 0.035);
+            c.position.y = c.userData.baseY + (reduceMotion ? 0 : Math.sin(t * 0.8 + c.userData.phase) * 0.025);
           });
 
-          var blinkPhase = t % 3.6;
-          var eyeScale = (!reduceMotion && blinkPhase > 3.42) ? 0.12 : 1;
+          var blinkPhase = t % 3.8;
+          var eyeScale = (!reduceMotion && blinkPhase > 3.62) ? 0.15 : 1;
           eyeL.scale.y = eyeScale; eyeR.scale.y = eyeScale;
 
           notes.forEach(function(n, i){
-            var a = t * 0.85 + n.userData.phase;
-            n.position.set(Math.cos(a) * 1.08, 2.42 + Math.sin(t * 1.7 + i * 2.1) * 0.16, Math.sin(a) * 0.68);
+            var a = t * 0.7 + n.userData.phase;
+            n.position.set(Math.cos(a) * 0.98, 2.52 + Math.sin(t * 1.5 + i * 2.1) * 0.13, Math.sin(a) * 0.6);
             n.rotation.y = -a;
-            n.rotation.z = Math.sin(t * 2 + i) * 0.25;
+            n.rotation.z = Math.sin(t * 1.8 + i) * 0.2;
           });
           sparkles.forEach(function(sp, i){
-            var a = t * 0.55 + sp.userData.phase;
-            sp.position.set(Math.cos(a) * 1.18, 0.25 + ((t * 0.22 + i * 0.31) % 2.5), Math.sin(a) * 1.18);
-            sp.rotation.y = t * 3 + i;
-            sp.rotation.x = t * 2 + i;
+            var a = t * 0.45 + sp.userData.phase;
+            sp.position.set(Math.cos(a) * 1.08, 0.3 + ((t * 0.18 + i * 0.37) % 2.5), Math.sin(a) * 1.08);
+            sp.rotation.y = t * 2.6 + i;
+            sp.rotation.x = t * 1.8 + i;
           });
 
           renderer.render(scene, camera);
