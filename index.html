@@ -1,6 +1,13 @@
 <!doctype html>
 <html lang="pt-BR">
   <head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WNTF6SR5');</script>
+<!-- End Google Tag Manager -->
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
@@ -929,6 +936,10 @@
     </style>
   </head>
   <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WNTF6SR5"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
     <div class="page-border" aria-hidden="true"></div>
     <canvas id="bgCanvas" aria-hidden="true"></canvas>
     <div class="bg-notes" id="bgNotes" aria-hidden="true"></div>
@@ -2801,6 +2812,22 @@ Cê vira meu sono.</p>
             });
           }
         }, true);
+      })();
+    </script>
+    <script>
+      /* ---------- Google Ads: conversão nos cliques de contato (WhatsApp/telefone) ---------- */
+      (function(){
+        document.addEventListener("click", function(e){
+          var link = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+          if(!link) return;
+          var href = link.getAttribute("href") || "";
+          if(!/^(tel:|whatsapp:)/i.test(href) && !/(^|\/\/)(wa\.me|api\.whatsapp\.com)\//i.test(href)) return;
+          window.dataLayer = window.dataLayer || [];
+          if(typeof window.gtag !== "function"){
+            window.gtag = function(){ window.dataLayer.push(arguments); };
+          }
+          gtag('event', 'conversion', {'send_to': 'AW-18630628234/lIgmCPjW9tMdEIqn47NF'});
+        });
       })();
     </script>
   </body>
